@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" aria-label="Two panels. On the left, a box marked 'own-nature', with arrows from 'conditions' and toward 'other things' both stopped short: it cannot change, combine or act, frozen like an anvil. On the right, four boxes, key, lock, hand and turning, each with a line to a box marked 'the door opens': no power found apart from them, yet the door opens." role="img" viewBox="0 0 640 280">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="280" fill="#fcfcfa" />
+<text class="h" text-anchor="middle" x="160" y="24" style="font-size:14.4px;">S’il existait par lui-même</text>
+<text class="h" text-anchor="middle" x="480" y="24">Tel que cela fonctionne</text>
+<line class="rule" x1="320" x2="320" y1="10" y2="270" />
+<text class="t muted" text-anchor="middle" x="160" y="56">conditions</text>
+<line class="dash" x1="160" x2="160" y1="64" y2="90" />
+<text class="t muted" text-anchor="middle" x="160" y="102" style="font-size:10.1px;">ne peuvent l’atteindre</text>
+<rect class="box acc" height="44" rx="4" width="150" x="85" y="114" />
+<text class="t" text-anchor="middle" x="160" y="141" style="font-size:11.4px;">nature propre</text>
+<line class="dash" x1="160" x2="160" y1="158" y2="184" />
+<text class="t muted" text-anchor="middle" x="160" y="198">ne peut rien atteindre</text>
+<text class="t" text-anchor="middle" x="160" y="232" style="font-size:11.9px;">Ni changement, ni combinaison,</text>
+<text class="t" text-anchor="middle" x="160" y="250">ni action : figé comme une</text>
+<text class="t" text-anchor="middle" x="160" y="268">enclume (MMK 24.38)</text>
+<rect class="box" height="32" rx="4" width="64" x="340" y="48" /><text class="t" text-anchor="middle" x="372" y="69">clé</text>
+<rect class="box" height="32" rx="4" width="64" x="412" y="48" /><text class="t" text-anchor="middle" x="444" y="69">serrure</text>
+<rect class="box" height="32" rx="4" width="64" x="484" y="48" /><text class="t" text-anchor="middle" x="516" y="69">main</text>
+<rect class="box" height="32" rx="4" width="70" x="556" y="48" /><text class="t" text-anchor="middle" x="591" y="69">tourner</text>
+<line class="ln" x1="372" x2="460" y1="80" y2="126" />
+<line class="ln" x1="444" x2="472" y1="80" y2="126" />
+<line class="ln" x1="516" x2="488" y1="80" y2="126" />
+<line class="ln" x1="591" x2="500" y1="80" y2="126" />
+<rect class="box" height="44" rx="4" width="150" x="405" y="128" />
+<text class="t" text-anchor="middle" x="480" y="155">la porte s’ouvre</text>
+<text class="t" text-anchor="middle" x="480" y="210">Aucun pouvoir d’ouverture</text>
+<text class="t" text-anchor="middle" x="480" y="228" style="font-size:9.6px;">n’est trouvé en dehors d’eux.</text>
+<text class="t muted" text-anchor="middle" x="480" y="250">Nommés ensemble, et la porte s’ouvre.</text>
+</svg>

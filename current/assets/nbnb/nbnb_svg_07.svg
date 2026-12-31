@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="226" viewBox="0 0 660 226" role="img" aria-label="Panneau gauche barré : une graine dotée d’une nature propre, qui ne pourrait jamais cesser d’être graine, sur laquelle eau et terre ne pourraient rien, fixe comme une enclume (MMK 15.8, 24.38). Panneau droit : formes en pointillés sans flèches, gland terre eau, pousse air lumière, feuilles tronc chêne : rien n’est figé, donc la croissance est possible (MMK 24.14).">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; } .hd.j { fill: #9c6f18; } .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; } .rail.j { stroke: #d8be85; } .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; } .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; } .link.j { stroke: #b07c18; } .link.dash { stroke-dasharray: 4 3; }
+  .stc { font-size: 12px; font-weight: 700; fill: #ffffff; }
+  .stn { fill: #1a1d22; font-size: 12px; font-weight: 700; }
+  circle.st { fill: #1a1d22; stroke: #ffffff; stroke-width: 2; } text.st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="660" height="226" fill="#fcfcfa"/>
+<text class="h" text-anchor="middle" x="165" y="22" style="font-size:13.5px">Si la graine avait sa nature propre</text>
+<rect class="box acc" height="46" rx="4" width="170" x="80" y="44"/><text class="t" text-anchor="middle" x="165" y="64">graine</text><text class="t muted" text-anchor="middle" x="165" y="81" style="font-size:11.5px">graine de son propre côté</text>
+<g class="x"><path d="M238 36l18 18M256 36l-18 18"/></g>
+<text class="t muted" text-anchor="middle" x="165" y="122" style="font-size:11.5px">Elle ne cesserait jamais d’être graine.</text>
+<text class="t muted" text-anchor="middle" x="165" y="140" style="font-size:11.5px">Eau et terre ne pourraient rien sur elle.</text>
+<text class="t muted" text-anchor="middle" x="165" y="158" style="font-size:12px">« Fixe comme une enclume. »</text>
+<text class="t muted" text-anchor="middle" x="165" y="182" style="font-size:12px">(MMK 15.8, 24.38)</text>
+<line class="rule" x1="330" x2="330" y1="10" y2="214"/>
+<text class="h" text-anchor="middle" x="495" y="22" style="font-size:13.5px">Parce que rien n’a de nature propre</text>
+<rect class="dash" height="32" rx="16" width="136" x="350" y="44"/><text class="t" text-anchor="middle" x="418" y="65" style="font-size:12px">gland · terre · eau</text>
+<rect class="dash" height="32" rx="16" width="136" x="504" y="44"/><text class="t" text-anchor="middle" x="572" y="65" style="font-size:11.5px">pousse · air · lumière</text>
+<rect class="dash" height="32" rx="16" width="144" x="423" y="86"/><text class="t" text-anchor="middle" x="495" y="107" style="font-size:11.5px">feuilles · tronc · chêne</text>
+<text class="t muted" text-anchor="middle" x="495" y="140" style="font-size:12px">Rien n’est figé.</text>
+<text class="t muted" text-anchor="middle" x="495" y="158" style="font-size:12px">Planté, le gland pousse.</text>
+<text class="t muted" text-anchor="middle" x="495" y="182" style="font-size:12px">(MMK 24.14)</text>
+<text class="t muted" text-anchor="middle" x="495" y="204" style="font-size:12px">Toujours un dessin : pas trois choses.</text>
+</svg>

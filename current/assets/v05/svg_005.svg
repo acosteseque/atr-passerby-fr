@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" aria-label="One box at the top: the rope in the corner, one appearance. Lines lead down to two boxes. Left: conventional truth, it ties, pulls and holds; not a snake, the lamp shows it; valid, with standards. Right: ultimate truth, no rope found apart from strands, use and name; empty, and that emptiness is empty too. Below, a dashed box: not two layers, no world behind and no world above." role="img" viewBox="0 0 640 300">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="300" fill="#fcfcfa" />
+<text class="h" text-anchor="middle" x="320" y="24">Une apparence, deux vérités</text>
+<rect class="box acc" height="54" rx="4" width="220" x="210" y="40" />
+<text class="t" text-anchor="middle" x="320" y="62">la corde dans le coin</text>
+<text class="t muted" text-anchor="middle" x="320" y="82" style="font-size:10.9px;">une seule apparence</text>
+<line class="ln" x1="320" x2="320" y1="94" y2="110" />
+<line class="ln" x1="165" x2="475" y1="110" y2="110" />
+<line class="ln" x1="165" x2="165" y1="110" y2="126" />
+<line class="ln" x1="475" x2="475" y1="110" y2="126" />
+<path class="ln" d="M160 120l5 8 5-8" />
+<path class="ln" d="M470 120l5 8 5-8" />
+<rect class="box" height="92" rx="4" width="250" x="40" y="132" />
+<rect class="box" height="92" rx="4" width="250" x="350" y="132" />
+<text class="h" text-anchor="middle" x="165" y="156" style="font-size:14.0px;">Vérité conventionnelle</text>
+<text class="t" text-anchor="middle" x="165" y="178" style="font-size:12.5px;">elle attache, tire et tient ;</text>
+<text class="t" text-anchor="middle" x="165" y="196" style="font-size:12.5px;">pas un serpent : la lampe le montre</text>
+<text class="t muted" text-anchor="middle" x="165" y="214" style="font-size:12.0px;">valide, selon des critères</text>
+<text class="h" text-anchor="middle" x="475" y="156">Vérité ultime</text>
+<text class="t" text-anchor="middle" x="475" y="178" style="font-size:11.1px;">nulle corde trouvée en dehors de</text>
+<text class="t" text-anchor="middle" x="475" y="196" style="font-size:12.5px;">ses brins, son usage, son nom</text>
+<text class="t muted" text-anchor="middle" x="475" y="214" style="font-size:12.3px;">vide, et vide à son tour</text>
+<rect class="dash" height="40" rx="4" width="420" x="110" y="244" />
+<text class="t" text-anchor="middle" x="320" y="269">Pas deux strates : nul monde derrière, nul au-dessus.</text>
+</svg>

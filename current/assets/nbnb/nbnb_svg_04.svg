@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="262" viewBox="0 0 660 262" role="img" aria-label="À gauche, l’image de la construction : quatre cases, nuage, pluie, arbre et bûcheron, avec des lignes descendant vers une case, la feuille de papier. À droite, l’image de la toile : cinq nœuds reliés par des lignes, dont un marqué « vous », la toile elle-même étant présentée comme ce qui est là.">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; } .hd.j { fill: #9c6f18; } .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; } .rail.j { stroke: #d8be85; } .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; } .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; } .link.j { stroke: #b07c18; } .link.dash { stroke-dasharray: 4 3; }
+  .stc { font-size: 12px; font-weight: 700; fill: #ffffff; }
+  .stn { fill: #1a1d22; font-size: 12px; font-weight: 700; }
+  circle.st { fill: #1a1d22; stroke: #ffffff; stroke-width: 2; } text.st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="660" height="262" fill="#fcfcfa"/>
+<text class="h" text-anchor="middle" x="165" y="22" style="font-size:14px">L’image de la construction</text>
+<rect class="box" height="32" rx="4" width="68" x="14" y="42"/><text class="t" text-anchor="middle" x="48" y="63" style="font-size:12px">nuage</text>
+<rect class="box" height="32" rx="4" width="68" x="92" y="42"/><text class="t" text-anchor="middle" x="126" y="63" style="font-size:12px">pluie</text>
+<rect class="box" height="32" rx="4" width="68" x="170" y="42"/><text class="t" text-anchor="middle" x="204" y="63" style="font-size:12px">arbre</text>
+<rect class="box" height="32" rx="4" width="68" x="248" y="42"/><text class="t" text-anchor="middle" x="282" y="63" style="font-size:11.5px">bûcheron</text>
+<line class="ln" x1="48" x2="135" y1="74" y2="138"/><line class="ln" x1="126" x2="153" y1="74" y2="138"/><line class="ln" x1="204" x2="177" y1="74" y2="138"/><line class="ln" x1="282" x2="195" y1="74" y2="138"/>
+<rect class="box acc" height="42" rx="4" width="160" x="85" y="138"/><text class="h" text-anchor="middle" x="165" y="164" style="font-size:14px">la feuille de papier</text>
+<text class="t muted" text-anchor="middle" x="165" y="210" style="font-size:12px">Les conditions sont là d’abord.</text>
+<text class="t muted" text-anchor="middle" x="165" y="228" style="font-size:12px">Elles s’assemblent et la fabriquent.</text>
+<line class="rule" x1="330" x2="330" y1="10" y2="250"/>
+<text class="h" text-anchor="middle" x="495" y="22" style="font-size:14px">L’image de la toile</text>
+<g class="ln"><line x1="495" x2="590" y1="62" y2="104"/><line x1="590" x2="560" y1="104" y2="176"/><line x1="560" x2="430" y1="176" y2="176"/><line x1="430" x2="400" y1="176" y2="104"/><line x1="400" x2="495" y1="104" y2="62"/><line x1="495" x2="560" y1="62" y2="176"/><line x1="495" x2="430" y1="62" y2="176"/><line x1="400" x2="590" y1="104" y2="104"/><line x1="400" x2="560" y1="104" y2="176"/><line x1="590" x2="430" y1="104" y2="176"/></g>
+<circle class="acc-fill" cx="495" cy="62" r="7"/><circle cx="590" cy="104" fill="#222" r="5"/><circle cx="560" cy="176" fill="#222" r="5"/><circle cx="430" cy="176" fill="#222" r="5"/><circle cx="400" cy="104" fill="#222" r="5"/>
+<text class="t" text-anchor="middle" x="495" y="46" style="font-size:12.5px">« vous » : juste un nœud</text>
+<text class="t muted" text-anchor="middle" x="495" y="210" style="font-size:12px">Pas de choses, seulement des liens.</text>
+<text class="t muted" text-anchor="middle" x="495" y="228" style="font-size:12px">La toile est ce qui est là.</text>
+</svg>

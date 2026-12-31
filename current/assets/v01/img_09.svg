@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580">
+  <style>
+  .kicker { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16px; letter-spacing: 2.2px; fill: #8A5E2A; }
+  .h-navy { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #1F2E46; }
+  .h-bronze { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #8A5E2A; }
+  .h-muted { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #5D5952; }
+  .body { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16.5px; fill: #1F2E46; }
+  .body-sm { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 15px; fill: #1F2E46; }
+  .it-navy { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16.5px; font-style: italic; fill: #1F2E46; }
+  .it-bronze { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16px; font-style: italic; fill: #8A5E2A; }
+  .it-muted { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 15.5px; font-style: italic; fill: #5D5952; }
+  .cross { font-family: 'Lato', 'Liberation Sans', sans-serif; font-size: 20px; font-weight: 700; fill: #8A5E2A; }
+</style>
+  <defs>
+  <marker id="arr-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#1F2E46"/>
+  </marker>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#8A5E2A"/>
+  </marker>
+  <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#7D756A"/>
+  </marker>
+</defs>
+  <rect x="0" y="0" width="960" height="580" fill="#FFFFFF"/>
+  
+  <text x="480" y="40" text-anchor="middle" class="kicker">LA DÉSIGNATION N’EST PAS UN AUTOCOLLANT</text>
+
+  <!-- Left panel: The sticker picture -->
+  <rect x="22" y="64" width="446" height="486" rx="10" fill="#FFFFFF" stroke="#B9A589" stroke-width="1.6"/>
+  <text x="245" y="106" text-anchor="middle" class="h-muted">L’image de l’autocollant</text>
+  <text x="245" y="136" text-anchor="middle" class="it-muted">(erronée)</text>
+
+  <!-- Solid navy jar silhouette -->
+  <rect x="172" y="170" width="146" height="22" rx="5" fill="#1F2E46"/>
+  <rect x="154" y="188" width="182" height="218" rx="18" fill="#1F2E46"/>
+  <!-- Tilted white sticker with bronze border reading « sucre » -->
+  <g transform="translate(245, 298) rotate(-8)">
+    <rect x="-72" y="-26" width="144" height="52" rx="6" fill="#FFFFFF" stroke="#8A5E2A" stroke-width="2.2"/>
+    <text x="0" y="8" text-anchor="middle" class="it-bronze" style="font-size: 22px;">« sucre »</text>
+  </g>
+
+  <text x="245" y="454" text-anchor="middle" class="body">un objet tout prêt,</text>
+  <text x="245" y="478" text-anchor="middle" class="body">avec un nom collé dessus</text>
+  <text x="245" y="520" text-anchor="middle" class="it-muted">l’objet d’abord, l’étiquette ensuite</text>
+
+  <!-- Right panel: Designation without a pre-given object -->
+  <rect x="492" y="64" width="446" height="486" rx="10" fill="#FFFFFF" stroke="#B9A589" stroke-width="1.6"/>
+  <text x="715" y="106" text-anchor="middle" class="h-navy">La désignation sans</text>
+  <text x="715" y="134" text-anchor="middle" class="h-navy">objet pré-donné</text>
+
+  <!-- Large dashed circle filled organically with cup qualities & labels -->
+  <circle cx="715" cy="292" r="134" fill="#F4F0E8" stroke="#1F2E46" stroke-width="2.4" stroke-dasharray="7,6"/>
+  <text x="715" y="232" text-anchor="middle" class="it-bronze" style="font-size: 24px;">tasse</text>
+  <text x="715" y="268" text-anchor="middle" class="body">émail accrochant la lumière</text>
+  <text x="646" y="306" text-anchor="middle" class="it-bronze" style="font-size: 18px;">« anse »</text>
+  <text x="782" y="306" text-anchor="middle" class="body">chaleur</text>
+  <text x="715" y="344" text-anchor="middle" class="body">poids dans la main</text>
+  <text x="715" y="382" text-anchor="middle" class="it-bronze" style="font-size: 18px;">« café »</text>
+
+  <text x="715" y="456" text-anchor="middle" class="body">qualités vives et désignation</text>
+  <text x="715" y="480" text-anchor="middle" class="body">mêlées : nulle jointure, nulle couche dessous</text>
+  <text x="715" y="520" text-anchor="middle" class="it-muted">ressentie comme solide, et pourtant lumineuse, semblable à un rêve</text>
+
+</svg>

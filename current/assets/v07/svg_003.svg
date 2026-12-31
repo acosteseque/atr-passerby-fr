@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="188" aria-label="Three boxes on top: nectar for a god, water for a human, pus for a hungry ghost. Lines run down from each to one box below: a neutral river that is really there." role="img" viewBox="0 0 640 188">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="188" fill="#fcfcfa" />
+<rect class="box" height="44" rx="4" width="180" x="20" y="20" /><text class="t" text-anchor="middle" x="110" y="47" style="font-size:12.5px;">dieu : nectar</text>
+<rect class="box" height="44" rx="4" width="180" x="230" y="20" /><text class="t" text-anchor="middle" x="320" y="47">humain : eau</text>
+<rect class="box" height="44" rx="4" width="180" x="440" y="20" /><text class="t" text-anchor="middle" x="530" y="47">esprit avide : pus</text>
+<g class="ln"><line x1="110" x2="290" y1="64" y2="110" /><line x1="320" x2="320" y1="64" y2="110" /><line x1="530" x2="350" y1="64" y2="110" /></g>
+<rect class="box acc" height="44" rx="4" width="300" x="170" y="110" /><text class="h" text-anchor="middle" x="320" y="137">une rivière neutre, vraiment là</text>
+<text class="t muted" text-anchor="middle" x="320" y="174">Trois vues d’un seul original caché.</text>
+</svg>

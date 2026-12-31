@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="290" aria-label="Stance 22.1. La même recherche que pour le soi (chapitre 18) et le char. Contenir, être contenu et posséder supposent tous un Tathāgata déjà séparé des agrégats, ce que la deuxième option a écarté. La recherche s’achève sans rien trouver." role="img" viewBox="0 0 640 290">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="290" fill="#fcfcfa" />
+<rect class="box" height="170" rx="6" width="190" x="20" y="70" />
+<text class="h" text-anchor="middle" x="115" y="58">les cinq agrégats</text>
+<g class="t" text-anchor="middle"><text x="115" y="104" style="font-size:12.5px;">forme (corps)</text><text x="115" y="134">sensation</text><text x="115" y="164">perception</text><text x="115" y="194">formations</text><text x="115" y="224">conscience</text></g>
+<text class="h" text-anchor="middle" x="440" y="30">Le Tathāgata serait…</text>
+<g class="box"><rect height="40" rx="3" width="360" x="260" y="46" /><rect height="40" rx="3" width="360" x="260" y="94" /><rect height="40" rx="3" width="360" x="260" y="142" /><rect height="40" rx="3" width="360" x="260" y="190" /><rect height="40" rx="3" width="360" x="260" y="238" /></g>
+<g class="t">
+<text x="276" y="71" style="font-size:12.5px;">1. les agrégats : multiples, éphémères</text>
+<text x="276" y="119">2. autre qu’eux : trouvé séparément ?</text>
+<text x="276" y="167">3. le lieu où ils reposent</text>
+<text x="276" y="215">4. reposant en eux</text>
+<text x="276" y="263" style="font-size:11.5px;">5. leur possesseur</text>
+</g>
+<text class="t muted" text-anchor="middle" x="115" y="266">3–5 : deux choses séparées</text>
+<g class="x"><path d="M592 58l14 14M606 58l-14 14" /><path d="M592 106l14 14M606 106l-14 14" /><path d="M592 154l14 14M606 154l-14 14" /><path d="M592 202l14 14M606 202l-14 14" /><path d="M592 250l14 14M606 250l-14 14" /></g>
+</svg>

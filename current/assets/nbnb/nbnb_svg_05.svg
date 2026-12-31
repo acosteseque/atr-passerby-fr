@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="232" viewBox="0 0 660 232" role="img" aria-label="Trois panneaux. Nature propre : le papier est papier par lui-même. Nature autre : le papier reçoit sa nature du nuage, de l’arbre et du soleil, qui devraient chacun avoir une nature propre à prêter. Ni l’une ni l’autre : papier, nuage, arbre et soleil sont isolés ensemble, sans rien de possédé ni rien de prêté.">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; } .hd.j { fill: #9c6f18; } .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; } .rail.j { stroke: #d8be85; } .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; } .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; } .link.j { stroke: #b07c18; } .link.dash { stroke-dasharray: 4 3; }
+  .stc { font-size: 12px; font-weight: 700; fill: #ffffff; }
+  .stn { fill: #1a1d22; font-size: 12px; font-weight: 700; }
+  circle.st { fill: #1a1d22; stroke: #ffffff; stroke-width: 2; } text.st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="660" height="232" fill="#fcfcfa"/>
+<text class="h" text-anchor="middle" x="110" y="22" style="font-size:14px">Nature propre</text>
+<rect class="box acc" height="46" rx="4" width="130" x="45" y="84"/><text class="t" text-anchor="middle" x="110" y="104">papier</text><text class="t muted" text-anchor="middle" x="110" y="121" style="font-size:11.5px">papier par lui-même</text>
+<g class="x"><path d="M163 76l18 18M181 76l-18 18"/></g>
+<text class="t muted" text-anchor="middle" x="110" y="176" style="font-size:12px">Une nature à lui.</text>
+<text class="t muted" text-anchor="middle" x="110" y="194" style="font-size:12px">Alors il n’aurait pas</text>
+<text class="t muted" text-anchor="middle" x="110" y="212" style="font-size:12px">besoin de dépendre.</text>
+<line class="rule" x1="220" x2="220" y1="10" y2="222"/>
+<text class="h" text-anchor="middle" x="330" y="22" style="font-size:14px">Nature autre</text>
+<rect class="box" height="28" rx="4" width="56" x="238" y="40"/><text class="t" text-anchor="middle" x="266" y="59" style="font-size:11.5px">nuage</text>
+<rect class="box" height="28" rx="4" width="56" x="302" y="40"/><text class="t" text-anchor="middle" x="330" y="59" style="font-size:11.5px">arbre</text>
+<rect class="box" height="28" rx="4" width="56" x="366" y="40"/><text class="t" text-anchor="middle" x="394" y="59" style="font-size:11.5px">soleil</text>
+<line class="ln" x1="266" x2="310" y1="68" y2="98"/><line class="ln" x1="330" x2="330" y1="68" y2="98"/><line class="ln" x1="394" x2="350" y1="68" y2="98"/>
+<rect class="box acc" height="46" rx="4" width="130" x="265" y="98"/><text class="t" text-anchor="middle" x="330" y="118">papier</text><text class="t muted" text-anchor="middle" x="330" y="135" style="font-size:11.5px">papier par les autres</text>
+<g class="x"><path d="M383 90l18 18M401 90l-18 18"/></g>
+<text class="t muted" text-anchor="middle" x="330" y="176" style="font-size:11.5px">Une nature prêtée par d’autres.</text>
+<text class="t muted" text-anchor="middle" x="330" y="194" style="font-size:11px">Mais les prêteurs auraient besoin</text>
+<text class="t muted" text-anchor="middle" x="330" y="212" style="font-size:11px">d’une nature propre à prêter.</text>
+<line class="rule" x1="440" x2="440" y1="10" y2="222"/>
+<text class="h" text-anchor="middle" x="550" y="22" style="font-size:14px">Ni l’une ni l’autre</text>
+<rect class="dash" height="34" rx="17" width="84" x="458" y="52"/><text class="t" text-anchor="middle" x="500" y="74">papier</text>
+<rect class="dash" height="34" rx="17" width="84" x="558" y="52"/><text class="t" text-anchor="middle" x="600" y="74">nuage</text>
+<rect class="dash" height="34" rx="17" width="84" x="458" y="100"/><text class="t" text-anchor="middle" x="500" y="122">arbre</text>
+<rect class="dash" height="34" rx="17" width="84" x="558" y="100"/><text class="t" text-anchor="middle" x="600" y="122">soleil</text>
+<text class="t muted" text-anchor="middle" x="550" y="176" style="font-size:12px">Isolés ensemble.</text>
+<text class="t muted" text-anchor="middle" x="550" y="194" style="font-size:12px">Rien de possédé,</text>
+<text class="t muted" text-anchor="middle" x="550" y="212" style="font-size:12px">rien de prêté.</text>
+</svg>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580">
+  <style>
+  .kicker { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16px; letter-spacing: 2.2px; fill: #8A5E2A; }
+  .h-navy { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #1F2E46; }
+  .h-bronze { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #8A5E2A; }
+  .h-muted { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #5D5952; }
+  .body { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16.5px; fill: #1F2E46; }
+  .body-sm { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 15px; fill: #1F2E46; }
+  .it-navy { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16.5px; font-style: italic; fill: #1F2E46; }
+  .it-bronze { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16px; font-style: italic; fill: #8A5E2A; }
+  .it-muted { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 15.5px; font-style: italic; fill: #5D5952; }
+  .cross { font-family: 'Lato', 'Liberation Sans', sans-serif; font-size: 20px; font-weight: 700; fill: #8A5E2A; }
+</style>
+  <defs>
+  <marker id="arr-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#1F2E46"/>
+  </marker>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#8A5E2A"/>
+  </marker>
+  <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#7D756A"/>
+  </marker>
+</defs>
+  <rect x="0" y="0" width="960" height="580" fill="#FFFFFF"/>
+  
+  <text x="480" y="40" text-anchor="middle" class="kicker">TROIS IMAGES DES CHOSES ET DES RELATIONS</text>
+
+  <!-- Panel 1: Substantialisme -->
+  <rect x="22" y="64" width="294" height="456" rx="10" fill="#FFFFFF" stroke="#B9A589" stroke-width="1.6"/>
+  <text x="169" y="102" text-anchor="middle" class="h-navy">Substantialisme</text>
+  <!-- 4 solid dark-navy circles connected by thin tan lines -->
+  <line x1="98" y1="186" x2="242" y2="174" stroke="#B9A589" stroke-width="2"/>
+  <line x1="242" y1="174" x2="254" y2="314" stroke="#B9A589" stroke-width="2"/>
+  <line x1="254" y1="314" x2="118" y2="318" stroke="#B9A589" stroke-width="2"/>
+  <line x1="118" y1="318" x2="98" y2="186" stroke="#B9A589" stroke-width="2"/>
+  <circle cx="98" cy="186" r="28" fill="#1F2E46"/>
+  <circle cx="242" cy="174" r="28" fill="#1F2E46"/>
+  <circle cx="118" cy="318" r="28" fill="#1F2E46"/>
+  <circle cx="254" cy="314" r="28" fill="#1F2E46"/>
+  <text x="169" y="384" text-anchor="middle" class="it-muted">1ᵉʳ : les choses · 2ᵉ : les liens</text>
+  <text x="169" y="424" text-anchor="middle" class="body">Les choses existent d’abord ;</text>
+  <text x="169" y="448" text-anchor="middle" class="body">les relations s’ajoutent</text>
+  <text x="169" y="472" text-anchor="middle" class="body">ensuite.</text>
+
+  <!-- Panel 2: La relation comme fondement -->
+  <rect x="333" y="64" width="294" height="456" rx="10" fill="#FFFFFF" stroke="#B9A589" stroke-width="1.6"/>
+  <text x="480" y="102" text-anchor="middle" class="h-navy">Relation comme fondement</text>
+  <!-- Hatched bronze ground line + 3 upward arrows + 3 hollow navy circles -->
+  <line x1="354" y1="340" x2="606" y2="340" stroke="#8A5E2A" stroke-width="2.4"/>
+  <g stroke="#8A5E2A" stroke-width="1.4">
+    <line x1="364" y1="340" x2="352" y2="358"/><line x1="392" y1="340" x2="380" y2="358"/>
+    <line x1="420" y1="340" x2="408" y2="358"/><line x1="448" y1="340" x2="436" y2="358"/>
+    <line x1="476" y1="340" x2="464" y2="358"/><line x1="504" y1="340" x2="492" y2="358"/>
+    <line x1="532" y1="340" x2="520" y2="358"/><line x1="560" y1="340" x2="548" y2="358"/>
+    <line x1="588" y1="340" x2="576" y2="358"/>
+  </g>
+  <line x1="404" y1="340" x2="404" y2="216" stroke="#8A5E2A" stroke-width="2" marker-end="url(#arr-b)"/>
+  <line x1="480" y1="340" x2="480" y2="194" stroke="#8A5E2A" stroke-width="2" marker-end="url(#arr-b)"/>
+  <line x1="556" y1="340" x2="556" y2="228" stroke="#8A5E2A" stroke-width="2" marker-end="url(#arr-b)"/>
+  <circle cx="404" cy="186" r="24" fill="#FFFFFF" stroke="#1F2E46" stroke-width="2.2"/>
+  <circle cx="480" cy="164" r="24" fill="#FFFFFF" stroke="#1F2E46" stroke-width="2.2"/>
+  <circle cx="556" cy="198" r="24" fill="#FFFFFF" stroke="#1F2E46" stroke-width="2.2"/>
+  <text x="480" y="384" text-anchor="middle" class="it-bronze">le réseau : une nouvelle strate</text>
+  <text x="480" y="424" text-anchor="middle" class="body">La relation vient en premier ;</text>
+  <text x="480" y="448" text-anchor="middle" class="body">les choses en sont</text>
+  <text x="480" y="472" text-anchor="middle" class="body">faites.</text>
+
+  <!-- Panel 3: Désignées ensemble -->
+  <rect x="644" y="64" width="294" height="456" rx="10" fill="#FFFFFF" stroke="#B9A589" stroke-width="1.6"/>
+  <text x="791" y="102" text-anchor="middle" class="h-navy">Désignées ensemble</text>
+  <!-- 4 dashed circles interconnected by dashed edges + diagonals -->
+  <g stroke="#1F2E46" stroke-width="1.8" stroke-dasharray="6,5">
+    <line x1="720" y1="186" x2="866" y2="174"/>
+    <line x1="866" y1="174" x2="876" y2="314"/>
+    <line x1="876" y1="314" x2="736" y2="318"/>
+    <line x1="736" y1="318" x2="720" y2="186"/>
+    <line x1="720" y1="186" x2="876" y2="314"/>
+    <line x1="866" y1="174" x2="736" y2="318"/>
+  </g>
+  <circle cx="720" cy="186" r="26" fill="#FFFFFF" stroke="#1F2E46" stroke-width="2.2" stroke-dasharray="6,5"/>
+  <circle cx="866" cy="174" r="26" fill="#FFFFFF" stroke="#1F2E46" stroke-width="2.2" stroke-dasharray="6,5"/>
+  <circle cx="736" cy="318" r="26" fill="#FFFFFF" stroke="#1F2E46" stroke-width="2.2" stroke-dasharray="6,5"/>
+  <circle cx="876" cy="314" r="26" fill="#FFFFFF" stroke="#1F2E46" stroke-width="2.2" stroke-dasharray="6,5"/>
+  <text x="791" y="384" text-anchor="middle" class="it-muted">rien en dessous</text>
+  <text x="791" y="424" text-anchor="middle" class="body">Relation et relata ne surgissent</text>
+  <text x="791" y="448" text-anchor="middle" class="body">que l’un par l’autre ;</text>
+  <text x="791" y="472" text-anchor="middle" class="body">aucun ne vient en premier.</text>
+
+  <!-- Bottom legend -->
+  <text x="480" y="556" text-anchor="middle" class="it-muted">Plein = tenu pour subsistant par soi. Pointillé = désigné, introuvable quand on le cherche.</text>
+
+</svg>

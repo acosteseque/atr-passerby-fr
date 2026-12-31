@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="Les quatre pôles de l’épreuve du chapitre. Comme au chapitre 1, refuser les quatre ne constitue pas une cinquième théorie du nirvāṇa. Cela ôte le présupposé selon lequel le nirvāṇa serait quelque chose à localiser." height="280" role="img" viewBox="0 0 640 280" width="640">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="280" fill="#fcfcfa" />
+<g class="box"><rect height="105" rx="4" width="290" x="20" y="30" /><rect height="105" rx="4" width="290" x="330" y="30" /><rect height="105" rx="4" width="290" x="20" y="150" /><rect height="105" rx="4" width="290" x="330" y="150" /></g>
+<g class="h"><text x="40" y="60">Une chose (25.4–6)</text><text x="350" y="60">Une absence (25.7–8)</text><text x="40" y="180" style="font-size:11.7px;">Les deux (25.11–14)</text><text x="350" y="180" style="font-size:9.6px;">Ni l’un ni l’autre (25.15–16)</text></g>
+<g class="t">
+<text x="40" y="86">Elle vieillirait et mourrait, née</text><text x="40" y="104">de conditions, dépendante. Une</text><text x="40" y="122">chose de plus qui s’use.</text>
+<text x="350" y="86">Une absence est l’absence d’une</text><text x="350" y="104">chose. Sans chose, rien qui soit</text><text x="350" y="122">absent. Elle dépend aussi.</text>
+<text x="40" y="206">Quelque chose et rien en un même</text><text x="40" y="224">lieu, comme lumière et ténèbres.</text><text x="40" y="242" style="font-size:10.4px;">Les deux moitiés dépendent.</text>
+<text x="350" y="206">« Ni l’un ni l’autre » est bâti</text><text x="350" y="224" style="font-size:12.5px;">sur « chose » et « absence ». Qui</text><text x="350" y="242" style="font-size:10.7px;">connaîtrait un tel état ?</text>
+</g>
+<g class="x"><path d="M282 42l16 16M298 42l-16 16" /><path d="M592 42l16 16M608 42l-16 16" /><path d="M282 162l16 16M298 162l-16 16" /><path d="M592 162l16 16M608 162l-16 16" /></g>
+<text class="t muted" text-anchor="middle" x="320" y="20" style="font-size:11.0px;">Toute façon de prendre le nirvāṇa pour quelque chose de trouvé</text>
+</svg>

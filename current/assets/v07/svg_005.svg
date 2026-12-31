@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="265" aria-label="Three subtle-body maps side by side: Taoist inner alchemy (a loop through Governing and Conception Vessels), Indian tantra (a column through six wheels to reunite Shakti and Shiva), and Tibetan Vajrayana (three channels dissolving winds at the heart into clear light)." role="img" viewBox="0 0 680 265">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="680" height="265" fill="#fcfcfa" />
+<g><rect class="box" height="190" rx="4" width="200" x="15" y="14" /> <text class="h" style="font-size:14.4px" text-anchor="middle" x="115" y="38">1. Alchimie interne taoïste</text> <text class="t muted" style="font-size:11px" text-anchor="middle" x="115" y="58">Trois champs (丹田) · Deux vaisseaux</text> <text class="t" style="font-size:11.7px" text-anchor="middle" x="115" y="92">Forme : une boucle (小周天)</text> <text class="t" style="font-size:11.5px" text-anchor="middle" x="115" y="112">Monte par le dos (督脉),</text> <text class="t" style="font-size:12px" text-anchor="middle" x="115" y="130">descend devant (任脉)</text> <text class="h" style="font-size:12.5px" text-anchor="middle" x="115" y="162">Logique : renversement (逆)</text> <text class="t muted" style="font-size:11px" text-anchor="middle" x="115" y="182">Retour au Dao comme source</text></g>
+<g><rect class="box" height="190" rx="4" width="200" x="240" y="14" /> <text class="h" style="font-size:14px" text-anchor="middle" x="340" y="38">2. Haṭha et Tantra indiens</text> <text class="t muted" style="font-size:11px" text-anchor="middle" x="340" y="58">Suṣumnā · Six roues · Trois nœuds</text> <text class="t" style="font-size:12.3px" text-anchor="middle" x="340" y="92">Forme : une colonne verticale</text> <text class="t" style="font-size:12px" text-anchor="middle" x="340" y="112">Souffle et verrous éveillent</text> <text class="t" style="font-size:9.6px" text-anchor="middle" x="340" y="130">kuṇḍalinī de la base au sommet</text> <text class="h" style="font-size:14.1px" text-anchor="middle" x="340" y="162">Logique : réunion</text> <text class="t muted" style="font-size:11px" text-anchor="middle" x="340" y="182">Śakti unie à Śiva au sommet</text></g>
+<g><rect class="box acc" height="190" rx="4" width="200" x="465" y="14" /> <text class="h" style="font-size:14px" text-anchor="middle" x="565" y="38">3. Vajrayāna tibétain</text> <text class="t muted" style="font-size:11px" text-anchor="middle" x="565" y="58">Canaux · vents · gouttes</text> <text class="t" style="font-size:12px" text-anchor="middle" x="565" y="92">Forme : trois canaux parallèles</text> <text class="t" style="font-size:12px" text-anchor="middle" x="565" y="112">Chaleur au nombril, goutte du</text> <text class="t" style="font-size:12px" text-anchor="middle" x="565" y="130">sommet, vents dissous au cœur</text> <text class="h" style="font-size:14.4px" text-anchor="middle" x="565" y="162">Logique : dissolution</text> <text class="t muted" style="font-size:11px" text-anchor="middle" x="565" y="182">Quatre vides et claire lumière</text></g>
+<text class="h" style="font-size:13px" text-anchor="middle" x="340" y="232">Méthode partagée : posture, rétention du souffle, axe, chaleur interne et lumière.</text> <text class="t muted" style="font-size:12px" text-anchor="middle" x="340" y="252">Elles divergent sur la vue : retour à une source, ou voir qu’il n’y eut jamais ni source ni porteur.</text>
+</svg>

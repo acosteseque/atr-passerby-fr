@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" aria-label="Stances 27.4–8. Le soi n’est ni les agrégats ni quelque chose d’autre qu’eux. Ce qui demeure est le soi désigné en dépendance d’eux, comme le char sur ses parties : introuvable lorsqu’on le cherche, et pourtant capable d’agir." role="img" viewBox="0 0 640 230">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="230" fill="#fcfcfa" />
+<rect class="box acc" height="46" rx="4" width="140" x="250" y="20" /><text class="h" text-anchor="middle" x="320" y="40">le soi</text><text class="t muted" text-anchor="middle" x="320" y="57">celui qui s’approprie</text>
+<rect class="box" height="46" rx="4" width="140" x="250" y="160" /><text class="h" text-anchor="middle" x="320" y="180">les agrégats</text><text class="t muted" text-anchor="middle" x="320" y="197" style="font-size:11.9px;">ce qui est approprié</text>
+<g class="box"><rect height="56" rx="4" width="180" x="20" y="88" /><rect height="56" rx="4" width="180" x="440" y="88" /></g>
+<text class="h" text-anchor="middle" x="110" y="110">le même ?</text><text class="t" text-anchor="middle" x="110" y="128" style="font-size:10.4px;">ils surgissent et passent</text>
+<text class="h" text-anchor="middle" x="530" y="110">autre ?</text><text class="t" text-anchor="middle" x="530" y="128" style="font-size:12.5px;">jamais trouvé séparé</text>
+<g class="x"><path d="M178 94l14 14M192 94l-14 14" /><path d="M598 94l14 14M612 94l-14 14" /></g>
+<line class="ln" x1="320" x2="320" y1="70" y2="156" />
+<g class="dash"><path d="M246 43 H110 V84" /><path d="M110 148 V183 H246" /><path d="M394 43 H530 V84" /><path d="M530 148 V183 H394" /></g>
+<text class="t" x="330" y="106">désigné en</text><text class="t" x="330" y="122">dépendance de</text>
+<text class="t muted" text-anchor="middle" x="320" y="226">ni le même, ni autre, et non pas rien (27.8)</text>
+</svg>

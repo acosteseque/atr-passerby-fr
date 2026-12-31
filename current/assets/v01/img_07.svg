@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580">
+  <style>
+  .kicker { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16px; letter-spacing: 2.2px; fill: #8A5E2A; }
+  .h-navy { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #1F2E46; }
+  .h-bronze { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #8A5E2A; }
+  .h-muted { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #5D5952; }
+  .body { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16.5px; fill: #1F2E46; }
+  .body-sm { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 15px; fill: #1F2E46; }
+  .it-navy { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16.5px; font-style: italic; fill: #1F2E46; }
+  .it-bronze { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16px; font-style: italic; fill: #8A5E2A; }
+  .it-muted { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 15.5px; font-style: italic; fill: #5D5952; }
+  .cross { font-family: 'Lato', 'Liberation Sans', sans-serif; font-size: 20px; font-weight: 700; fill: #8A5E2A; }
+</style>
+  <defs>
+  <marker id="arr-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#1F2E46"/>
+  </marker>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#8A5E2A"/>
+  </marker>
+  <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#7D756A"/>
+  </marker>
+</defs>
+  <rect x="0" y="0" width="960" height="580" fill="#FFFFFF"/>
+  
+  <text x="480" y="40" text-anchor="middle" class="kicker">BOIS DE CHAUFFAGE ET CENDRE</text>
+
+  <!-- Top section: La représentation habituelle -->
+  <text x="36" y="92" class="h-muted">La représentation habituelle</text>
+
+  <rect x="118" y="118" width="210" height="52" rx="10" fill="#FFFFFF" stroke="#5D5952" stroke-width="1.8"/>
+  <text x="223" y="150" text-anchor="middle" class="body" style="fill: #5D5952;">bois de chauffage</text>
+
+  <rect x="632" y="118" width="210" height="52" rx="10" fill="#FFFFFF" stroke="#5D5952" stroke-width="1.8"/>
+  <text x="737" y="150" text-anchor="middle" class="body" style="fill: #5D5952;">cendre</text>
+
+  <!-- Curved arrow between them -->
+  <path d="M 332 144 Q 480 96 624 144" fill="none" stroke="#5D5952" stroke-width="2" marker-end="url(#arr-g)"/>
+  <text x="480" y="106" text-anchor="middle" class="it-muted">une même matière transportée</text>
+
+  <!-- Continuous timeline bar -->
+  <line x1="60" y1="184" x2="896" y2="184" stroke="#5D5952" stroke-width="2" marker-end="url(#arr-g)"/>
+  <text x="890" y="212" text-anchor="end" class="it-muted">temps</text>
+
+  <!-- Large bronze X crossing out the transfer -->
+  <line x1="378" y1="90" x2="582" y2="226" stroke="#8A5E2A" stroke-width="3.2" stroke-linecap="round"/>
+  <line x1="582" y1="90" x2="378" y2="226" stroke="#8A5E2A" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- Horizontal divider -->
+  <line x1="36" y1="262" x2="924" y2="262" stroke="#B9A589" stroke-width="1.2"/>
+
+  <!-- Bottom section: Dōgen (Genjōkōan) -->
+  <text x="36" y="306" class="h-navy">Dōgen (Genjōkōan)</text>
+
+  <rect x="88" y="330" width="302" height="154" rx="10" fill="#F4F0E8" stroke="#1F2E46" stroke-width="2.2" stroke-dasharray="7,5"/>
+  <text x="239" y="382" text-anchor="middle" class="h-navy">bois de chauffage</text>
+  <text x="239" y="420" text-anchor="middle" class="it-navy">demeure dans sa propre</text>
+  <text x="239" y="446" text-anchor="middle" class="it-navy">position de dharma</text>
+
+  <!-- Center dotted cutoff lines -->
+  <line x1="414" y1="366" x2="546" y2="366" stroke="#8A5E2A" stroke-width="2" stroke-dasharray="3,6"/>
+  <text x="480" y="402" text-anchor="middle" class="it-bronze">avant et après</text>
+  <text x="480" y="426" text-anchor="middle" class="it-bronze">tranchés</text>
+  <line x1="414" y1="448" x2="546" y2="448" stroke="#8A5E2A" stroke-width="2" stroke-dasharray="3,6"/>
+
+  <rect x="570" y="330" width="302" height="154" rx="10" fill="#F4F0E8" stroke="#1F2E46" stroke-width="2.2" stroke-dasharray="7,5"/>
+  <text x="721" y="382" text-anchor="middle" class="h-navy">cendre</text>
+  <text x="721" y="420" text-anchor="middle" class="it-navy">demeure dans sa propre</text>
+  <text x="721" y="446" text-anchor="middle" class="it-navy">position de dharma</text>
+
+  <!-- Footer -->
+  <text x="480" y="528" text-anchor="middle" class="it-navy">Aucune substance ne passe entre eux ; aucune ligne du temps ne court en dessous.</text>
+  <text x="480" y="554" text-anchor="middle" class="it-navy">Les positions, elles aussi, sont désignées, non trouvées.</text>
+
+</svg>

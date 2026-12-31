@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="356" viewBox="0 0 660 356" role="img" aria-label="Trois bandes. Haut, barré : deux cases solides, Événement A et Événement B, reliées par un trait pointillé « continuité, je : juste un mot ». Clichés solides et fausse colle. Milieu, barré : une barre solide marquée courant, propriétaire, voyageur, témoin sous des événements pointillés : un porteur en dessous. Bas : trois formes pointillées sans barre ni flèche : événement A, le lien « ce chêne » ou simple « je », et événement B, chacun désigné : tous trois dépendent et fonctionnent.">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; } .hd.j { fill: #9c6f18; } .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; } .rail.j { stroke: #d8be85; } .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; } .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; } .link.j { stroke: #b07c18; } .link.dash { stroke-dasharray: 4 3; }
+  .stc { font-size: 12px; font-weight: 700; fill: #ffffff; }
+  .stn { fill: #1a1d22; font-size: 12px; font-weight: 700; }
+  circle.st { fill: #1a1d22; stroke: #ffffff; stroke-width: 2; } text.st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="660" height="356" fill="#fcfcfa"/>
+<text class="h" text-anchor="middle" x="330" y="19" style="font-size:14px">Lecture substantialiste 1 : clichés solides, fausse colle</text>
+<rect class="box acc" height="38" rx="4" width="150" x="60" y="32"/><text class="t" text-anchor="middle" x="135" y="56" style="font-size:12px">Événement A (solide)</text>
+<rect class="box acc" height="38" rx="4" width="150" x="450" y="32"/><text class="t" text-anchor="middle" x="525" y="56" style="font-size:12px">Événement B (solide)</text>
+<line class="dash" x1="210" x2="450" y1="51" y2="51"/>
+<text class="t muted" text-anchor="middle" x="330" y="44" style="font-size:11.5px">« continuité », « je » : juste un mot</text>
+<g class="x"><path d="M588 24l16 16M604 24l-16 16"/></g>
+<text class="t muted" text-anchor="middle" x="330" y="92" style="font-size:11.5px">Les événements restent debout ; seul le lien est dit vide. Mène à « personne du tout ».</text>
+<line class="rule" x1="18" x2="642" y1="106" y2="106"/>
+<text class="h" text-anchor="middle" x="330" y="128" style="font-size:14px">Lecture substantialiste 2 : un porteur en dessous</text>
+<rect class="dash" height="28" rx="14" width="130" x="100" y="140"/><text class="t" text-anchor="middle" x="165" y="159" style="font-size:12.5px">événement A</text>
+<rect class="dash" height="28" rx="14" width="130" x="430" y="140"/><text class="t" text-anchor="middle" x="495" y="159" style="font-size:12.5px">événement B</text>
+<rect class="box acc" height="30" rx="15" width="540" x="60" y="174"/><text class="t" text-anchor="middle" x="330" y="194" style="font-size:12.5px">un courant · un propriétaire · un voyageur · un témoin</text>
+<g class="x"><path d="M588 166l16 16M604 166l-16 16"/></g>
+<text class="t muted" text-anchor="middle" x="330" y="226" style="font-size:11.5px">Le lien devient un quelque chose qui traverse. Mène à « celui qui ne meurt jamais ».</text>
+<line class="rule" x1="18" x2="642" y1="240" y2="240"/>
+<text class="h" text-anchor="middle" x="330" y="262" style="font-size:13.5px">Lecture non-substantialiste : événements et lien tous deux désignés</text>
+<rect class="dash" height="34" rx="17" width="170" x="24" y="276"/><text class="t" text-anchor="middle" x="109" y="298" style="font-size:12px">événement A (désigné)</text>
+<rect class="dash" height="34" rx="17" width="236" x="212" y="276"/><text class="t" text-anchor="middle" x="330" y="298" style="font-size:11.5px">« ce chêne », simple « je » (désigné)</text>
+<rect class="dash" height="34" rx="17" width="170" x="466" y="276"/><text class="t" text-anchor="middle" x="551" y="298" style="font-size:12px">événement B (désigné)</text>
+<text class="t muted" text-anchor="middle" x="330" y="332" style="font-size:11.5px">Aucun instant solide, aucune colle, aucun porteur. Tous trois dépendent et fonctionnent.</text>
+<text class="t muted" text-anchor="middle" x="330" y="349" style="font-size:12px">Toujours un dessin : les trois formes ne sont pas trois choses.</text>
+</svg>

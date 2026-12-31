@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" aria-label="Stance 14.8. Des choses subsistant par elles-mêmes ne peuvent être ni une (pas de rencontre) ni deux (pas de passage). Les choses se rencontrent, et aucun côté ne se trouve doté d’une frontière qui lui soit propre : elles sont désignées ensemble, comme dans l’exposé de l’interaction proposé par le livre principal." role="img" viewBox="0 0 640 220">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="220" fill="#fcfcfa" />
+<text class="h" text-anchor="middle" x="110" y="24">Un seul</text>
+<text class="h" text-anchor="middle" x="320" y="24">Deux, clos</text>
+<text class="h" text-anchor="middle" x="530" y="24" style="font-size:11.1px;">Ni l’un ni l’autre</text>
+<line class="rule" x1="215" x2="215" y1="40" y2="205" /><line class="rule" x1="425" x2="425" y1="40" y2="205" />
+<circle class="box" cx="110" cy="100" r="38" /><text class="t" text-anchor="middle" x="110" y="105">A</text>
+<text class="t" text-anchor="middle" x="110" y="168" style="font-size:12.5px;">rien à rencontrer :</text><text class="t" text-anchor="middle" x="110" y="186" style="font-size:11.3px;">pas une rencontre</text>
+<circle class="box" cx="268" cy="100" r="34" /><text class="t" text-anchor="middle" x="268" y="105">A</text>
+<circle class="box" cx="372" cy="100" r="34" /><text class="t" text-anchor="middle" x="372" y="105">B</text>
+<text class="t" text-anchor="middle" x="320" y="168" style="font-size:11.3px;">un fossé que rien</text><text class="t" text-anchor="middle" x="320" y="186" style="font-size:9.6px;">ne peut franchir</text>
+<circle class="dash" cx="505" cy="100" r="34" /><circle class="dash" cx="555" cy="100" r="34" />
+<text class="t" text-anchor="middle" x="530" y="168">sans bords propres :</text><text class="t" text-anchor="middle" x="530" y="186">rencontre désignée</text>
+<g class="x"><path d="M180 50l14 14M194 50l-14 14" /><path d="M390 50l14 14M404 50l-14 14" /></g>
+</svg>

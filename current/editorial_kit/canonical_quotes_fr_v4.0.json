@@ -1,0 +1,84 @@
+{
+  "version": "4.1",
+  "purpose": "Formules et citations canoniques verrouillées à propager à l’identique dans les 9 volumes.",
+  "quotes": [
+    {
+      "id": "conditionality_sn12_21",
+      "source": "SN 12.21 / MMK 1.10 (formule de la conditionnalité)",
+      "en": "When this is, that is; from the arising of this, that arises; when this is not, that is not; from the cessation of this, that ceases.",
+      "fr": "Quand ceci est, cela est ; du surgissement de ceci, cela surgit ; quand ceci n’est pas, cela n’est pas ; de la cessation de ceci, cela cesse."
+    },
+    {
+      "id": "mmk_homage_eight_extremes",
+      "source": "Nāgārjuna, MMK, stances d’hommage (les huit extrêmes)",
+      "en": "Without cessation, without arising, without annihilation, without permanence, neither one nor many, without coming and without going: […] the pacification of elaborations, peace.",
+      "fr": "Sans cessation, sans surgissement, sans anéantissement, sans permanence, ni un ni multiple, sans venue et sans départ : […] l’apaisement des élaborations, la paix."
+    },
+    {
+      "id": "mmk_1_1",
+      "source": "Nāgārjuna, MMK 1.1 (tétralemme causal)",
+      "en": "Not from itself, not from another, not from both, nor without cause: never anywhere is any thing of any kind found to have arisen.",
+      "fr": "Ni de soi-même, ni d’un autre, ni des deux, ni sans cause : jamais, nulle part, on ne trouve qu’une chose, quelle qu’elle soit, ait surgi."
+    },
+    {
+      "id": "mmk_15_2",
+      "source": "Nāgārjuna, MMK 15.2 (définition de svabhāva)",
+      "en": "Own-nature is unfabricated and does not depend on anything else.",
+      "fr": "La nature propre est non fabriquée et ne dépend de rien d’autre."
+    },
+    {
+      "id": "mmk_18_5",
+      "source": "Nāgārjuna, MMK 18.5 (karmakleśa / vikalpa / prapañca)",
+      "en": "Action and afflictions come from conceptual construction, and these come from elaboration. Elaboration stops in emptiness.",
+      "fr": "L’action et les afflictions viennent des constructions conceptuelles, et celles-ci viennent de l’élaboration. L’élaboration cesse dans la vacuité."
+    },
+    {
+      "id": "mmk_24_18",
+      "source": "Nāgārjuna, MMK 24.18 (les deux vérités / la Voie du Milieu)",
+      "en": "Whatever is dependently arisen, that we call emptiness. That is dependent designation; that itself is the Middle Way.",
+      "fr": "Tout ce qui surgit en dépendance, voilà ce que nous appelons vacuité. Cela est désignation dépendante ; cela même est la Voie du Milieu."
+    },
+    {
+      "id": "mmk_25_19_20",
+      "source": "Nāgārjuna, MMK 25.19–20 (saṃsāra et nirvāṇa)",
+      "en": "Between the two, not even the slightest gap is found.",
+      "fr": "Entre les deux, on ne trouve pas même le plus infime écart."
+    },
+    {
+      "id": "bahiya_sutta",
+      "source": "Bāhiya Sutta (Udāna 1.10)",
+      "en": "In the seen, only the seen; in the heard, only the heard; in the sensed, only the sensed; in the cognised, only the cognised.",
+      "fr": "Dans le vu, seulement le vu ; dans l’entendu, seulement l’entendu ; dans le senti, seulement le senti ; dans le connu, seulement le connu."
+    },
+    {
+      "id": "koan_director_v5",
+      "source": "Kōan directeur (Tome IV)",
+      "en": "This moment ceases as it arises. Does it arise, or does it cease?",
+      "fr": "Cet instant cesse en surgissant. Cela surgit-il, ou cela cesse-t-il ?"
+    },
+    {
+      "id": "visuddhimagga_16_90",
+      "source": "Buddhaghosa, Visuddhimagga XVI.90",
+      "en": "There is suffering, but no one who suffers; there is doing, but no doer; there is extinction, but no one extinguished; there is a path, but no one who goes on it.",
+      "fr": "Il y a souffrance, mais personne qui souffre ; il y a action, mais aucun acteur ; il y a extinction, mais personne qui soit éteint ; il y a une voie, mais personne qui la parcourt."
+    },
+    {
+      "id": "dogen_markers",
+      "source": "Dōgen (Shōbōgenzō : Genjōkōan, Gabyō, Uji)",
+      "en": "firewood and ash / painted rice cake does not satisfy hunger / being-time (uji) / dharma position (jū hōi) / total exertion (gūjin)",
+      "fr": "bois de chauffage et cendre / un gâteau de riz peint ne rassasie pas la faim / être-temps (uji) / position de dharma (jū hōi) / exercice total (gūjin)"
+    },
+    {
+      "id": "avertissement_de_l_auteur",
+      "source": "Avertissement placé en tête des chapitres",
+      "en": "*All views and understanding here are my own, from my practice and contemplation. I do not represent any tradition, school or teacher. Where I report what a tradition holds, I try to report it fairly; where I part from it, I say so.*",
+      "fr": "*Toutes les vues et toute la compréhension exposées ici me sont propres, issues de ma pratique et de ma contemplation. Je ne représente aucune tradition, aucune école ni aucun maître. Là où je rapporte ce que soutient une tradition, je m’efforce d’en rendre compte fidèlement ; là où je m’en écarte, je le dis.*"
+    },
+    {
+      "id": "mmk_24_18_variante",
+      "source": "MMK 24.18, autre formulation de l’auteur",
+      "en": "Dependent arising is what we call emptiness. That is a designation in dependence, and that itself is the middle way.",
+      "fr": "L’apparition dépendante, voilà ce que nous appelons vacuité. Cela est désignation dépendante ; cela même est la Voie du Milieu."
+    }
+  ]
+}

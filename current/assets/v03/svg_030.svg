@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="Stance 9.5. Même schéma que pour l’agent et l’action au chapitre 8 : celui qui voit et le voir sont désignés ensemble, et ni l’un ni l’autre n’est la base sur laquelle l’autre repose." height="150" role="img" viewBox="0 0 640 150" width="640">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="150" fill="#fcfcfa" />
+<defs><marker id="ch-nagarjuna-9-examination-of-the-prior-entity_s1_m9b" markerHeight="7" markerWidth="7" orient="auto-start-reverse" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0 10 5 0 10z" fill="#1a1d22" /></marker></defs>
+<rect class="box" height="56" rx="4" width="150" x="100" y="34" /><text class="h" text-anchor="middle" x="175" y="60">quelqu’un</text><text class="t muted" text-anchor="middle" x="175" y="78" style="font-size:9.6px;">celui qui voit</text>
+<rect class="box acc" height="56" rx="4" width="150" x="390" y="34" /><text class="h" text-anchor="middle" x="465" y="60" style="font-size:11.8px;">quelque chose</text><text class="t muted" text-anchor="middle" x="465" y="78">un voir</text>
+<line class="ln" marker-end="url(#ch-nagarjuna-9-examination-of-the-prior-entity_s1_m9b)" x1="386" x2="254" y1="52" y2="52" /><line class="ln" marker-end="url(#ch-nagarjuna-9-examination-of-the-prior-entity_s1_m9b)" x1="254" x2="386" y1="74" y2="74" />
+<text class="t" text-anchor="middle" x="320" y="44">révèle</text><text class="t" text-anchor="middle" x="320" y="94">révèle</text>
+<text class="t muted" text-anchor="middle" x="320" y="132">Comment y aurait-il l’un sans l’autre ? (9.5)</text>
+</svg>

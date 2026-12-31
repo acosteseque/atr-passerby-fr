@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" aria-label="Stance 18.1. L’identité réduit le soi à des événements passagers ; la différence laisse un soi dépourvu de toute marque. Le soi que l’on tient pour acquis ne correspond ni à l’une ni à l’autre, et il n’existe aucune troisième voie où il puisse se tenir." role="img" viewBox="0 0 640 220">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="220" fill="#fcfcfa" />
+<text class="h" text-anchor="middle" x="160" y="24">Le soi est les agrégats</text>
+<text class="h" text-anchor="middle" x="480" y="24">Le soi est autre qu’eux</text>
+<line class="rule" x1="320" x2="320" y1="40" y2="205" />
+<g class="box"><rect height="44" rx="4" width="44" x="40" y="55" /><rect height="44" rx="4" width="44" x="92" y="55" /><rect height="44" rx="4" width="44" x="144" y="55" /><rect height="44" rx="4" width="44" x="196" y="55" /><rect height="44" rx="4" width="44" x="248" y="55" /></g>
+<g class="t" text-anchor="middle"><text x="62" y="82">corps</text><text x="114" y="82">sens.</text><text x="166" y="82">perc.</text><text x="218" y="82">form.</text><text x="270" y="82">cons.</text></g>
+<rect class="box acc" height="58" rx="6" width="260" x="36" y="48" />
+<text class="t" text-anchor="middle" x="166" y="128" style="font-size:10.2px;">« je » = ceux-ci</text>
+<text class="t" text-anchor="middle" x="166" y="160" style="font-size:11.1px;">un nouveau soi à chaque instant,</text><text class="t" text-anchor="middle" x="166" y="176">et cinq soi à la fois</text>
+<g class="box"><rect height="44" rx="4" width="44" x="360" y="55" /><rect height="44" rx="4" width="44" x="412" y="55" /><rect height="44" rx="4" width="44" x="464" y="55" /><rect height="44" rx="4" width="44" x="516" y="55" /><rect height="44" rx="4" width="44" x="568" y="55" /></g>
+<g class="t" text-anchor="middle"><text x="382" y="82">corps</text><text x="434" y="82">sens.</text><text x="486" y="82">perc.</text><text x="538" y="82">form.</text><text x="590" y="82">cons.</text></g>
+<circle class="dash" cx="486" cy="135" r="20" /><text class="t muted" text-anchor="middle" x="486" y="139">je ?</text>
+<text class="t" text-anchor="middle" x="486" y="176" style="font-size:12.5px;">ni corps, ni sensation, ni connaître :</text><text class="t" text-anchor="middle" x="486" y="192" style="font-size:12.5px;">rien à nommer « je », jamais trouvé</text>
+</svg>

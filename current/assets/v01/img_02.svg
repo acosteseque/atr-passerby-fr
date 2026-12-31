@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <style>
+  .kicker { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16px; letter-spacing: 2.2px; fill: #8A5E2A; }
+  .h-navy { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #1F2E46; }
+  .h-bronze { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #8A5E2A; }
+  .h-muted { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #5D5952; }
+  .body { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16.5px; fill: #1F2E46; }
+  .body-sm { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 15px; fill: #1F2E46; }
+  .it-navy { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16.5px; font-style: italic; fill: #1F2E46; }
+  .it-bronze { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16px; font-style: italic; fill: #8A5E2A; }
+  .it-muted { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 15.5px; font-style: italic; fill: #5D5952; }
+  .cross { font-family: 'Lato', 'Liberation Sans', sans-serif; font-size: 20px; font-weight: 700; fill: #8A5E2A; }
+</style>
+  <defs>
+  <marker id="arr-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#1F2E46"/>
+  </marker>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#8A5E2A"/>
+  </marker>
+  <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#7D756A"/>
+  </marker>
+</defs>
+  <rect x="0" y="0" width="960" height="560" fill="#FFFFFF"/>
+  
+  <text x="480" y="42" text-anchor="middle" class="kicker">LES SEPT MANIÈRES DE CHERCHER LE CHAR</text>
+
+  <!-- Top pill (1) -->
+  <rect x="330" y="68" width="300" height="64" rx="8" fill="#F4F0E8" stroke="#B9A589" stroke-width="1.6"/>
+  <text x="466" y="106" text-anchor="middle" class="body">identique aux parties</text>
+  <text x="606" y="107" text-anchor="middle" class="cross">×</text>
+
+  <!-- Upper left (7) & Upper right (2) -->
+  <rect x="66" y="142" width="294" height="64" rx="8" fill="#F4F0E8" stroke="#B9A589" stroke-width="1.6"/>
+  <text x="198" y="180" text-anchor="middle" class="body">la forme des parties</text>
+  <text x="336" y="181" text-anchor="middle" class="cross">×</text>
+
+  <rect x="600" y="142" width="294" height="64" rx="8" fill="#F4F0E8" stroke="#B9A589" stroke-width="1.6"/>
+  <text x="732" y="180" text-anchor="middle" class="body">différent des parties</text>
+  <text x="870" y="181" text-anchor="middle" class="cross">×</text>
+
+  <!-- Central dashed chariot drawing (exact replica of John Tan's chariot!) -->
+  <g>
+    <!-- Shaft pulling left -->
+    <line x1="354" y1="242" x2="404" y2="258" stroke="#1F2E46" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- Dashed trapezoidal chassis -->
+    <polygon points="402,268 436,226 574,226 552,268" fill="none" stroke="#1F2E46" stroke-width="2.6" stroke-dasharray="8,6"/>
+    <circle cx="438" cy="294" r="32" fill="#FFFFFF" stroke="#1F2E46" stroke-width="2.4"/><line x1="438" y1="294" x2="470.0" y2="294.0" stroke="#1F2E46" stroke-width="1.6"/><line x1="438" y1="294" x2="460.6" y2="316.6" stroke="#1F2E46" stroke-width="1.6"/><line x1="438" y1="294" x2="438.0" y2="326.0" stroke="#1F2E46" stroke-width="1.6"/><line x1="438" y1="294" x2="415.4" y2="316.6" stroke="#1F2E46" stroke-width="1.6"/><line x1="438" y1="294" x2="406.0" y2="294.0" stroke="#1F2E46" stroke-width="1.6"/><line x1="438" y1="294" x2="415.4" y2="271.4" stroke="#1F2E46" stroke-width="1.6"/><line x1="438" y1="294" x2="438.0" y2="262.0" stroke="#1F2E46" stroke-width="1.6"/><line x1="438" y1="294" x2="460.6" y2="271.4" stroke="#1F2E46" stroke-width="1.6"/><circle cx="438" cy="294" r="5" fill="#1F2E46"/>
+    <circle cx="538" cy="294" r="32" fill="#FFFFFF" stroke="#1F2E46" stroke-width="2.4"/><line x1="538" y1="294" x2="570.0" y2="294.0" stroke="#1F2E46" stroke-width="1.6"/><line x1="538" y1="294" x2="560.6" y2="316.6" stroke="#1F2E46" stroke-width="1.6"/><line x1="538" y1="294" x2="538.0" y2="326.0" stroke="#1F2E46" stroke-width="1.6"/><line x1="538" y1="294" x2="515.4" y2="316.6" stroke="#1F2E46" stroke-width="1.6"/><line x1="538" y1="294" x2="506.0" y2="294.0" stroke="#1F2E46" stroke-width="1.6"/><line x1="538" y1="294" x2="515.4" y2="271.4" stroke="#1F2E46" stroke-width="1.6"/><line x1="538" y1="294" x2="538.0" y2="262.0" stroke="#1F2E46" stroke-width="1.6"/><line x1="538" y1="294" x2="560.6" y2="271.4" stroke="#1F2E46" stroke-width="1.6"/><circle cx="538" cy="294" r="5" fill="#1F2E46"/>
+  </g>
+  <text x="480" y="366" text-anchor="middle" class="it-bronze" style="font-size: 18px;">désigné en dépendance de ses parties</text>
+
+  <!-- Mid left (6) & Mid right (3) -->
+  <rect x="18" y="294" width="296" height="64" rx="8" fill="#F4F0E8" stroke="#B9A589" stroke-width="1.6"/>
+  <text x="150" y="332" text-anchor="middle" class="body">la collection des parties</text>
+  <text x="290" y="333" text-anchor="middle" class="cross">×</text>
+
+  <rect x="646" y="294" width="296" height="64" rx="8" fill="#F4F0E8" stroke="#B9A589" stroke-width="1.6"/>
+  <text x="778" y="332" text-anchor="middle" class="body">le possesseur des parties</text>
+  <text x="918" y="333" text-anchor="middle" class="cross">×</text>
+
+  <!-- Bottom left (5) & Bottom right (4) -->
+  <rect x="176" y="424" width="294" height="64" rx="8" fill="#F4F0E8" stroke="#B9A589" stroke-width="1.6"/>
+  <text x="308" y="462" text-anchor="middle" class="body">le contenant des parties</text>
+  <text x="446" y="463" text-anchor="middle" class="cross">×</text>
+
+  <rect x="490" y="424" width="294" height="64" rx="8" fill="#F4F0E8" stroke="#B9A589" stroke-width="1.6"/>
+  <text x="622" y="462" text-anchor="middle" class="body">dans les parties</text>
+  <text x="760" y="463" text-anchor="middle" class="cross">×</text>
+
+</svg>

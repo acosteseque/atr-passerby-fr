@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="232" viewBox="0 0 660 232" role="img" aria-label="Trois panneaux sur MMK 14.8. Un : une seule chose n’est pas une rencontre. Deux : deux boîtes scellées avec un écart et un pont marqué d’un point d’interrogation, un fossé infranchissable, et l’altérité a besoin de l’autre. Ni l’un ni l’autre : glace, main et froid en formes pointillées, désignés ensemble sans bord propre ni d’un côté ni de l’autre.">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; } .hd.j { fill: #9c6f18; } .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; } .rail.j { stroke: #d8be85; } .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; } .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; } .link.j { stroke: #b07c18; } .link.dash { stroke-dasharray: 4 3; }
+  .stc { font-size: 12px; font-weight: 700; fill: #ffffff; }
+  .stn { fill: #1a1d22; font-size: 12px; font-weight: 700; }
+  circle.st { fill: #1a1d22; stroke: #ffffff; stroke-width: 2; } text.st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="660" height="232" fill="#fcfcfa"/>
+<text class="h" text-anchor="middle" x="110" y="22">Un</text>
+<rect class="box acc" height="46" rx="4" width="130" x="45" y="70"/><text class="t" text-anchor="middle" x="110" y="98">une chose</text>
+<g class="x"><path d="M163 62l18 18M181 62l-18 18"/></g>
+<text class="t muted" text-anchor="middle" x="110" y="166" style="font-size:12.5px">Une seule chose n’est pas</text>
+<text class="t muted" text-anchor="middle" x="110" y="184" style="font-size:12.5px">une rencontre.</text>
+<text class="t muted" text-anchor="middle" x="110" y="208" style="font-size:12px">(MMK 14.8)</text>
+<line class="rule" x1="220" x2="220" y1="10" y2="222"/>
+<text class="h" text-anchor="middle" x="330" y="22" style="font-size:14px">Deux, chacun scellé</text>
+<rect class="box acc" height="46" rx="4" width="70" x="238" y="70"/><text class="t" text-anchor="middle" x="273" y="98">main</text>
+<rect class="box acc" height="46" rx="4" width="70" x="352" y="70"/><text class="t" text-anchor="middle" x="387" y="98">table</text>
+<line class="dash" x1="308" x2="352" y1="93" y2="93"/><text class="t muted" text-anchor="middle" x="330" y="84">?</text>
+<g class="x"><path d="M410 62l18 18M428 62l-18 18"/></g>
+<text class="t muted" text-anchor="middle" x="330" y="166" style="font-size:12px">Un fossé infranchissable.</text>
+<text class="t muted" text-anchor="middle" x="330" y="184" style="font-size:11.5px">Et « autre » a besoin de l’autre.</text>
+<text class="t muted" text-anchor="middle" x="330" y="208" style="font-size:12px">(MMK 14.5–6)</text>
+<line class="rule" x1="440" x2="440" y1="10" y2="222"/>
+<text class="h" text-anchor="middle" x="550" y="22" style="font-size:14px">Ni l’un ni l’autre</text>
+<rect class="dash" height="34" rx="17" width="84" x="458" y="52"/><text class="t" text-anchor="middle" x="500" y="74">glace</text>
+<rect class="dash" height="34" rx="17" width="84" x="558" y="52"/><text class="t" text-anchor="middle" x="600" y="74">main</text>
+<rect class="dash" height="34" rx="17" width="84" x="508" y="100"/><text class="t" text-anchor="middle" x="550" y="122">froid</text>
+<text class="t muted" text-anchor="middle" x="550" y="166" style="font-size:12.5px">Désignés ensemble.</text>
+<text class="t muted" text-anchor="middle" x="550" y="184" style="font-size:12px">Aucun bord propre</text>
+<text class="t muted" text-anchor="middle" x="550" y="202" style="font-size:12px">ni d’un côté ni de l’autre.</text>
+</svg>

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" aria-label="Stance 19.6. À gauche : l’image du contenant, un temps qui continuerait de couler dans un univers vide. À droite : avant, maintenant et après sont désignés ensemble avec ce qui change. Aucun des deux côtés n’est trouvé en premier." role="img" viewBox="0 0 640 230">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="230" fill="#fcfcfa" />
+<defs><marker id="ch-nagarjuna-19-examination-of-time_s2_m19b" markerHeight="7" markerWidth="7" orient="auto-start-reverse" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0 10 5 0 10z" fill="#1a1d22" /></marker></defs>
+<text class="h" text-anchor="middle" x="160" y="24" style="font-size:14.3px;">L’habitude : un fleuve du temps</text>
+<text class="h" text-anchor="middle" x="480" y="24">Désignés ensemble</text>
+<line class="rule" x1="320" x2="320" y1="40" y2="215" />
+<rect class="box" height="60" rx="4" width="280" x="20" y="70" />
+<line class="dash" marker-end="url(#ch-nagarjuna-19-examination-of-time_s2_m19b)" x1="30" x2="290" y1="100" y2="100" />
+<g class="acc-fill"><circle cx="80" cy="100" r="9" /><circle cx="160" cy="100" r="9" /><circle cx="240" cy="100" r="9" /></g>
+<text class="t" text-anchor="middle" x="160" y="158" style="font-size:12.5px;">les événements flottent dans</text>
+<text class="t" text-anchor="middle" x="160" y="174">un flot qui coulerait sans eux</text>
+<g class="box"><rect height="44" rx="4" width="70" x="340" y="70" /><rect height="44" rx="4" width="70" x="445" y="70" /><rect height="44" rx="4" width="70" x="550" y="70" /></g>
+<g class="t" text-anchor="middle"><text x="375" y="97">bouton</text><text x="480" y="97">fleur</text><text x="585" y="97">fruit</text></g>
+<g class="ln" marker-end="url(#ch-nagarjuna-19-examination-of-time_s2_m19b)"><line x1="412" x2="441" y1="92" y2="92" /><line x1="517" x2="546" y1="92" y2="92" /></g>
+<g class="t muted" text-anchor="middle"><text x="375" y="135">avant</text><text x="480" y="135">maintenant</text><text x="585" y="135">après</text></g>
+<text class="t" text-anchor="middle" x="480" y="174" style="font-size:10.7px;">le temps est le « quand » du changement,</text>
+<text class="t" text-anchor="middle" x="480" y="190">non trouvé sans lui</text>
+</svg>

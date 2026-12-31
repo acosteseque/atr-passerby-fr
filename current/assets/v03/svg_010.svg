@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="La voie post-anatta à gauche et L’Apparition dépendante à droite, chaque stade ou section relié à l’étape de l’épine dorsale qu’il sert, de S1 à S7." height="230" role="img" viewBox="0 0 640 230" width="640">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="230" fill="#fcfcfa" />
+<defs><marker id="ch-nagarjuna-3-examination-of-the-senses_s1_m3b" markerHeight="7" markerWidth="7" orient="auto-start-reverse" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0 10 5 0 10z" fill="#1a1d22" /></marker></defs>
+<rect class="box acc" height="46" rx="4" width="140" x="250" y="20" /><text class="h" text-anchor="middle" x="320" y="48">le voir</text>
+<rect class="box" height="46" rx="4" width="140" x="60" y="150" /><text class="h" text-anchor="middle" x="130" y="178" style="font-size:11.1px;">celui qui voit</text>
+<rect class="box" height="46" rx="4" width="140" x="440" y="150" /><text class="h" text-anchor="middle" x="510" y="178">le vu</text>
+<line class="ln" marker-end="url(#ch-nagarjuna-3-examination-of-the-senses_s1_m3b)" marker-start="url(#ch-nagarjuna-3-examination-of-the-senses_s1_m3b)" x1="246" x2="178" y1="62" y2="146" />
+<line class="ln" marker-end="url(#ch-nagarjuna-3-examination-of-the-senses_s1_m3b)" marker-start="url(#ch-nagarjuna-3-examination-of-the-senses_s1_m3b)" x1="394" x2="462" y1="62" y2="146" />
+<line class="ln" marker-end="url(#ch-nagarjuna-3-examination-of-the-senses_s1_m3b)" marker-start="url(#ch-nagarjuna-3-examination-of-the-senses_s1_m3b)" x1="204" x2="436" y1="173" y2="173" />
+<text class="t" text-anchor="end" x="180" y="100" style="font-size:11.9px;">le voir de quelqu’un</text>
+<text class="t" x="460" y="100">voir de quelque chose</text>
+<text class="t" text-anchor="middle" x="320" y="164">vu par quelqu’un</text>
+<rect class="dash" height="36" rx="4" width="120" x="20" y="20" /><text class="t muted strike" text-anchor="middle" x="80" y="43" style="font-size:12.2px;">un sujet derrière</text>
+<text class="t" text-anchor="middle" x="320" y="218">Chacun des trois n’est nommé qu’à travers les deux autres.</text>
+</svg>

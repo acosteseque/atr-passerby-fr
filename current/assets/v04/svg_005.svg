@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="215" aria-label="Trois cartes du corps subtil comparées. Chacune organise le souffle et l’attention le long d’un axe central, mais lit ce qui est trouvé à travers son propre cadre philosophique." role="img" viewBox="0 0 640 215">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="215" fill="#fcfcfa" />
+<text class="t muted" text-anchor="middle" x="320" y="22">chacune affine notre lecture de l’autre</text> <line class="ln" x1="222" x2="418" y1="42" y2="42" /><path class="ln" d="M228 38l-6 4 6 4M412 38l6 4-6 4" /> <rect class="box" height="58" rx="4" width="205" x="15" y="30" /><text class="h" text-anchor="middle" x="117" y="54" style="font-size:13.8px;">apparition dépendante</text><text class="t" text-anchor="middle" x="117" y="74">décrite en divisant</text> <rect class="box" height="58" rx="4" width="205" x="420" y="30" /><text class="h" text-anchor="middle" x="522" y="54">présence spontanée</text><text class="t" text-anchor="middle" x="522" y="74">quand le figement cesse</text> <line class="ln" x1="190" x2="260" y1="88" y2="112" /><line class="ln" x1="450" x2="380" y1="88" y2="112" /> <rect class="box acc" height="46" rx="4" width="170" x="235" y="110" /><text class="h" text-anchor="middle" x="320" y="138">cet apparaître</text> <text class="t muted" text-anchor="middle" x="320" y="183" style="font-size:11.9px;">Non pas deux positions, et aucune n’est supérieure.</text> <text class="t muted" text-anchor="middle" x="320" y="201">Aucune ne devient l’autre, comme l’été ne devient pas l’hiver.</text>
+</svg>

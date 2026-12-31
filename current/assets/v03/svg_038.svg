@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="Stances 11.3–5. La naissance et le vieillissement-et-la-mort, pris comme deux événements subsistant par eux-mêmes, ne peuvent être rangés dans aucun ordre. Ce ne sont pas deux choses qui se suivent, mais une seule vie, nommée de deux manières." height="230" role="img" viewBox="0 0 640 230" width="640">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="230" fill="#fcfcfa" />
+<g class="box"><rect height="180" rx="4" width="190" x="20" y="30" /><rect height="180" rx="4" width="190" x="225" y="30" /><rect height="180" rx="4" width="190" x="430" y="30" /></g>
+<g class="h"><text x="36" y="58">Naître, puis mourir</text><text x="241" y="58">Mourir, puis naître</text><text x="446" y="58" style="font-size:9.9px;">Les deux à la fois</text></g>
+<g class="ln"><line x1="36" x2="110" y1="88" y2="88" /><line x1="241" x2="315" y1="88" y2="88" /><line x1="446" x2="540" y1="82" y2="82" /><line x1="446" x2="540" y1="96" y2="96" /></g>
+<circle class="acc-fill" cx="40" cy="88" r="5" /><circle class="box" cx="110" cy="88" r="5" />
+<circle class="box" cx="245" cy="88" r="5" /><circle class="acc-fill" cx="315" cy="88" r="5" />
+<circle class="acc-fill" cx="450" cy="82" r="5" /><circle class="box" cx="450" cy="96" r="5" />
+<g class="t" text-anchor="middle"><text x="40" y="112">naître</text><text x="110" y="112">mourir</text><text x="245" y="112">mourir</text><text x="315" y="112">naître</text></g><g class="t"><text x="550" y="86">naître</text><text x="550" y="100">mourir</text></g>
+<g class="t"><text x="36" y="144">un temps, une</text><text x="36" y="162">naissance sans mort :</text><text x="36" y="180">né sans jamais mourir</text>
+<text x="241" y="144">vieillir et mourir</text><text x="241" y="162">avant même de naître,</text><text x="241" y="180" style="font-size:11.3px;">sans aucune cause</text>
+<text x="446" y="144" style="font-size:12.5px;">mourir en naissant ;</text><text x="446" y="162">aucun ne peut être</text><text x="446" y="180">cause de l’autre</text></g>
+<g class="x"><path d="M184 40l16 16M200 40l-16 16" /><path d="M389 40l16 16M405 40l-16 16" /><path d="M594 40l16 16M610 40l-16 16" /></g>
+</svg>

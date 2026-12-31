@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620">
+  <style>
+  .kicker { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16px; letter-spacing: 2.2px; fill: #8A5E2A; }
+  .h-navy { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #1F2E46; }
+  .h-bronze { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #8A5E2A; }
+  .h-muted { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #5D5952; }
+  .body { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16.5px; fill: #1F2E46; }
+  .body-sm { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 15px; fill: #1F2E46; }
+  .it-navy { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16.5px; font-style: italic; fill: #1F2E46; }
+  .it-bronze { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16px; font-style: italic; fill: #8A5E2A; }
+  .it-muted { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 15.5px; font-style: italic; fill: #5D5952; }
+  .cross { font-family: 'Lato', 'Liberation Sans', sans-serif; font-size: 20px; font-weight: 700; fill: #8A5E2A; }
+</style>
+  <defs>
+  <marker id="arr-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#1F2E46"/>
+  </marker>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#8A5E2A"/>
+  </marker>
+  <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#7D756A"/>
+  </marker>
+</defs>
+  <rect x="0" y="0" width="960" height="620" fill="#FFFFFF"/>
+  
+  <text x="480" y="42" text-anchor="middle" class="kicker">LA FROIDEUR DE LA GLACE : CO-DÉFINIS, RIEN D’ANTÉRIEUR</text>
+
+  <!-- Dashed rectangle & diagonals connecting 4 corner circles -->
+  <g stroke="#1F2E46" stroke-width="2" stroke-dasharray="8,6">
+    <line x1="330" y1="168" x2="630" y2="168"/>
+    <line x1="330" y1="444" x2="630" y2="444"/>
+    <line x1="254" y1="242" x2="254" y2="370"/>
+    <line x1="706" y1="242" x2="706" y2="370"/>
+    <!-- Diagonals stopping cleanly around center text -->
+    <line x1="316" y1="212" x2="414" y2="274"/>
+    <line x1="644" y1="212" x2="546" y2="274"/>
+    <line x1="316" y1="400" x2="414" y2="338"/>
+    <line x1="644" y1="400" x2="546" y2="338"/>
+  </g>
+
+  <!-- Center italic text -->
+  <text x="480" y="298" text-anchor="middle" class="it-bronze" style="font-size: 18px;">aucun centre ;</text>
+  <text x="480" y="324" text-anchor="middle" class="it-bronze" style="font-size: 18px;">rien en premier</text>
+
+  <!-- 4 Corner dashed circles -->
+  <circle cx="254" cy="168" r="74" fill="#F4F0E8" stroke="#1F2E46" stroke-width="2.4" stroke-dasharray="7,5"/>
+  <text x="254" y="162" text-anchor="middle" class="body" style="font-size: 18px;">la glace</text>
+  <text x="254" y="186" text-anchor="middle" class="body" style="font-size: 18px;">comme froide</text>
+
+  <circle cx="706" cy="168" r="74" fill="#F4F0E8" stroke="#1F2E46" stroke-width="2.4" stroke-dasharray="7,5"/>
+  <text x="706" y="162" text-anchor="middle" class="body" style="font-size: 18px;">la</text>
+  <text x="706" y="186" text-anchor="middle" class="body" style="font-size: 18px;">froideur</text>
+
+  <circle cx="254" cy="444" r="74" fill="#F4F0E8" stroke="#1F2E46" stroke-width="2.4" stroke-dasharray="7,5"/>
+  <text x="254" y="438" text-anchor="middle" class="body" style="font-size: 17px;">celui qui ressent</text>
+  <text x="254" y="462" text-anchor="middle" class="body" style="font-size: 17px;">(cette main)</text>
+
+  <circle cx="706" cy="444" r="74" fill="#F4F0E8" stroke="#1F2E46" stroke-width="2.4" stroke-dasharray="7,5"/>
+  <text x="706" y="438" text-anchor="middle" class="body" style="font-size: 17px;">la morsure</text>
+  <text x="706" y="462" text-anchor="middle" class="body" style="font-size: 17px;">ressentie</text>
+
+  <!-- Footer -->
+  <text x="480" y="564" text-anchor="middle" class="it-navy">Chacun n’est identifié que comme la contrepartie des autres, dans un seul instant.</text>
+  <text x="480" y="590" text-anchor="middle" class="it-navy">Cherchée séparément, la froideur n’est ni dans la glace, ni dans la main, ni entre elles.</text>
+
+</svg>

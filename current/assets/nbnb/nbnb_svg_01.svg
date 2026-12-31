@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="196" viewBox="0 0 660 196" role="img" aria-label="Quatre gestes à la suite, montrés sur la graine et l’arbre. Geste 1, singulariser : un cliché « arbre », désignation en pointillés. Geste 2, réifié : un arbre là de son propre côté, barré. Geste 3, son absence : lu comme « il n’y avait pas d’arbre » et « l’arbre a disparu », barré. Geste 4, un passage : « venu à l’existence », « sorti de l’existence », barré. Les stances réfutent les gestes 2 à 4 ; le geste 1 reste tel quel.">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; } .hd.j { fill: #9c6f18; } .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; } .rail.j { stroke: #d8be85; } .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; } .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; } .link.j { stroke: #b07c18; } .link.dash { stroke-dasharray: 4 3; }
+  .stc { font-size: 12px; font-weight: 700; fill: #ffffff; }
+  .stn { fill: #1a1d22; font-size: 12px; font-weight: 700; }
+  circle.st { fill: #1a1d22; stroke: #ffffff; stroke-width: 2; } text.st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="660" height="196" fill="#fcfcfa"/>
+<text class="h" text-anchor="middle" x="330" y="19" style="font-size:14px">Comment se fabrique « pas d’arbre, puis un arbre, puis plus d’arbre »</text>
+<rect class="dash" height="66" rx="18" width="146" x="14" y="36"/>
+<text class="h" text-anchor="middle" x="87" y="58" style="font-size:14px">1. Singulariser</text><text class="t muted" text-anchor="middle" x="87" y="77" style="font-size:12px">un cliché : « arbre »</text><text class="t muted" text-anchor="middle" x="87" y="93" style="font-size:12px">(désignation)</text>
+<line class="ln" x1="160" x2="164" y1="69" y2="69"/><polygon fill="#222" points="164,64 174,69 164,74"/>
+<rect class="box acc" height="66" rx="4" width="146" x="174" y="36"/>
+<text class="h" text-anchor="middle" x="247" y="58" style="font-size:14px">2. Réifié</text><text class="t muted" text-anchor="middle" x="247" y="77" style="font-size:12px">un arbre, là</text><text class="t muted" text-anchor="middle" x="247" y="93" style="font-size:12px">de son propre côté</text>
+<line class="ln" x1="320" x2="324" y1="69" y2="69"/><polygon fill="#222" points="324,64 334,69 324,74"/>
+<rect class="box acc" height="66" rx="4" width="146" x="334" y="36"/>
+<text class="h" text-anchor="middle" x="407" y="58" style="font-size:14px">3. Son absence</text><text class="t muted" text-anchor="middle" x="407" y="77" style="font-size:11px">« il n’y avait pas d’arbre »</text><text class="t muted" text-anchor="middle" x="407" y="93" style="font-size:11.5px">« l’arbre a disparu »</text>
+<line class="ln" x1="480" x2="484" y1="69" y2="69"/><polygon fill="#222" points="484,64 494,69 484,74"/>
+<rect class="box acc" height="66" rx="4" width="146" x="494" y="36"/>
+<text class="h" text-anchor="middle" x="567" y="58" style="font-size:14px">4. Un passage</text><text class="t muted" text-anchor="middle" x="567" y="77" style="font-size:11px">« venu à l’existence »</text><text class="t muted" text-anchor="middle" x="567" y="93" style="font-size:11px">« sorti de l’existence »</text>
+<g class="x"><path d="M310 28l16 16M326 28l-16 16M470 28l16 16M486 28l-16 16M630 28l16 16M646 28l-16 16"/></g>
+<text class="t" text-anchor="middle" x="330" y="130" style="font-size:12px">Les stances réfutent les cases 2 à 4. La case 1, la singularisation, reste telle quelle : désignation, qui fonctionne.</text>
+<text class="t muted" text-anchor="middle" x="330" y="150" style="font-size:12px">Les négations viennent après cette séquence, et y répondent.</text>
+<text class="t muted" text-anchor="middle" x="330" y="170" style="font-size:11.5px">Toujours un dessin : les quatre gestes ne sont pas quatre événements dans le temps. Ils semblent un seul regard.</text>
+</svg>

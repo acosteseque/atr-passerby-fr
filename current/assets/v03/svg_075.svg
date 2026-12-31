@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" aria-label="Stance 21.14. La bifurcation entre permanence et anéantissement ne s’ouvre que pour ce qui existe de son propre côté. Ce qui est désigné en dépendance ne s’est jamais tenu là pour durer à jamais ni pour être anéanti." role="img" viewBox="0 0 640 230">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="230" fill="#fcfcfa" />
+<defs><marker id="ch-nagarjuna-21-examination-of-becoming-and-destruction_s2_m21a" markerHeight="7" markerWidth="7" orient="auto-start-reverse" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0 10 5 0 10z" fill="#1a1d22" /></marker></defs>
+<rect class="box" height="60" rx="4" width="160" x="20" y="85" />
+<text class="h" text-anchor="middle" x="100" y="111" style="font-size:12.8px;">une chose réelle</text><text class="t muted" text-anchor="middle" x="100" y="130" style="font-size:11.4px;">nature propre</text>
+<line class="ln" marker-end="url(#ch-nagarjuna-21-examination-of-becoming-and-destruction_s2_m21a)" x1="184" x2="266" y1="100" y2="60" />
+<line class="ln" marker-end="url(#ch-nagarjuna-21-examination-of-becoming-and-destruction_s2_m21a)" x1="184" x2="266" y1="130" y2="170" />
+<text class="t" text-anchor="middle" x="210" y="66" style="font-size:9.9px;">ne finit jamais</text><text class="t" text-anchor="middle" x="214" y="180" style="font-size:11.6px;">finit vraiment</text>
+<rect class="box" height="56" rx="4" width="170" x="270" y="30" /><text class="h" text-anchor="middle" x="355" y="55">permanence</text><text class="t muted" text-anchor="middle" x="355" y="74">éternalisme</text>
+<rect class="box" height="56" rx="4" width="170" x="270" y="144" /><text class="h" text-anchor="middle" x="355" y="169">anéantissement</text><text class="t muted" text-anchor="middle" x="355" y="188">une chose devient rien</text>
+<g class="x"><path d="M420 36l12 12M432 36l-12 12" /><path d="M420 150l12 12M432 150l-12 12" /></g>
+<line class="rule" x1="470" x2="470" y1="30" y2="210" />
+<rect class="box acc" height="60" rx="4" width="130" x="490" y="85" />
+<text class="h" text-anchor="middle" x="555" y="111">désigné</text><text class="t muted" text-anchor="middle" x="555" y="130">en dépendance</text>
+<text class="t" text-anchor="middle" x="555" y="172" style="font-size:10.4px;">pas de chose réelle,</text><text class="t" text-anchor="middle" x="555" y="190">nulle bifurcation</text>
+</svg>

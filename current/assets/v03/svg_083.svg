@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" aria-label="Stances 23.13–22. Les contraires des quatre erreurs sont une véritable correction, mais seulement à titre de remède. Tenus pour la nature réelle de choses réelles, ils deviennent une seconde fixation. La vacuité ôte la saisie elle-même." role="img" viewBox="0 0 640 240">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="240" fill="#fcfcfa" />
+<defs><marker id="ch-nagarjuna-23-examination-of-errors_s2_m23c" markerHeight="7" markerWidth="7" orient="auto-start-reverse" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0 10 5 0 10z" fill="#1a1d22" /></marker></defs>
+<text class="h" text-anchor="middle" x="120" y="24">Les quatre erreurs</text><text class="h" text-anchor="middle" x="320" y="24">Leurs contraires</text><text class="h" text-anchor="middle" x="530" y="24">Vacuité</text>
+<rect class="box" height="120" rx="4" width="160" x="40" y="40" /><rect class="box" height="120" rx="4" width="160" x="240" y="40" /><rect class="box acc" height="120" rx="4" width="160" x="450" y="40" />
+<g class="t" text-anchor="middle"><text x="120" y="70">permanent</text><text x="120" y="95">agréable</text><text x="120" y="120">soi</text><text x="120" y="145">pur</text>
+<text x="320" y="70">impermanent</text><text x="320" y="95">souffrance</text><text x="320" y="120">non-soi</text><text x="320" y="145">impur</text>
+<text x="530" y="85" style="font-size:12.5px;">aucune saisie</text><text x="530" y="105">d’aucun côté</text><text class="muted" x="530" y="130">(23.15, 23.22)</text></g>
+<line class="ln" marker-end="url(#ch-nagarjuna-23-examination-of-errors_s2_m23c)" x1="204" x2="236" y1="100" y2="100" /><line class="ln" marker-end="url(#ch-nagarjuna-23-examination-of-errors_s2_m23c)" x1="404" x2="446" y1="100" y2="100" />
+<text class="t" text-anchor="middle" x="120" y="185" style="font-size:12.3px;">une fixation</text><text class="t" text-anchor="middle" x="320" y="185">remède, mais saisi</text><text class="t" text-anchor="middle" x="320" y="202" style="font-size:12.5px;">comme réel : autre fixation</text>
+<text class="t" text-anchor="middle" x="530" y="185">remède qui ne laisse</text><text class="t" text-anchor="middle" x="530" y="202" style="font-size:12.3px;">aucun résidu</text>
+</svg>

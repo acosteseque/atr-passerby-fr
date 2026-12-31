@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620">
+  <style>
+  .kicker { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16px; letter-spacing: 2.2px; fill: #8A5E2A; }
+  .h-navy { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #1F2E46; }
+  .h-bronze { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #8A5E2A; }
+  .h-muted { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #5D5952; }
+  .body { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16.5px; fill: #1F2E46; }
+  .body-sm { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 15px; fill: #1F2E46; }
+  .it-navy { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16.5px; font-style: italic; fill: #1F2E46; }
+  .it-bronze { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16px; font-style: italic; fill: #8A5E2A; }
+  .it-muted { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 15.5px; font-style: italic; fill: #5D5952; }
+  .cross { font-family: 'Lato', 'Liberation Sans', sans-serif; font-size: 20px; font-weight: 700; fill: #8A5E2A; }
+</style>
+  <defs>
+  <marker id="arr-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#1F2E46"/>
+  </marker>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#8A5E2A"/>
+  </marker>
+  <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#7D756A"/>
+  </marker>
+</defs>
+  <rect x="0" y="0" width="960" height="620" fill="#FFFFFF"/>
+  
+  <text x="480" y="42" text-anchor="middle" class="kicker">LE PARCOURS DE L’ARGUMENT</text>
+
+  <!-- Top Row: Part I -> Part II -->
+  <rect x="58" y="68" width="390" height="132" rx="10" fill="#F4F0E8" stroke="#B9A589" stroke-width="1.8"/>
+  <text x="253" y="106" text-anchor="middle" class="h-navy">Partie I</text>
+  <text x="253" y="138" text-anchor="middle" class="body">La nature propre ne peut être posée</text>
+  <text x="253" y="162" text-anchor="middle" class="body">de manière cohérente ; réponse au nihilisme</text>
+
+  <line x1="448" y1="134" x2="504" y2="134" stroke="#1F2E46" stroke-width="2.2" marker-end="url(#arr-n)"/>
+
+  <rect x="512" y="68" width="390" height="132" rx="10" fill="#F4F0E8" stroke="#B9A589" stroke-width="1.8"/>
+  <text x="707" y="106" text-anchor="middle" class="h-navy">Partie II</text>
+  <text x="707" y="138" text-anchor="middle" class="body">La relation n’est pas un nouveau fondement ;</text>
+  <text x="707" y="162" text-anchor="middle" class="body">les deux vérités, une seule apparence</text>
+
+  <!-- 3 curved navy arrows fanning from Part II bottom to Parts III, IV, V -->
+  <path d="M 707 200 C 707 236, 175 224, 175 276" fill="none" stroke="#1F2E46" stroke-width="2.2" marker-end="url(#arr-n)"/>
+  <path d="M 707 200 C 707 238, 480 236, 480 276" fill="none" stroke="#1F2E46" stroke-width="2.2" marker-end="url(#arr-n)"/>
+  <path d="M 707 200 C 707 238, 785 236, 785 276" fill="none" stroke="#1F2E46" stroke-width="2.2" marker-end="url(#arr-n)"/>
+
+  <!-- Middle Row: Parts III, IV, V -->
+  <rect x="44" y="284" width="268" height="132" rx="10" fill="#F4F0E8" stroke="#B9A589" stroke-width="1.8"/>
+  <text x="178" y="324" text-anchor="middle" class="h-navy">Partie III</text>
+  <text x="178" y="356" text-anchor="middle" class="body">Conscience, sommeil,</text>
+  <text x="178" y="380" text-anchor="middle" class="body">mort et personne</text>
+
+  <rect x="346" y="284" width="268" height="132" rx="10" fill="#F4F0E8" stroke="#B9A589" stroke-width="1.8"/>
+  <text x="480" y="324" text-anchor="middle" class="h-navy">Partie IV</text>
+  <text x="480" y="356" text-anchor="middle" class="body">Perception et cognition ;</text>
+  <text x="480" y="380" text-anchor="middle" class="body">aucun mur interne / externe</text>
+
+  <rect x="648" y="284" width="268" height="132" rx="10" fill="#F4F0E8" stroke="#B9A589" stroke-width="1.8"/>
+  <text x="782" y="324" text-anchor="middle" class="h-navy">Partie V</text>
+  <text x="782" y="356" text-anchor="middle" class="body">Convention, fonction</text>
+  <text x="782" y="380" text-anchor="middle" class="body">et science</text>
+
+  <!-- Converging bottom gray curves into Conclusion -->
+  <path d="M 178 416 C 178 456, 480 442, 480 478" fill="none" stroke="#7D756A" stroke-width="1.8"/>
+  <line x1="480" y1="416" x2="480" y2="478" stroke="#7D756A" stroke-width="1.8" marker-end="url(#arr-g)"/>
+  <path d="M 782 416 C 782 456, 480 442, 480 478" fill="none" stroke="#7D756A" stroke-width="1.8"/>
+
+  <!-- Bottom Conclusion Box -->
+  <rect x="178" y="486" width="604" height="106" rx="10" fill="#FFFFFF" stroke="#8A5E2A" stroke-width="2"/>
+  <text x="480" y="528" text-anchor="middle" class="h-bronze">Conclusion : les apparences en main</text>
+  <text x="480" y="560" text-anchor="middle" class="it-navy">vives, fonctionnelles et introuvables quand on les cherche</text>
+
+</svg>

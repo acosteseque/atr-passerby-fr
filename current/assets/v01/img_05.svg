@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580">
+  <style>
+  .kicker { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16px; letter-spacing: 2.2px; fill: #8A5E2A; }
+  .h-navy { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #1F2E46; }
+  .h-bronze { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #8A5E2A; }
+  .h-muted { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 20px; font-weight: 700; fill: #5D5952; }
+  .body { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16.5px; fill: #1F2E46; }
+  .body-sm { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 15px; fill: #1F2E46; }
+  .it-navy { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16.5px; font-style: italic; fill: #1F2E46; }
+  .it-bronze { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 16px; font-style: italic; fill: #8A5E2A; }
+  .it-muted { font-family: 'TeX Gyre Pagella', 'Liberation Serif', Georgia, serif; font-size: 15.5px; font-style: italic; fill: #5D5952; }
+  .cross { font-family: 'Lato', 'Liberation Sans', sans-serif; font-size: 20px; font-weight: 700; fill: #8A5E2A; }
+</style>
+  <defs>
+  <marker id="arr-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#1F2E46"/>
+  </marker>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#8A5E2A"/>
+  </marker>
+  <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9 z" fill="#7D756A"/>
+  </marker>
+</defs>
+  <rect x="0" y="0" width="960" height="580" fill="#FFFFFF"/>
+  
+  <text x="480" y="40" text-anchor="middle" class="kicker">TROIS LECTURES D’« AUCUNE FRONTIÈRE EXISTANT EN PROPRE »</text>
+
+  <!-- Panel 1: Murs -->
+  <rect x="22" y="64" width="294" height="456" rx="10" fill="#FFFFFF" stroke="#B9A589" stroke-width="1.6"/>
+  <text x="169" y="102" text-anchor="middle" class="h-navy">Des murs</text>
+  <circle cx="110" cy="240" r="52" fill="#1F2E46"/>
+  <line x1="169" y1="176" x2="169" y2="304" stroke="#8A5E2A" stroke-width="4.2"/>
+  <circle cx="228" cy="240" r="52" fill="#1F2E46"/>
+  <text x="169" y="366" text-anchor="middle" class="it-muted">un fossé à franchir</text>
+  <text x="169" y="410" text-anchor="middle" class="body">de multiples choses subsistant</text>
+  <text x="169" y="434" text-anchor="middle" class="body">par elles-mêmes : elles ne</text>
+  <text x="169" y="458" text-anchor="middle" class="body">peuvent vraiment se rencontrer</text>
+
+  <!-- Panel 2: Un tout unique -->
+  <rect x="333" y="64" width="294" height="456" rx="10" fill="#FFFFFF" stroke="#B9A589" stroke-width="1.6"/>
+  <text x="480" y="102" text-anchor="middle" class="h-navy">Un tout unique</text>
+  <ellipse cx="480" cy="240" rx="112" ry="74" fill="#2E3C54"/>
+  <circle cx="436" cy="240" r="34" fill="none" stroke="#8C99AE" stroke-width="1.5" stroke-dasharray="3,4"/>
+  <circle cx="524" cy="240" r="34" fill="none" stroke="#8C99AE" stroke-width="1.5" stroke-dasharray="3,4"/>
+  <text x="480" y="366" text-anchor="middle" class="it-muted">le multiple absorbé</text>
+  <text x="480" y="410" text-anchor="middle" class="body">un tout unique subsistant</text>
+  <text x="480" y="434" text-anchor="middle" class="body">par lui-même : la rencontre</text>
+  <text x="480" y="458" text-anchor="middle" class="body">est évacuée</text>
+
+  <!-- Panel 3: Aucune frontière existant en propre -->
+  <rect x="644" y="64" width="294" height="456" rx="10" fill="#FFFFFF" stroke="#B9A589" stroke-width="1.6"/>
+  <text x="791" y="96" text-anchor="middle" class="h-navy" style="font-size: 18px;">Aucune frontière</text>
+  <text x="791" y="118" text-anchor="middle" class="h-navy" style="font-size: 18px;">existant en propre</text>
+  <circle cx="739" cy="240" r="52" fill="#F4F0E8" stroke="#1F2E46" stroke-width="2.4" stroke-dasharray="6,5"/>
+  <circle cx="843" cy="240" r="52" fill="#F4F0E8" stroke="#1F2E46" stroke-width="2.4" stroke-dasharray="6,5"/>
+  <!-- Delicate bronze burst at meeting point -->
+  <g stroke="#8A5E2A" stroke-width="2.4" stroke-linecap="round">
+    <line x1="791" y1="214" x2="791" y2="225"/>
+    <line x1="791" y1="255" x2="791" y2="266"/>
+    <line x1="772" y1="226" x2="781" y2="233"/>
+    <line x1="801" y1="247" x2="810" y2="254"/>
+    <line x1="772" y1="254" x2="781" y2="247"/>
+    <line x1="801" y1="233" x2="810" y2="226"/>
+    <line x1="768" y1="240" x2="778" y2="240"/>
+    <line x1="804" y1="240" x2="814" y2="240"/>
+  </g>
+  <text x="791" y="356" text-anchor="middle" class="it-muted">le claquement : ni une main,</text>
+  <text x="791" y="376" text-anchor="middle" class="it-muted">ni une troisième chose</text>
+  <text x="791" y="416" text-anchor="middle" class="body">distinctes et se rencontrant :</text>
+  <text x="791" y="440" text-anchor="middle" class="body">nulle jointure trouvée,</text>
+  <text x="791" y="464" text-anchor="middle" class="body">nulle fusion</text>
+
+  <text x="480" y="556" text-anchor="middle" class="it-muted">Plein = tenu pour subsistant par soi. Pointillé = désigné, introuvable quand on le cherche.</text>
+
+</svg>

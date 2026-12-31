@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" aria-label="Stances 27.22–24. « Le monde a une fin » et « le monde dure toujours » se représentent tous deux une seule chose qui soit s’arrête, soit dure. La lampe montre une troisième voie qui n’est pas une troisième vue : une série désignée sur des instants, chacun surgissant du précédent, sans rien qui soit transporté ni rien qui soit rompu." role="img" viewBox="0 0 640 230">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="230" fill="#fcfcfa" />
+<defs><marker id="ch-nagarjuna-27-examination-of-views_s3_m27b" markerHeight="7" markerWidth="7" orient="auto-start-reverse" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0 10 5 0 10z" fill="#1a1d22" /></marker></defs>
+<text class="h" x="20" y="40">A une fin (27.23)</text>
+<circle class="box" cx="250" cy="35" r="10" /><circle class="box" cx="300" cy="35" r="10" /><circle class="dash" cx="350" cy="35" r="10" />
+<text class="t" x="380" y="40">périssent, rien ne suit</text><g class="x"><path d="M600 27l14 14M614 27l-14 14" /></g>
+<text class="h" x="20" y="100">Sans fin (27.24)</text>
+<circle class="box" cx="250" cy="95" r="10" /><line class="ln" x1="260" x2="360" y1="95" y2="95" /><circle class="box" cx="370" cy="95" r="10" />
+<text class="t" x="400" y="100">une chose qui ne périt jamais</text><g class="x"><path d="M600 87l14 14M614 87l-14 14" /></g>
+<text class="h" x="20" y="160" style="font-size:14.2px;">Comme une flamme (27.22)</text>
+<g class="acc-fill"><circle cx="250" cy="155" r="10" /><circle cx="310" cy="155" r="10" /><circle cx="370" cy="155" r="10" /><circle cx="430" cy="155" r="10" /></g>
+<g class="ln" marker-end="url(#ch-nagarjuna-27-examination-of-views_s3_m27b)"><line x1="262" x2="296" y1="155" y2="155" /><line x1="322" x2="356" y1="155" y2="155" /><line x1="382" x2="416" y1="155" y2="155" /></g>
+<text class="t" x="460" y="150">chacun surgit en</text><text class="t" x="460" y="166">dépendance du précédent</text>
+<text class="t muted" text-anchor="middle" x="320" y="210">rien de transporté, rien de rompu : ni sans fin ni avec une fin</text>
+</svg>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="Arc en cinq phases de l’exercice total en pratique vécue : 1 Arrivée post-anatta, 2 Grande désynchronisation, 3 Accord par la désignation dépendante, 4 Intimité et résonance de lignée, 5 Exercice ordinaire." height="205" role="img" viewBox="0 0 640 205" width="640">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; } .hd.j { fill: #9c6f18; } .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; } .rail.j { stroke: #d8be85; } .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; } .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; } .link.j { stroke: #b07c18; } .link.dash { stroke-dasharray: 4 3; }
+  .stc { font-size: 12px; font-weight: 700; fill: #ffffff; }
+  .stn { fill: #1a1d22; font-size: 12px; font-weight: 700; }
+  circle.st { fill: #1a1d22; stroke: #ffffff; stroke-width: 2; } text.st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="205" fill="#fcfcfa"/>
+<path class="dash" d="M 64 96 C 125 36, 175 130, 240 84 S 365 36, 440 84 S 525 100, 576 76" stroke-width="2"></path>
+<circle class="box" cx="64" cy="96" r="24" stroke="#b07c18" stroke-width="2"></circle>
+<circle class="acc-fill" cx="64" cy="96" r="5"></circle>
+<path d="M64 82v5 M64 105v5 M50 96h5 M73 96h5" stroke="#b07c18" stroke-linecap="round" stroke-width="1.6"></path>
+<text class="h" text-anchor="middle" x="64" y="140">1. Arrivée</text>
+<text class="t muted" text-anchor="middle" x="64" y="158">Choc</text>
+<text class="t muted" text-anchor="middle" x="64" y="174">post-anatta</text>
+<circle class="box" cx="192" cy="90" r="24"></circle>
+<path d="M178 86 Q185 80 192 86 T206 86" fill="none" stroke="#b07c18" stroke-width="1.8"></path>
+<path class="ln" d="M178 96 L185 92 L192 100 L199 92 L206 96"></path>
+<text class="h" text-anchor="middle" x="192" y="134">2. Friction</text>
+<text class="t muted" text-anchor="middle" x="192" y="152">Grande</text>
+<text class="t muted" text-anchor="middle" x="192" y="168">désynchro</text>
+<circle class="box" cx="320" cy="64" r="24" stroke="#b07c18" stroke-width="2"></circle>
+<circle cx="320" cy="64" fill="none" r="11" stroke="#b07c18" stroke-width="1.6"></circle>
+<circle class="acc-fill" cx="320" cy="64" r="2.5"></circle>
+<line stroke="#b07c18" stroke-width="1.2" x1="320" x2="320" y1="53" y2="75"></line>
+<line stroke="#b07c18" stroke-width="1.2" x1="309" x2="331" y1="64" y2="64"></line>
+<text class="h" text-anchor="middle" x="320" y="108">3. Accord</text>
+<text class="t muted" text-anchor="middle" x="320" y="126">Le char</text>
+<text class="t muted" text-anchor="middle" x="320" y="142">s’enclenche</text>
+<circle class="box" cx="448" cy="84" r="24"></circle>
+<circle class="acc-fill" cx="448" cy="84" r="4"></circle>
+<circle cx="448" cy="84" fill="none" r="10" stroke="#b07c18" stroke-width="1.3"></circle>
+<circle class="dash" cx="448" cy="84" r="16"></circle>
+<text class="h" text-anchor="middle" x="448" y="128">4. Intimité</text>
+<text class="t muted" text-anchor="middle" x="448" y="146">Lignée et</text>
+<text class="t muted" text-anchor="middle" x="448" y="162">menju</text>
+<circle class="box" cx="576" cy="76" r="24"></circle>
+<circle class="box" cx="576" cy="76" r="12"></circle>
+<path d="M576 64 A12 12 0 0 1 576 88 Z" fill="#1a1d22" fill-opacity="0.78"></path>
+<text class="h" text-anchor="middle" x="576" y="120">5. Ordinaire</text>
+<text class="t muted" text-anchor="middle" x="576" y="138">Jours vifs</text>
+<text class="t muted" text-anchor="middle" x="576" y="154">ou ternes</text>
+<text class="t muted" text-anchor="middle" x="320" y="196" style="font-size:11.8px">Non pas une échelle de cinq trophées – comment saveur, vue et vie ordinaire accordent leur pas.</text>
+</svg>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" aria-label="Stance 24.11. L’image du serpent : la vacuité a deux mauvais bouts. Prise pour rien, elle autorise la négligence ; prise pour quelque chose, elle devient un absolu caché. Seule la prise médiane, l’absence de nature propre, est sûre." role="img" viewBox="0 0 640 220">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="220" fill="#fcfcfa" />
+<g class="box"><rect height="110" rx="4" width="185" x="20" y="50" /><rect class="acc" height="110" rx="4" width="185" x="227" y="50" /><rect height="110" rx="4" width="185" x="435" y="50" /></g>
+<g class="h"><text x="36" y="76">comme néant</text><text x="243" y="76" style="font-size:12.0px;">comme absence de</text><text x="243" y="94" style="font-size:11.4px;">nature propre</text><text x="451" y="76" style="font-size:9.9px;">comme une chose</text></g>
+<g class="t"><text x="36" y="100">« rien n’importe,</text><text x="36" y="118">rien n’a d’effet »</text><text class="muted" x="36" y="144">nihilisme</text>
+<text x="243" y="118" style="font-size:11.1px;">les choses fonctionnent,</text><text x="243" y="136">et sont trouvées vides</text>
+<text x="451" y="100">« la vacuité est le</text><text x="451" y="118">fondement ultime »</text><text class="muted" x="451" y="144" style="font-size:10.1px;">une nouvelle substance</text></g>
+<g class="x"><path d="M178 58l14 14M192 58l-14 14" /><path d="M593 58l14 14M607 58l-14 14" /></g>
+<text class="t muted" text-anchor="middle" x="112" y="190">mordu par la queue</text><text class="t" text-anchor="middle" x="320" y="190">tenu derrière la tête</text><text class="t muted" text-anchor="middle" x="527" y="190">mordu par la queue</text>
+</svg>

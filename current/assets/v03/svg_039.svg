@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="Stance 11.7. La même structure traverse toute paire de termes corrélés. Aucun des deux membres n’est là en premier, attendant l’autre." height="190" role="img" viewBox="0 0 640 190" width="640">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="190" fill="#fcfcfa" />
+<defs><marker id="ch-nagarjuna-11-examination-of-the-initial-and-final-limits_s2_m11a" markerHeight="7" markerWidth="7" orient="auto-start-reverse" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0 10 5 0 10z" fill="#1a1d22" /></marker></defs>
+<g class="box"><rect height="40" rx="4" width="150" x="40" y="30" /><rect height="40" rx="4" width="150" x="40" y="84" /><rect height="40" rx="4" width="150" x="40" y="138" /><rect height="40" rx="4" width="150" x="450" y="30" /><rect height="40" rx="4" width="150" x="450" y="84" /><rect height="40" rx="4" width="150" x="450" y="138" /></g>
+<g class="h" text-anchor="middle"><text x="115" y="55">cause</text><text x="115" y="109">marque</text><text x="115" y="163">sensation</text><text x="525" y="55">effet</text><text x="525" y="109" style="font-size:12.2px;">ce qui est marqué</text><text x="525" y="163" style="font-size:11.3px;">celui qui ressent</text></g>
+<g class="ln" marker-end="url(#ch-nagarjuna-11-examination-of-the-initial-and-final-limits_s2_m11a)" marker-start="url(#ch-nagarjuna-11-examination-of-the-initial-and-final-limits_s2_m11a)"><line x1="196" x2="444" y1="50" y2="50" /><line x1="196" x2="444" y1="104" y2="104" /><line x1="196" x2="444" y1="158" y2="158" /></g>
+<g class="t" text-anchor="middle"><text x="320" y="42">nommés ensemble</text><text x="320" y="96">nommés ensemble</text><text x="320" y="150">nommés ensemble</text></g>
+</svg>

@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" aria-label="Les quatre questions, les étapes qui sous-tendent chacune d’elles et la boucle de retour. Le test s’applique à ses propres résultats : tout ce qui est proposé comme la chose qui est réellement là retourne à la question 1." role="img" viewBox="0 0 640 220">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="640" height="220" fill="#fcfcfa" />
+<defs><marker id="ch-nagarjuna-3-examination-of-the-senses_s0_m3a" markerHeight="7" markerWidth="7" orient="auto-start-reverse" refX="9" refY="5" viewBox="0 0 10 10"><path d="M0 0 10 5 0 10z" fill="#1a1d22" /></marker></defs>
+<text class="h" text-anchor="middle" x="160" y="24" style="font-size:14.2px;">Le voir comme nature propre de l’œil</text>
+<text class="h" text-anchor="middle" x="480" y="24" style="font-size:14.1px;">Le voir comme rencontre</text>
+<line class="rule" x1="320" x2="320" y1="40" y2="205" />
+<rect class="box" height="50" rx="25" width="80" x="60" y="90" /><text class="t" text-anchor="middle" x="100" y="120">œil</text>
+<path class="ln" d="M140 104 C200 60 220 160 142 128" marker-end="url(#ch-nagarjuna-3-examination-of-the-senses_s0_m3a)" />
+<text class="t" x="230" y="98">se voit ?</text>
+<g class="x"><path d="M196 108l12 12M208 108l-12 12" /></g>
+<text class="t" text-anchor="middle" x="160" y="174">Une nature propre se montrerait</text>
+<text class="t" text-anchor="middle" x="160" y="192">partout. Or elle ne le fait pas.</text>
+<rect class="box" height="44" rx="22" width="70" x="350" y="90" /><text class="t" text-anchor="middle" x="385" y="117">œil</text>
+<rect class="box" height="40" rx="4" width="70" x="445" y="60" /><text class="t" text-anchor="middle" x="480" y="85">lumière</text>
+<rect class="box" height="44" rx="4" width="70" x="540" y="90" /><text class="t" text-anchor="middle" x="575" y="117">objet</text>
+<circle class="acc-fill" cx="480" cy="145" r="22" /><text class="on" text-anchor="middle" x="480" y="149">voir</text>
+<line class="ln" x1="420" x2="458" y1="118" y2="138" /><line class="ln" x1="480" x2="480" y1="100" y2="123" /><line class="ln" x1="540" x2="502" y1="118" y2="138" />
+<text class="t" text-anchor="middle" x="480" y="192">Le voir ne se trouve qu’à leur rencontre.</text>
+</svg>

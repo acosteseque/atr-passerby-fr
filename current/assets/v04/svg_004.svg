@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="215" aria-label="L’image substantialiste de la mort : un mur, ou une porte." role="img" viewBox="0 0 660 215">
+<style>
+  :root { --paper: #fcfcfa; --ink: #1a1d22; --muted: #5a5f68; --saffron: #b07c18; --rule: #d6d6ce; }
+  svg { color: #1a1d22; font-family: 'Lato', 'Liberation Sans', sans-serif; }
+  text { font-family: 'Lato', 'Liberation Sans', sans-serif; fill: #1a1d22; }
+  .h { font-size: 15px; font-weight: 600; fill: #1a1d22; }
+  .t { font-size: 13px; fill: #1a1d22; }
+  .muted, .muted text { fill: #5a5f68; }
+  .on, .on text { font-size: 13px; font-weight: 600; fill: #ffffff; }
+  .strike { text-decoration: line-through; }
+  .box rect, rect.box, circle.box, .box circle { fill: none; stroke: #1a1d22; stroke-width: 1.3; }
+  rect.acc, .acc { stroke: #b07c18; stroke-width: 2; fill: none; }
+  .acc-fill { fill: #b07c18; stroke: none; }
+  .dash { fill: none; stroke: #5a5f68; stroke-width: 1.3; stroke-dasharray: 5 4; }
+  .ln, .ln line { stroke: #1a1d22; stroke-width: 1.3; fill: none; }
+  .rule { stroke: #d6d6ce; stroke-width: 1; }
+  .x path { stroke: #b07c18; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  /* Two Backbones One Spine (.bb-ov) map styling */
+  .band { fill: #f4f1ea; stroke: none; }
+  .hd { font-size: 15px; font-weight: 700; }
+  .hd.p { fill: #7b2d26; }
+  .hd.j { fill: #9c6f18; }
+  .hd.s { fill: #1a1d22; }
+  .sub { font-size: 11px; fill: #5a5f68; font-style: italic; }
+  .rail { stroke-width: 1.6; fill: none; }
+  .rail.p { stroke: #c99c96; }
+  .rail.j { stroke: #d8be85; }
+  .rail.s { stroke: #b8b3a8; }
+  .dot.p { fill: #7b2d26; }
+  .dot.j { fill: #b07c18; }
+  .link { stroke-width: 1.3; fill: none; }
+  .link.p { stroke: #7b2d26; }
+  .link.j { stroke: #b07c18; }
+  .link.dash { stroke-dasharray: 4 3; }
+  .stc { fill: #ffffff; stroke: #1a1d22; stroke-width: 1.4; }
+  .stn { font-size: 11.5px; font-weight: 700; fill: #1a1d22; }
+  .st { font-size: 11.5px; fill: #1a1d22; }
+  .lb { font-size: 11.5px; fill: #1a1d22; }
+</style>
+<rect x="0" y="0" width="660" height="215" fill="#fcfcfa" />
+<text class="t muted" text-anchor="middle" x="330" y="30" style="font-size:10.1px;">Pas une échelle gravie une seule fois.</text> <rect class="box" height="58" rx="4" width="150" x="5" y="55" /><text class="h" style="font-size:14px" text-anchor="middle" x="80" y="80">Après anatta</text><text class="t" style="font-size:12px" text-anchor="middle" x="80" y="99">seul le vu</text> <line class="ln" x1="156" x2="170" y1="84" y2="84" /><path class="ln" d="M164 80l6 4-6 4" /> <rect class="box" height="58" rx="4" width="150" x="170" y="55" /><text class="h" style="font-size:14px" text-anchor="middle" x="245" y="80">Désynchronisation</text><text class="t" style="font-size:12px" text-anchor="middle" x="245" y="99">saveur libre, vue non</text> <line class="ln" x1="321" x2="335" y1="84" y2="84" /><path class="ln" d="M329 80l6 4-6 4" /> <rect class="box" height="58" rx="4" width="150" x="335" y="55" /><text class="h" style="font-size:14.4px" text-anchor="middle" x="410" y="80">Synchroniser la vue</text><text class="t" style="font-size:12px" text-anchor="middle" x="410" y="99">outils, puis détente</text> <line class="ln" x1="486" x2="500" y1="84" y2="84" /><path class="ln" d="M494 80l6 4-6 4" /> <rect class="box acc" height="58" rx="4" width="150" x="500" y="55" /><text class="h" style="font-size:14px" text-anchor="middle" x="575" y="80">Perfection</text><text class="h" style="font-size:14px" text-anchor="middle" x="575" y="99">spontanée</text> <path class="ln" d="M575 113 C575 170, 80 170, 80 119" /><path class="ln" d="M75 125l5-7 5 7" /> <text class="t muted" text-anchor="middle" x="330" y="198">et on recommence, partout où revient l’habitude de figer</text>
+</svg>
