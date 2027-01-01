@@ -1,9 +1,9 @@
 ---
 slug: "appearances-exhaustion-and-suchness"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Appearances, Exhaustion, and Suchness"
 title_fr: "Apparences, épuisement et ainsité"
@@ -14,8 +14,8 @@ tomes: ["VI"]
 license: "CC BY-NC-ND 4.0"
 words_en: 9462
 words_fr: 11335
-source_sha256: "dd983cfcfd8175aaa996410522377e298c8531eef27b10bfb55a2a08021680be"
-fr_sha256: "3b6f56faf4954c1c52715bc0ba1bc18e257f3925468e5f92d3a466b2d9045a1f"
+source_sha256: "d44f90fbec0a5e720afcd0c2ea76d3963e9680ffd1f79d7dc9eb12f7366e0a42"
+fr_sha256: "2c17ca309ef73d2370c0a5a6658c3d8081c0efbbb3edecf074ef18ee8b9f5d20"
 images: []
 ---
 
@@ -197,7 +197,7 @@ Cette section donne ma propre réponse aux trois questions du sous-titre. Une fo
 
 1. **Les apparences ne sont pas des phénomènes au sens de l’Abhidharma.** Rien de ce qui apparaît ne détient sa marque propre. Un « phénomène », en ce sens, est une apparence prise pour une entité : le son de l’oiseau entendu comme une chose-son, là de son propre côté. L’entité est ajoutée ; on ne la rencontre pas.
 2. **Toute apparence est un phénomène au sens de la Voie du Milieu, et elle est vide.** Ici, le mot n’ajoute rien à l’apparaître. Il dit seulement que ce qui apparaît, comme tout ce qui est connaissable, a surgi en dépendance et est donc vide. C’est le sens de la réponse de mon livre : les phénomènes sont « des apparences vives, complètement introuvables ».
-3. **Une apparence n’est pas l’apparence d’un phénomène derrière elle.** Il n’y a aucune chose derrière et aucune couche brute en dessous. L’apparaître et le fait qu’il soit vide ne sont pas deux couches non plus. Comme je le formule dans *La Vue du Canon* : « Les [deux vérités](https://atr-passerby.com/step-4-the-two-truths/) sont deux aspects d’une seule apparence, pas deux niveaux. » « Il n’y a aucun niveau plus profond sous les apparences (ni coulisses, ni substrat, ni fondement) et aucun niveau plus élevé au-dessus d’elles. »
+3. **Une apparence n’est pas l’apparence d’un phénomène derrière elle.** Il n’y a aucune chose derrière et aucune couche brute en dessous. L’apparaître et le fait qu’il soit vide ne sont pas deux couches non plus. Comme je le formule dans *La Vue du Canon* : « Les deux vérités sont deux aspects d’une seule apparence, pas deux niveaux. » « Il n’y a aucun niveau plus profond sous les apparences (ni coulisses, ni substrat, ni fondement) et aucun niveau plus élevé au-dessus d’elles. »
 
 **Le contresens que cela prévient :** « Alors l’apparence est la seule chose qui est là. » Non. Faire de l’apparence le plancher, c’est retomber dans le deuxième mythe. Ce n’est pas non plus une chose à deux côtés, vive sur une face et vide sur l’autre : vif et non trouvé, c’est simplement la manière dont tout ce qui arrive apparaît, sans rien derrière.
 

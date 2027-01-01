@@ -1,8 +1,8 @@
 ---
 slug: "neither-carried-nor-cut"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
 updated_at: "2026-12-31"
 status: "synced"
 title_en: "Neither Carried Nor Cut"

@@ -1,9 +1,9 @@
 ---
 slug: "substrateless-world-14-the-role-of-function-in-conventional"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "The Role of Function in Conventional Reality"
 title_fr: "Le rôle de la fonction dans la réalité conventionnelle"
@@ -12,16 +12,16 @@ url_fr_suggested: "https://atr-passerby.com/fr/substrateless-world-14-the-role-o
 primary_tome: "I"
 tomes: ["I"]
 license: "CC BY-NC-ND 4.0"
-words_en: 1353
-words_fr: 1587
-source_sha256: "c0d258dd02ecf373933833d340a2039b5e78e34bfe4cd25ef6d437232b840303"
-fr_sha256: "91eef1e8e77a60484451d659d8d5938933e408f0fcc656c0a0e9519f4e5aee5b"
+words_en: 1359
+words_fr: 1598
+source_sha256: "51c6d6a1cace6e2f9d1439ed70ac16653697e7def3960c0e6665043118f41b3e"
+fr_sha256: "87ca8c86d878768f3113c134657fa12b07d1dfa797ba2ba720587dd2415fead4"
 images: []
 ---
 
 ## Le rôle de la fonction dans la réalité conventionnelle
 
-**À lire avec** *Fonction sans substance* (Tome IV), *Cause et effet* (Tome VI), *L’Apparition dépendante : guide de lecture* (Tome V).
+**À lire avec** *Fonction sans substance* (Tome IV), *Cause et effet* (Tome VI), *Maka Hannya Haramitsu : lecture intégrale pas à pas* (Tome VI), *L’Apparition dépendante : guide de lecture* (Tome V).
 
 ### Fonction sans pouvoir propre
 

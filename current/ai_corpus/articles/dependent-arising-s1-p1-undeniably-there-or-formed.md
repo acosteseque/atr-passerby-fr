@@ -1,8 +1,8 @@
 ---
 slug: "dependent-arising-s1-p1-undeniably-there-or-formed"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
 updated_at: "2026-12-30"
 status: "synced"
 title_en: "Dependent Arising Section 1 Part 1: Undeniably There, or Formed?"

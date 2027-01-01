@@ -1,9 +1,9 @@
 ---
 slug: "luminosity"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Luminosity"
 title_fr: "Luminosité"
@@ -14,7 +14,7 @@ tomes: ["VI"]
 license: "CC BY-NC-ND 4.0"
 words_en: 5817
 words_fr: 6733
-source_sha256: "db8d2087c292573bd5fb7ab583349261e70ebb79f99f9b007224669b5e652e7b"
+source_sha256: "33fa596e5ce5b4741ee409cf1be9b1765c0faef37e13df783242c04e5f716e17"
 fr_sha256: "2813ccb03a705b4f342a1ac0b369360c3e84aab3e48c489400bfff3900af52d5"
 images: ["assets/v04/svg_007.svg"]
 ---

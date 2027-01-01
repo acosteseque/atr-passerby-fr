@@ -1,8 +1,8 @@
 ---
 slug: "anatta-to-emptiness-the-chariot-comes-alive-dependent"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
 updated_at: "2026-12-31"
 status: "synced"
 title_en: "The Chariot Comes Alive—Dependent Designation and the Birth of Conventional Reality"

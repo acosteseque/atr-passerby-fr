@@ -1,9 +1,9 @@
 ---
 slug: "time-physics-and-the-dharma-part-1-the-river-and-the-crack"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Time, Physics and the Dharma, Part 1: The River and the Crack"
 title_fr: "Le temps, la physique et le Dharma, partie 1 : Le fleuve et la fissure"
@@ -14,7 +14,7 @@ tomes: ["VI", "VII"]
 license: "CC BY-NC-ND 4.0"
 words_en: 6336
 words_fr: 7498
-source_sha256: "22ccdad22498545f2de352259d8697d86114ca77067eae5ca33a53610b611627"
+source_sha256: "041a3d152a2f7b54f8ac671da451220a15e1efe634a0d0d7e743198bb67fb78c"
 fr_sha256: "665f4abb8769b69da23c75e651ed77653a6c2ec5f409c4e1dad13a9c5fdf6906"
 images: []
 ---

@@ -1,9 +1,9 @@
 ---
 slug: "nagarjuna-1-examination-of-conditions"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Examination of Conditions"
 title_fr: "Examen des conditions"
@@ -15,7 +15,7 @@ license: "CC BY-NC-SA 4.0"
 words_en: 3897
 words_fr: 4180
 source_sha256: "cd6b7e4c9b6ea64c0840981002a8a432f8495da8c3542c40eb37287e6195d493"
-fr_sha256: "e546678e14a055f4dd96a02fe508698a0fec42a75e3297b93e7d047c2db86c41"
+fr_sha256: "fb8de803b357abdafa0f7a641ab03af63766eb4f4d56de9e57de8387800ce543"
 images: ["assets/v03/svg_001.svg", "assets/v03/svg_002.svg", "assets/v03/svg_003.svg", "assets/v03/svg_004.svg", "assets/v03/svg_005.svg"]
 ---
 
@@ -33,8 +33,8 @@ Le chapitre est court : deux stances d’hommage et quatorze stances d’argume
 
 La traduction [anglaise – N.d.T.] est nouvelle, faite sur le sanskrit pour ce site. Le texte sanskrit est donné au-dessus de chaque stance ; il suit le corpus électronique [GRETIL](https://gretil.sub.uni-goettingen.de/) (saisie par Douglas Bachman, révision par Richard Mahoney ; [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)), qui n’inclut pas l’hommage. Le texte sanskrit conserve ici cette licence.
 
-**Hommage**
-*anirodham anutpādam anucchedam aśāśvatam | anekārtham anānārtham anāgamam anirgamam || yaḥ pratītyasamutpādaṃ prapañcopaśamaṃ śivam | deśayām āsa saṃbuddhas taṃ vande vadatāṃ varam ||*
+**Hommage**  
+*anirodham anutpādam anucchedam aśāśvatam | anekārtham anānārtham anāgamam anirgamam || yaḥ pratītyasamutpādaṃ prapañcopaśamaṃ śivam | deśayām āsa saṃbuddhas taṃ vande vadatāṃ varam ||*  
 Sans cessation, sans surgissement, sans anéantissement, sans permanence, ni un ni multiple, sans venue et sans départ : ainsi le pleinement éveillé a enseigné l’apparition dépendante, l’apaisement des élaborations, la paix. Devant lui, le meilleur de tous ceux qui parlent, je m’incline.
 
 **1.1**  

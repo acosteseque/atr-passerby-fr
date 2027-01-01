@@ -1,9 +1,9 @@
 ---
 slug: "luminous-clarity-what-mmk-lacks"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Luminous Clarity: What MMK Lacks"
 title_fr: "Clarté lumineuse : ce qui manque à la MMK"
@@ -13,9 +13,9 @@ primary_tome: "VI"
 tomes: ["VI", "VIII"]
 license: "CC BY-NC-ND 4.0"
 words_en: 10563
-words_fr: 12841
+words_fr: 12846
 source_sha256: "ffc8115711d1c9e27828f9331a44d9e44deeecb8d198c130c095866e09313926"
-fr_sha256: "cce5ae288fbefa6f66628d4e8874b47c512569080a5e3265863549bb1f2ce3e9"
+fr_sha256: "9ca618a9179d5bcd1a7c5a27e7d4b1c9a662fcced07ec07892f4c50c6965f8ff"
 images: []
 ---
 
@@ -281,13 +281,15 @@ Chaque tradition affirme la clarté lumineuse – et chaque tradition comporte �
 
 **Les *sutta*.** Le passage racine de l’*Aṅguttara Nikāya* est bref et pratique :
 
-> Cet esprit, mendiants, est rayonnant. Mais il est corrompu par des corruptions de passage. AN 1.49 · d’après la traduction anglaise de Bhikkhu Sujato (AN 1.51 dans la numérotation de Ṭhānissaro Bhikkhu)
+> Cet esprit, mendiants, est rayonnant. Mais il est corrompu par des corruptions de passage.  
+> AN 1.49 · d’après la traduction anglaise de Bhikkhu Sujato (AN 1.51 dans la numérotation de Ṭhānissaro Bhikkhu)
 
 Les lignes suivantes disent qu’une personne ordinaire ne le comprend pas et ne développe donc pas l’esprit ; un noble disciple, si (AN 1.51–52). Tel que je le lis : *« les souillures sont “venues du dehors” : elles n’appartiennent pas à la nature de l’esprit, parce que l’esprit n’a aucune nature propre à laquelle elles puissent appartenir. Sa clarté n’a jamais été sombre. La phrase n’a besoin de rien d’autre. Elle n’a pas besoin d’une lampe toujours allumée derrière les six »* (*Luminosité*). Et le MN 38 règle le reste : la conscience ne surgit jamais sans cause.
 
 On lit souvent à côté un second passage, tiré du *Kevaddha Sutta* (DN 11) et du MN 49 :
 
-> Conscience où aucune forme n’apparaît, / infinie, rayonnante de toutes parts. / Ici l’eau et la terre, / le feu et l’air n’ont pas d’appui. DN 11 · d’après la traduction anglaise de Bhikkhu Sujato
+> Conscience où aucune forme n’apparaît, / infinie, rayonnante de toutes parts. / Ici l’eau et la terre, / le feu et l’air n’ont pas d’appui.  
+> DN 11 · d’après la traduction anglaise de Bhikkhu Sujato
 
 Les lecteurs modernes se divisent nettement sur ce point. Ṭhānissaro Bhikkhu le rend par « conscience sans surface » et le lit comme une conscience en dehors des agrégats, *« libre de toute dépendance à l’égard des conditions, quelle qu’elle soit »* (note sur le MN 49). En comparant le pāli aux parallèles chinois et sanskrits, Bhikkhu Anālayo relie l’esprit rayonnant à la concentration et remet en question l’expression même de « rayonnante de toutes parts » ; il suggère qu’elle a pu signifier à l’origine « abandonnée de toutes parts » (⚠ je rapporte l’article d’Anālayo d’après des résumés ; voir Sources).
 
@@ -337,17 +339,20 @@ Parmi tous les maîtres classiques, **Dōgen** est celui qui est le plus près d
 
 **La vue que Dōgen refuse.** Dans *Sokushin Zebutsu* (« Votre esprit même est Bouddha »), Dōgen expose un enseignement qui circulait comme du Zen à son époque :
 
-> Bien que les choses physiques aillent et viennent, et que les conditions surgissent et disparaissent, cette Intelligence spirituelle existe à jamais, immuable… l’Intelligence spirituelle seule demeure dans sa nature originelle, toujours claire et éclatante. Même si l’aspect corporel finit par se décomposer, l’Intelligence spirituelle en sort intacte, tout comme, lorsqu’une maison est entièrement détruite par un incendie, le maître de maison sort et s’échappe. Dōgen, *Sokushin Zebutsu* · d’après la traduction anglaise d’Hubert Nearman
+> Bien que les choses physiques aillent et viennent, et que les conditions surgissent et disparaissent, cette Intelligence spirituelle existe à jamais, immuable… l’Intelligence spirituelle seule demeure dans sa nature originelle, toujours claire et éclatante. Même si l’aspect corporel finit par se décomposer, l’Intelligence spirituelle en sort intacte, tout comme, lorsqu’une maison est entièrement détruite par un incendie, le maître de maison sort et s’échappe.  
+> Dōgen, *Sokushin Zebutsu* · d’après la traduction anglaise d’Hubert Nearman
 
 Il appelle cela la vue des shrenikas non-bouddhistes, cite le maître national Echū contre elle et avertit : *« Lorsque vous décelez la vue discriminante des shrenikas non-bouddhistes, ne la suivez pas. »* C’est mot pour mot l’image substantialiste à deux niveaux : une clarté qui se tient à part sous les conditions passagères et s’échappe intacte. Dōgen ne nie pas la clarté ; il nie que la clarté se tienne à part et dure.
 
 **Ce que dit Dōgen à la place.** Cet essai même se tourne directement vers le devant de la scène :
 
-> Maintenant vous le savez clairement : ce qu’on appelle « esprit » est la grande terre avec ses montagnes et ses rivières ; c’est le soleil, la lune et les étoiles… L’esprit qui est soleil, lune et étoiles est simplement soleil, lune et étoiles : il n’y a ni brouillard ni brume pour obscurcir sa clarté. Dōgen, *Sokushin Zebutsu* · d’après la traduction anglaise d’Hubert Nearman
+> Maintenant vous le savez clairement : ce qu’on appelle « esprit » est la grande terre avec ses montagnes et ses rivières ; c’est le soleil, la lune et les étoiles… L’esprit qui est soleil, lune et étoiles est simplement soleil, lune et étoiles : il n’y a ni brouillard ni brume pour obscurcir sa clarté.  
+> Dōgen, *Sokushin Zebutsu* · d’après la traduction anglaise d’Hubert Nearman
 
 Et dans *Kōmyō* (« Rayonnement »), reprenant une parole Chan selon laquelle l’univers entier est notre propre rayonnement, il écrit :
 
-> En bref, la Lumière si claire est la luminosité de toutes les centaines de choses qui germent comme des brins d’herbe, sans que rien soit ajouté ni retranché à leurs racines, tiges, branches, feuilles, fruits, à leur lueur ou à leur couleur. Dōgen, *Kōmyō* · d’après la traduction anglaise d’Hubert Nearman
+> En bref, la Lumière si claire est la luminosité de toutes les centaines de choses qui germent comme des brins d’herbe, sans que rien soit ajouté ni retranché à leurs racines, tiges, branches, feuilles, fruits, à leur lueur ou à leur couleur.  
+> Dōgen, *Kōmyō* · d’après la traduction anglaise d’Hubert Nearman
 
 Et : *« Les herbes et les arbres, les murs et les clôtures, ainsi que la peau, la chair, les os et la moelle sont l’écarlate et le blanc de l’Éclat. »*
 

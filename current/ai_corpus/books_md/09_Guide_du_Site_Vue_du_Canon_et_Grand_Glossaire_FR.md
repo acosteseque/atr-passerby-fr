@@ -1,20 +1,20 @@
 # Guide du site, La Vue du Canon et Grand Glossaire
 
-*Portes d’entrée, synthèse doctrinale et glossaire unifié de 347 entrées*
+*Portes d’entrée, synthèse doctrinale et glossaire unifié de 350 entrées*
 
 **Auteur :** John Tan (*Thusness*) · **Traduction :** Anthony Costeseque · **Tome IX** sur neuf · Licence : CC BY-NC-ND 4.0 · Source : https://atr-passerby.com/
 
 ## Présentation éditoriale
 
-Ce neuvième et dernier volume rassemble les quatre textes de référence qui accompagnent toute la collection : le guide *Comment lire les six livres*, la présentation du site et de John Tan (*Thusness*), *La Vue du Canon* (exposé d’ensemble des positions tenues par toute l’œuvre, y compris les révisions de décembre 2026) et le *Grand Glossaire* unifié réunissant **347 entrées** (348 termes en VO) classées selon l’ordre alphabétique français.
+Ce neuvième et dernier volume rassemble les quatre textes de référence qui accompagnent toute la collection : le guide *Comment lire les six livres*, la présentation du site et de John Tan (*Thusness*), *La Vue du Canon* (exposé d’ensemble des positions tenues par toute l’œuvre, y compris les révisions de décembre 2026) et le *Grand Glossaire* unifié réunissant **350 entrées** (351 termes en VO) classées selon l’ordre alphabétique français.
 
 Pensé comme un compagnon de travail permanent, il permet de s’orienter entre les volumes, de vérifier instantanément un point doctrinal et de retrouver, pour chaque concept sanskrit, pāli, tibétain, chinois ou japonais, les définitions comparées des différents livres.
 
 ## Note sur la présente édition
 
-Cette édition française (**version 4.1**, 31 décembre 2026) réunit en neuf tomes les écrits que John Tan publie en anglais sur le site *atr-passerby.com*. Elle suit le texte du site tel qu’il se présentait le **31 décembre 2026** (la collection intégrant 148 schémas vectoriels et 1 illustration d’origine traduits en français ; le présent tome est exclusivement textuel). Les noms de plume de l’auteur, *Thusness* et *PasserBy*, ne sont pas traduits. Chaque tome peut se lire seul et dans n’importe quel ordre : cette note figure donc en tête de chacun. Lorsqu’un chapitre renvoie à un autre tome, le numéro du tome suit le titre cité.
+Cette édition française (**version 4.2**, 1er janvier 2027) réunit en neuf tomes les écrits que John Tan publie en anglais sur le site *atr-passerby.com*. Elle suit le texte du site tel qu’il se présentait le **1er janvier 2027** (la collection intégrant 148 schémas vectoriels et 1 illustration d’origine traduits en français ; le présent tome est exclusivement textuel). Les noms de plume de l’auteur, *Thusness* et *PasserBy*, ne sont pas traduits. Chaque tome peut se lire seul et dans n’importe quel ordre : cette note figure donc en tête de chacun. Lorsqu’un chapitre renvoie à un autre tome, le numéro du tome suit le titre cité.
 
-**Traduction française et autorisation.** Traduction française par **Anthony Costeseque**, réalisée et diffusée à titre strictement non commercial avec l’aimable autorisation de John Tan, en conservant l’attribution d’origine et les licences ci-dessous.
+**Traduction française et autorisation.** Traduction française (assistée par IA) par **Anthony Costeseque**, réalisée et diffusée à titre strictement non commercial avec l’aimable autorisation de John Tan, en conservant l’attribution d’origine et les licences ci-dessous.
 
 **Les neuf tomes.** I. *La Nécessité logique d’un monde sans substrat* · II. *La Transition d’anatta à la vacuité* · III. *La Voie du Milieu de Nāgārjuna* *(CC BY-NC-SA 4.0)* · IV. *La Logique après anatta* *(incluant L’Observateur et la Saveur de la présence en partie III)* · V. *L’Apparition dépendante* · VI. *Explorations (classées par thème)* · VII. *Lectures essentielles* · VIII. *Articles complets – Les quatre essais phares* · IX. *Guide du site, La Vue du Canon et Grand Glossaire*.
 
@@ -669,11 +669,11 @@ Ajouté le 22 octobre 2026 ; corrigé sur le site dans la version 70. Ces pass
 
 ---
 
-*Référence · 347 entrées unifiées (348 termes VO)*
+*Référence · 350 entrées unifiées (351 termes VO)*
 
 ## Glossaire : tous les termes en une seule liste
 
-Chaque mot qu’expliquent les livres et la série *L’Apparition dépendante*, réuni en une seule liste alphabétique : 347 entrées (348 termes en VO, *Self-awareness* et *Self-knowing awareness* étant réunis sous *Conscience auto-connaissante*). [La liste est complétée en annexe par un tableau de 8 correspondances avec les traductions du blog *Awakening to Reality* de 2023 – N.d.T.] Chaque définition indique d’où elle provient.
+Chaque mot qu’expliquent les livres et la série *L’Apparition dépendante*, réuni en une seule liste alphabétique : 350 entrées (351 termes en VO, *Self-awareness* et *Self-knowing awareness* étant réunis sous *Conscience auto-connaissante*). [La liste est complétée en annexe par un tableau de 8 correspondances avec les traductions du blog *Awakening to Reality* de 2023 – N.d.T.] Chaque définition indique d’où elle provient.
 
 *Toutes les vues et toute la compréhension exposées ici me sont propres, issues de ma pratique et de ma contemplation. Je ne représente aucune tradition, aucune école ni aucun maître. Là où je rapporte ce que soutient une tradition, je m’efforce d’en rendre compte fidèlement ; là où je m’en écarte, je le dis.*
 
@@ -913,7 +913,7 @@ Les trois glossaires de référence à partir desquels cette liste est établie�
 
 *Explorations et questions-réponses* (*Yogācāra et nature de bouddha*) – (*svasaṃvedana*) Chez Dignāga et Dharmakīrti, un connaître conscient de lui-même tandis qu’il connaît. Ce n’est pas la même chose que le *rang rig* du Dzogchen, « connu personnellement » (trad. angl. Malcolm Smith).
 
-*Explorations et questions-réponses* (*Sans essence, sans décalage*) – (*svasaṃvedana*, *rang rig*) La thèse selon laquelle le connaître se connaît lui-même sans second sujet connaissant. Mipham la conserve conventionnellement et dans la sagesse non-conceptuelle ; je ne la pose même pas conventionnellement, en ne gardant que la négation qui coupe la source.
+*Explorations et questions-réponses* (*Sans essence, sans décalage*) – (*svasaṃvedana*, *rang rig*) La thèse selon laquelle le connaître se connaît lui-même sans second sujet connaissant. Mipham la conserve conventionnellement, à la suite de Śāntarakṣita ; je ne la pose même pas conventionnellement, ne gardant que la négation qui tranche la source. Ce n’est pas la même chose que *so so rang rig pa* (« connu personnellement, de première main »), l’expression derrière la « pure conscience auto-connaissante » de Mipham ; sur ce point, je suis avec lui.
 
 #### Conscience de liaison à la renaissance
 
@@ -964,6 +964,10 @@ Les trois glossaires de référence à partir desquels cette liste est établie�
 #### Corne de lièvre
 
 *Explorations et questions-réponses* – L’exemple classique de quelque chose qui n’existe pas du tout ; dans l’objection non-gelug, l’existence propre traitée comme une chose séparée à retrancher.
+
+#### Corps tout entier
+
+*Explorations et questions-réponses* – (*konjin*, 渾身) L’expression que Dōgen glisse dans la première ligne du *Sūtra du Cœur* : c’était le corps tout entier d’Avalokiteśvara « percevant que les cinq agrégats sont tous vides ». Voir la vacuité n’est pas un intellect détaché qui inspecte un corps et un esprit séparés ; c’est le corps-et-esprit tout entier qui fonctionne, sans spectateur séparé se tenant hors des cinq agrégats.
 
 #### Coupure agentielle
 
@@ -1429,6 +1433,10 @@ Les trois glossaires de référence à partir desquels cette liste est établie�
 
 *Explorations et questions-réponses* – (tib. *phyag rgya chen po*) Le « grand sceau », l’enseignement kagyu sur la nature de l’esprit. Il appelle l’esprit tel qu’il est « esprit ordinaire » : reconnu, c’est le corps de vérité. Certaines de ses lectures penchent vers un fondement et d’autres non.
 
+#### Maka Hannya Haramitsu
+
+*Explorations et questions-réponses* – (摩訶般若波羅蜜) Le titre du fascicule de Dōgen sur le *Sūtra du Cœur*, placé en deuxième position dans le *Shōbōgenzō*, juste à côté de *Genjōkōan*. C’est la translittération japonaise du sanskrit *Mahā-prajñā-pāramitā*, Grande Perfection de la sagesse, les premiers mots du titre complet du *Sūtra du Cœur*. Dōgen montre cette sagesse comme un fonctionnement du corps tout entier : marcher, se tenir debout, s’asseoir, s’allonger, s’incliner et étudier, et non une vision pénétrante abstraite gardée dans la tête.
+
 #### Maintien
 
 *Explorations et questions-réponses* – Effort pour maintenir la conscience. Il exige un gardien à côté de ce qui est gardé, et reconstruit ainsi la scission.
@@ -1657,6 +1665,10 @@ Les trois glossaires de référence à partir desquels cette liste est établie�
 
 *Série L’Apparition dépendante* – (*kyōryaku*) le passage du temps, sans rien à l’extérieur qui le traverse. Le printemps passe en tant que printemps. *(S2 P8)*
 
+#### « Peut être postulé »
+
+*Explorations et questions-réponses* – (*sesetsu katoku*, 施設可得) La formule du bhikṣu dans le passage de sūtra que Dōgen cite dans *Maka Hannya Haramitsu* : « bien qu’il n’y ait aucun dharma qui surgisse ou cesse, il peut néanmoins être postulé » qu’il y a la moralité, la concentration, la sagesse, les fruits et les Trois Trésors. *Sesetsu* (施設) est la traduction habituelle de Xuanzang pour le sanskrit *prajñapti* : désignation conventionnelle, fait de poser en dépendance. Vide ne signifie jamais invalide : la voie tout entière tient comme désignation, valide et opérante.
+
 #### Phénomène
 
 *Série L’Apparition dépendante* – (*dharma*) dans la Voie du Milieu, tout ce qui peut être connu, et qui est vide. Dans l’Abhidharma, un élément portant sa propre marque, ultimement là ; ce second sens est ce que la recherche ne trouve pas. *(S2 P1)*
@@ -1683,7 +1695,7 @@ Les trois glossaires de référence à partir desquels cette liste est établie�
 
 #### Position de dharma
 
-*Série L’Apparition dépendante* – (*hōji*) chaque instant complet à sa propre place, avec un avant et un après, et pourtant coupé des deux. Désigné, non trouvé. *(S2 P8)*
+*Série L’Apparition dépendante* – (*hōi*) chaque instant complet à sa propre place, avec un avant et un après, et pourtant coupé des deux. Désigné, non trouvé. *(S2 P8)*
 
 *Tome I · Monde sans substrat* – (jap. *jū hōi*) Terme de Dōgen pour dire que chaque apparence demeure pleinement dans sa propre position, l’avant et l’après étant tranchés. Les positions sont désignées, non trouvées (chap. 5).
 
@@ -1895,7 +1907,7 @@ Les trois glossaires de référence à partir desquels cette liste est établie�
 
 #### Saisie innée et saisie acquise
 
-*Explorations et questions-réponses* – La saisie innée (*lhan skyes*) prend les choses pour existantes de leur propre côté, au sein même de la perception ordinaire, chez chacun ; la saisie acquise (*kun btags*) est cette même habitude élaborée en système philosophique.
+*Explorations et questions-réponses* – La saisie innée (*lhan skyes*) prend les choses pour existantes de leur propre côté, au sein même de la perception ordinaire, chez chacun ; la saisie acquise (*kun brtags*) est cette même habitude élaborée en système philosophique.
 
 #### Śamatha et prajñā
 

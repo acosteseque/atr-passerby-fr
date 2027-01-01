@@ -1,8 +1,8 @@
 ---
 slug: "dependent-arising-s5-p3-where-the-chain-is-cut"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
 updated_at: "2026-12-31"
 status: "synced"
 title_en: "Dependent Arising Section 5 Part 3: Where the Chain Is Cut"

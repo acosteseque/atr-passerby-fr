@@ -1,8 +1,8 @@
 ---
 slug: "anatta-to-emptiness-the-logic-of-the-single-stroke-the-eye"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
 updated_at: "2026-12-31"
 status: "synced"
 title_en: "The Logic of the Single Stroke & The Eye as a Living Chariot"

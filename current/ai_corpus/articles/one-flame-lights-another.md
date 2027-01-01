@@ -1,9 +1,9 @@
 ---
 slug: "one-flame-lights-another"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "One Flame Lights Another"
 title_fr: "Une flamme en allume une autre"
@@ -12,10 +12,10 @@ url_fr_suggested: "https://atr-passerby.com/fr/one-flame-lights-another/"
 primary_tome: "I"
 tomes: ["I"]
 license: "CC BY-NC-ND 4.0"
-words_en: 16146
-words_fr: 18206
-source_sha256: "f21334134eb1fe728b4c77b9f7e32449d4aa0cdb0a9eb5299617545346e900cd"
-fr_sha256: "bf301f643f0eabe290a61e3d23113bda0dc68196c2053d3a408f570f8a49652c"
+words_en: 16145
+words_fr: 18172
+source_sha256: "04d9453ecb91b36b512ec1cf81700ef0074a451a0efb0608d9df80ab7ce7abba"
+fr_sha256: "bbe850de61f1d2b1d52481b33ad73453df96c251fcbc57c655cad5a5519dfb18"
 images: []
 ---
 
@@ -128,7 +128,7 @@ Les deux vérités ne sont pas deux niveaux, où la vérité conventionnelle ser
 
 ##### D. La négation non-implicative
 
-La recherche retire le porteur et ne met rien à sa place. Les logiciens indiens distinguaient deux sortes de négation. Une négation *implicative* nie une chose et en affirme par là une autre : « l’homme n’est pas maigre, bien qu’il ne mange pas le jour » implique qu’il mange la nuit. [Le texte anglais porte *is not fat* (« n’est pas gros ») ; la traduction suit le sens de l’exemple classique, celui de l’homme gros qui ne mange pas le jour. – N.d.T.] Une négation *non-implicative* nie simplement, et n’implique rien de plus : « un brahmane ne boit pas d’alcool » n’affirme rien quant à ce qu’il boit à la place.
+La recherche retire le porteur et ne met rien à sa place. Les logiciens indiens distinguaient deux sortes de négation. Une négation *implicative* nie une chose et en affirme par là une autre : « l’homme est gros, bien qu’il ne mange pas le jour » implique qu’il mange la nuit. Une négation *non-implicative* nie simplement, et n’implique rien de plus : « un brahmane ne boit pas d’alcool » n’affirme rien quant à ce qu’il boit à la place.
 
 La vacuité du soi est une négation non-implicative. « Aucune âme ne poursuit son voyage » ne signifie pas « quelque chose d’autre poursuit son voyage à sa place » : ni une âme plus subtile, ni un flux, ni une énergie, ni la vacuité elle-même. Bien des tentatives manquées d’expliquer la renaissance, dans l’histoire bouddhique comme dans les livres modernes de vulgarisation, nient l’âme puis installent discrètement un substitut. La méthode de cet article consiste à repérer chaque substitut dès qu’il apparaît.
 
@@ -144,9 +144,9 @@ Il est utile de distinguer trois sortes d’affirmations que l’on confond ais�
 
 Trois choses en découlent.
 
-1. **La première colonne ne prouve pas la deuxième.** Montrer que la renaissance n’a pas besoin de porteur lève une objection contre elle. Cela ne montre pas que la renaissance a lieu. Écarter un mauvais argument contre quelque chose ne revient pas à fournir un bon argument en sa faveur.
-2. **La deuxième colonne n’est pas affaiblie par son caractère conventionnel.** La tradition affirme la renaissance de la même manière qu’elle affirme que le feu brûle et que la bienveillance tend vers le bonheur : comme désignée, comme opérante et comme vide.
-3. **La troisième colonne n’est pas tranchée par les deux premières.** Ni la logique ni la tradition ne peuvent confirmer un récit particulier. La partie V, § 4, y revient.
+1. **La première ligne ne prouve pas la deuxième.** Montrer que la renaissance n’a pas besoin de porteur lève une objection contre elle. Cela ne montre pas que la renaissance a lieu. Écarter un mauvais argument contre quelque chose ne revient pas à fournir un bon argument en sa faveur.
+2. **La deuxième ligne n’est pas affaiblie par son caractère conventionnel.** La tradition affirme la renaissance de la même manière qu’elle affirme que le feu brûle et que la bienveillance tend vers le bonheur : comme désignée, comme opérante et comme vide.
+3. **La troisième ligne n’est pas tranchée par les deux premières.** Ni la logique ni la tradition ne peuvent confirmer un récit particulier. La partie V, § 4, y revient.
 
 #### 5. La position de cet article
 
@@ -584,7 +584,7 @@ L’inquiétude plus profonde qui sous-tend cette objection est que, sans soi, l
 
 ##### A. Une question qui relève des éléments de preuve
 
-Savoir si telle assertion particulière sur la renaissance est vraie n’est pas une question à laquelle la logique de la vacuité puisse répondre, ni une question que l’affirmation de la tradition puisse trancher. Cette question a sa place dans la troisième colonne du tableau de la Partie I, § 4.
+Savoir si telle assertion particulière sur la renaissance est vraie n’est pas une question à laquelle la logique de la vacuité puisse répondre, ni une question que l’affirmation de la tradition puisse trancher. Cette question a sa place dans la troisième ligne du tableau de la Partie I, § 4.
 
 Les recherches modernes les plus connues sur la question ont été entreprises par le psychiatre Ian Stevenson, de l’Université de Virginie, dont l’ouvrage *Twenty Cases Suggestive of Reincarnation* (1966) a été la première d’une longue série d’études consacrées à de jeunes enfants rapportant des souvenirs d’une vie antérieure. Ce travail a été poursuivi par Jim Tucker, dont le livre *Life Before Life* (2005) en propose une synthèse destinée au grand public. Les chercheurs rapportent des cas dans lesquels les déclarations d’un enfant ont été consignées avant que la personne antérieure ne soit identifiée, et où bon nombre de ces déclarations se sont par la suite révélées concordantes. Les critiques ont soulevé des questions portant sur les méthodes d’entretien, sur les cultures dans lesquelles la plupart de ces cas ont été recensés, ainsi que sur la possibilité qu’une information ait circulé par des moyens ordinaires.
 

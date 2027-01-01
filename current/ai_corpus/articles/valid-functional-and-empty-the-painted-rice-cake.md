@@ -1,9 +1,9 @@
 ---
 slug: "valid-functional-and-empty-the-painted-rice-cake"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Valid, Functional and Empty: The Painted Rice Cake"
 title_fr: "Valide, fonctionnel et vide : le gâteau de riz peint"
@@ -12,10 +12,10 @@ url_fr_suggested: "https://atr-passerby.com/fr/valid-functional-and-empty-the-pa
 primary_tome: "VI"
 tomes: ["VI"]
 license: "CC BY-NC-ND 4.0"
-words_en: 6326
-words_fr: 7462
-source_sha256: "e050b0a6db9d87ad50f0e89f17ff8d7a72bb44cae52022af16ab346068f1bdbb"
-fr_sha256: "45ecc5302367a7a8e6e1e9e66988dfd8f8b92b994faa76d10afde46d780ded30"
+words_en: 6352
+words_fr: 7507
+source_sha256: "241c1f1f4806768d4cf9373859251bc272420a6a881afea39bba9e17ae25494c"
+fr_sha256: "3d16e854d873307141bdc0d7dabcdd4a2bad62d88eef1e7606de97de51ba9906"
 images: []
 ---
 
@@ -264,6 +264,7 @@ C’est cela, le gâteau de riz peint. Pas l’image d’un gâteau, en attendan
 - [*Plus rien à nier*](https://atr-passerby.com/nothing-left-to-negate/)
 - *Si ce n’est maintenant, quand ? Cinq images nouvelles de l’exercice total de Dōgen* : le vieux cuisinier, la lune dans une goutte de rosée, l’être tout entier, les fleurs qui tombent et le côté laissé dans l’ombre – cinq images de Dōgen, lues à travers l’exercice total.
 - *Genjōkōan : lecture intégrale pas à pas* : le fascicule d’ouverture de Dōgen lu d’un bout à l’autre, de ses trois premières phrases à l’éventail de maître Baoche.
+- *Maka Hannya Haramitsu : lecture intégrale pas à pas* : le fascicule de Dōgen sur le *Sūtra du Cœur* lu d’un bout à l’autre, du voir de tout le corps et de « la forme est forme » jusqu’au carillon éolien de maître Rujing.
 
 ### Sources
 
@@ -283,7 +284,7 @@ C’est cela, le gâteau de riz peint. Pas l’image d’un gâteau, en attendan
 - Mark Siderits et Shōryū Katsura, *Nāgārjuna’s Middle Way* (Wisdom, 2013), p. 277–278.
 - Tsongkhapa, *The Great Treatise on the Stages of the Path to Enlightenment*, vol. 3, trad. angl. Lamrim Chenmo Translation Committee (Snow Lion, 2002) : p. 130, 143–144, 178, 283–287. Le *Madhyamakāvatāra* 6.158, les *Paroles claires* et le *Commentaire des Quatre Cents Stances* de Candrakīrti sont cités tels que Tsongkhapa les y donne.
 - Richard Hayes, « Madhyamaka », *Stanford Encyclopedia of Philosophy* : https://plato.stanford.edu/entries/madhyamaka/
-- Sonam Thakchoe, « The Theory of [Two Truths](https://atr-passerby.com/step-4-the-two-truths/) in India », *Stanford Encyclopedia of Philosophy* : https://plato.stanford.edu/entries/twotruths-india/
+- Sonam Thakchoe, « The Theory of Two Truths in India », *Stanford Encyclopedia of Philosophy* : https://plato.stanford.edu/entries/twotruths-india/
 - Noa Ronkin, « Abhidharma », *Stanford Encyclopedia of Philosophy* : https://plato.stanford.edu/entries/abhidharma/
 
 **La science**

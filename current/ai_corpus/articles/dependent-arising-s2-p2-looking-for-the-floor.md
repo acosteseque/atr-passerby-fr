@@ -1,8 +1,8 @@
 ---
 slug: "dependent-arising-s2-p2-looking-for-the-floor"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
 updated_at: "2026-12-31"
 status: "synced"
 title_en: "Dependent Arising Section 2 Part 2: Looking for the Floor"

@@ -1,8 +1,8 @@
 ---
 slug: "anatta-to-emptiness-at-the-edges-of-science-mechanism"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
 updated_at: "2026-12-30"
 status: "synced"
 title_en: "At the Edges of Science: Mechanism, Evidence and Consciousness"

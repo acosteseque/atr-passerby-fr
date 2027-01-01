@@ -1,8 +1,8 @@
 ---
 slug: "not-built-not-born-dependent-arising-as-non-arising"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
 updated_at: "2026-12-31"
 status: "synced"
 title_en: "Not Built, Not Born: Dependent Arising as Non-Arising"

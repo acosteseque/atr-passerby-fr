@@ -1,9 +1,9 @@
 ---
 slug: "an-even-taste"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "An Even Taste"
 title_fr: "Une saveur égale"
@@ -12,10 +12,10 @@ url_fr_suggested: "https://atr-passerby.com/fr/an-even-taste/"
 primary_tome: "VI"
 tomes: ["VI"]
 license: "CC BY-NC-ND 4.0"
-words_en: 3776
-words_fr: 4358
-source_sha256: "ee38f5243c6969239ce63db622f2e5829e01a43f340a97dd0ac3b448083e617f"
-fr_sha256: "6edb7b86a2cfbb7ed866cd6e3dd961cb1eb74aee98acf022ab6a6abbcbf99cda"
+words_en: 3996
+words_fr: 4622
+source_sha256: "86868c53c26d56ae0ff52aed65e03ab2596bd6e7c1fd30242e24d363894e3b4a"
+fr_sha256: "8fcd1d802edd31a00ae9ac83b9080360a1d2b5d39fd106ecc0800e925ba8a9a7"
 images: []
 ---
 
@@ -85,7 +85,13 @@ Chemin faisant, j’ai poursuivi mes pratiques somatiques et méditatives, en me
 
 **Ni esprit ni matière, ni luminosité ni matérialité.** Pendant longtemps, la vue penche. Vers l’esprit : tout est conscience, les apparences sont le déploiement de l’esprit. Ou vers la matière : le corps est ce qui est solide, le cerveau vient en premier, l’expérience en est le produit. Beaucoup de pratiquants penchent du premier côté et appellent cela la réalisation ; la plupart des gens penchent du second côté sans le savoir. Puis, à ma surprise, j’ai constaté que je n’étais plus d’accord avec aucun des deux côtés. La clarté ne fait jamais défaut et sa vivacité est authentique ; je ne retire rien de ce que j’ai écrit sur la clarté lumineuse. Mais elle n’est pas plus proche de la vérité que la dureté. Toutes deux sont des formations, distinguées dans le même apparaître, et toutes deux ont une saveur légère et sans poids. Rien n’est ultime. La table soutient encore la tasse, la douleur fait encore mal, la clarté est encore claire : chacune fonctionne valablement parce que ses conditions se réunissent, non parce que quelque chose se tiendrait derrière elle pour maintenir les qualités ensemble. Mais on ne trouve aucune d’elles de son propre côté, et aucune n’est celle qui se tient sous le reste.
 
+**Ni le conceptuel ni le non-conceptuel.** Il y a un troisième penchant, et c’est celui que j’ai gardé le plus longtemps. Il consiste à considérer ce qui est sans mots comme plus proche de la vérité que la pensée : la perception brute comme la chose même, et les concepts comme une couche posée par-dessus. Mon expérience et mes visions pénétrantes antérieures penchaient dans ce sens. Alors la pratique devient soustraction, et je veux que la convention soit retirée. Mais une perception sans aucun mot n’est pas un donné. Elle dépend de ses conditions, tout comme une pensée. Toutes deux sont vides dans leur nature, et toutes deux ont une saveur légère et sans poids.
+
+Les deux ne sont donc pas une base et une surcouche. Elles sont plus fines que cela, et sans jointure. Le voir porte déjà en lui la singularisation, et le penser est lui-même un apparaître vif. Je ne peux pas les séparer d’une coupure nette. C’est pourquoi la saveur peut être égale de l’une à l’autre : la pensée et l’arbre.
+
 **Aucun porteur, aucun des huit extrêmes.** Nāgārjuna loue l’apparition dépendante comme libre des huit extrêmes : ni cessation ni surgissement, ni anéantissement ni permanence, ni venue ni départ, ni différence ni identité. Chacun a besoin d’un porteur : quelque chose qui surgisse et cesse, qui dure ou soit anéanti, qui vienne et parte, qui soit un avec quelque chose d’autre ou en soit différent. Quand aucun porteur n’est posé, les huit n’ont rien où prendre appui. Ils ne sont pas réfutés un par un sur le moment. Ils ne s’enclenchent pas.
+
+Et ce sont là les [deux vérités](https://atr-passerby.com/step-4-the-two-truths/), sans rien d’ajouté. On ne trouve aucun porteur : ultimement vide. Ce qui apparaît fonctionne toujours, et continue d’être nommé : conventionnellement désigné. Il n’y a pas à mettre l’accent sur l’une plutôt que sur l’autre.
 
 Ce qui reste n’est pas un vide inerte, ni un nouveau fondement. C’est l’apparaître lui-même, exactement comme ses conditions se réunissent, sans rien d’ajouté en dessous. C’est cela, la saveur.
 
@@ -95,7 +101,7 @@ C’est très difficile à exprimer. Les mots dont je dispose sont « lumineux
 
 **Lumineux.** Tout ce qui apparaît est vif et clair : le son en tant que son, la douleur en tant que douleur, la pensée en tant que pensée. Mais la clarté n’a pas de source. Ce n’est ni une lumière qui brille depuis l’arrière, ni un sujet connaissant qui recueille les choses, et elle n’est pas plus lumineuse dans la tête que dans les pieds.
 
-**Transparent et léger.** Rien n’a de densité. La table est dure, et la dureté est claire, mais il n’y a aucune épaisseur derrière elle à laquelle la dureté puisse appartenir. Les pensées apparaissent et sont transparentes, sans personne derrière elles. C’est la transparence naturelle que j’ai connue pour la première fois lors du dépouillement du corps et de l’esprit, et qui s’étend maintenant aux choses solides comme aux subtiles. C’est pourquoi tout est léger et sans poids : il n’y a rien dedans dont le poids puisse être le poids.
+**Transparent et léger.** Rien n’a de densité. La table est dure, et la dureté est claire, mais il n’y a aucune épaisseur derrière elle à laquelle la dureté puisse appartenir. Les pensées apparaissent et sont transparentes, sans personne derrière elles. C’est la transparence naturelle que j’ai connue pour la première fois lors du dépouillement du corps et de l’esprit, et qui s’étend maintenant aux choses solides comme aux subtiles. C’est pourquoi tout est léger et sans poids : il n’y a rien dedans dont le poids puisse être le poids. Et pourtant, ironiquement, il y a une saveur d’une profondeur insondable, pleine et incommensurable. Ce n’est pas quelque chose derrière ce qui apparaît. Ce qui a un porteur a un fond. Ce qui n’en a pas n’a ni fond à atteindre ni bord où s’arrêter.
 
 **Ouvert.** Il n’y a aucun centre qui rassemble les apparences, donc aucun bord à défendre. Rien n’est exclu au-dehors et rien n’est retenu au-dedans. L’ouverture est l’absence de garde défensive, non un vaste espace dans lequel les choses se tiendraient.
 

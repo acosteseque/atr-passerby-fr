@@ -1,9 +1,9 @@
 ---
 slug: "the-five-core-logics-of-the-mmk"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "The Five Core Logics of the MMK"
 title_fr: "Les cinq logiques fondamentales de la MMK"
@@ -14,8 +14,8 @@ tomes: ["VI", "VII", "VIII"]
 license: "CC BY-NC-ND 4.0"
 words_en: 16028
 words_fr: 19221
-source_sha256: "208d0088ee7938027128bb2acada2d900a28b51bddc39941d06cb7b1009a3d55"
-fr_sha256: "a7ae6b6bf7ca0a772adf1c10af7d3309c5dcf7771a81fc1ce5bccd672eca2927"
+source_sha256: "e27734f7d0941277610c50f08fbadf9b9076467eee79a5e3bc682618b763febd"
+fr_sha256: "68df6ce37b185b84d773decb8b7ea0f6fd787855d75331e073d153161d1d77a0"
 images: []
 ---
 
@@ -91,7 +91,7 @@ La question est de savoir ce que les cinq logiques font réellement à la logiqu
 
 ### Ce que dit la science
 
-La recherche empirique ne peut pas prouver la Voie du Milieu, et la Voie du Milieu n’attend rien d’un laboratoire. Pourtant, trois courants de recherche moderne font écho à ce que visent ces cinq logiques, et il vaut la peine de noter à la fois là où ils concordent et là où ils s’arrêtent.
+La recherche empirique ne peut pas prouver la Voie du Milieu, et la Voie du Milieu n’attend rien d’un laboratoire. Pourtant, quatre courants de recherche moderne font écho à ce que visent ces cinq logiques, et il vaut la peine de noter à la fois là où ils concordent et là où ils s’arrêtent.
 
 **L’essentialisme psychologique : pourquoi l’habitude est inscrite en nous.** La psychologue du développement Susan Gelman (2004, *Trends in Cognitive Sciences*, ainsi que sa synthèse ultérieure *Childhood Essentialism*) passe en revue des décennies d’expériences montrant que les jeunes enfants raisonnent déjà comme si les catégories et les choses portaient en elles un noyau caché, non évident et immuable. Peignez un raton laveur pour qu’il ressemble à une mouffette, et la plupart des enfants d’âge scolaire continuent d’affirmer que c’est un raton laveur en raison de ce qui réside, invisible, à l’intérieur. À la suite de Douglas Medin et Andrew Ortony, Gelman appelle cela un **emplacement réservé à l’essence** : les gens ne peuvent ni montrer ni nommer l’essence, mais leurs inférences se comportent comme si un noyau invisible maintenait les caractéristiques ensemble – à la manière dont on infère une planète invisible à partir de l’attraction gravitationnelle exercée sur les étoiles voisines. Il s’agit ici de psychologie cognitive décrivant un biais humain inné, et non d’une preuve métaphysique. Pourtant, cela correspond nettement à ce que les traditions bouddhistes appellent la **saisie innée** (*sahaja*, tib. *lhan skyes*) : le sentiment non appris d’un « cela » se tenant derrière les apparences, avant même que nous ayons jamais lu un livre de philosophie.
 

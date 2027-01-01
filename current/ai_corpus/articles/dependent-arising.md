@@ -1,9 +1,9 @@
 ---
 slug: "dependent-arising"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Dependent Arising"
 title_fr: "L’Apparition dépendante"
@@ -12,10 +12,10 @@ url_fr_suggested: "https://atr-passerby.com/fr/dependent-arising/"
 primary_tome: "V"
 tomes: ["V", "VI", "VII"]
 license: "CC BY-NC-ND 4.0"
-words_en: 2293
-words_fr: 2688
-source_sha256: "387d92305f6d0333660fb5d97c249ac87d9d51601339c1bda7ee68f7a009b840"
-fr_sha256: "2ced88ea377955dab3f8c0a615a4d694998263899ac52e0654e6c8e834ccb8da"
+words_en: 2318
+words_fr: 2735
+source_sha256: "60b61b7f29b45f854863e703e73247288c7a2536889b9193dcca1b9bba4672ac"
+fr_sha256: "5215d5a453f7d946e80f7c567a32f27bdb2ddf3acb9ba181b3f97b9bbd3cd5e1"
 images: []
 ---
 
@@ -77,10 +77,11 @@ Lancer une pomme, voir une montagne : ces exemples quotidiens sont approfondis 
 3. *Valide, fonctionnel et vide : le gâteau de riz peint* (Tome VI) – Le soi nommé, le char qui fait traverser, le marcheur qui marche : valides, fonctionnels et vides, tout à la fois.
 4. *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* (Tome VI) – Le vieux cuisinier, la lune dans une goutte de rosée, l’être tout entier, les fleurs qui tombent et le côté laissé dans l’ombre : cinq images de Dōgen, lues à travers l’exercice total.
 5. *Genjōkōan : lecture intégrale pas à pas* (Tome VI) – Le fascicule d’ouverture de Dōgen lu d’un bout à l’autre, de ses trois premières phrases à l’éventail de maître Baoche.
-6. *La lampe qui ne s’éclaire pas elle-même* (Tome VI, *Luminosité*) – La clarté ne manque jamais, et n’est jamais une lumière qui brille sur elle-même. ([Regarder](https://youtu.be/CLaVziIJkOI))
-7. *Apparences insubstantielles* – Vives, opérantes et vides. ([Regarder](https://youtu.be/ogR7urDZCQE))
-8. *Les limites des outils* – Présenter ce qui apparaît avec vivacité. ([Regarder](https://youtu.be/QqAbkXRRqqY))
-9. *Les six pouvoirs* – Les six connaissances supérieures, lues sans poser de fondement caché. ([Regarder](https://youtu.be/Q1gwOAySqFs))
+6. *Maka Hannya Haramitsu : lecture intégrale pas à pas* (Tome VI) – Le fascicule de Dōgen sur le *Sūtra du Cœur* lu d’un bout à l’autre, du voir de tout le corps et de « la forme est forme » jusqu’au carillon éolien de maître Rujing.
+7. *La lampe qui ne s’éclaire pas elle-même* (Tome VI, *Luminosité*) – La clarté ne manque jamais, et n’est jamais une lumière qui brille sur elle-même. ([Regarder](https://youtu.be/CLaVziIJkOI))
+8. *Apparences insubstantielles* – Vives, opérantes et vides. ([Regarder](https://youtu.be/ogR7urDZCQE))
+9. *Les limites des outils* – Présenter ce qui apparaît avec vivacité. ([Regarder](https://youtu.be/QqAbkXRRqqY))
+10. *Les six pouvoirs* – Les six connaissances supérieures, lues sans poser de fondement caché. ([Regarder](https://youtu.be/Q1gwOAySqFs))
 
 ### Section 3 : Esprit et matière
 

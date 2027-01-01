@@ -1,9 +1,9 @@
 ---
 slug: "if-not-now-when"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "If Not Now, When?: Five Fresh Images of Dōgen's Total Exertion"
 title_fr: "Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen"
@@ -12,10 +12,10 @@ url_fr_suggested: "https://atr-passerby.com/fr/if-not-now-when/"
 primary_tome: "VI"
 tomes: ["VI"]
 license: "CC BY-NC-ND 4.0"
-words_en: 6081
-words_fr: 7659
-source_sha256: "8ee5b1ea2b88265955f629205b11ef90102229f0430c926b97279984ce6fc4d1"
-fr_sha256: "a4edce07a55f4a85786747b2cfa54904244267af4be9833f348c46d0134895d8"
+words_en: 6107
+words_fr: 7704
+source_sha256: "fd915f97f784c2d5f55429e7b8e26d8c0858d154b4efe097ba3db60c930bd185"
+fr_sha256: "034f2c18558e73178e0d92802c7e02c41f3b10502f5030c57e4438c000edef09"
 images: []
 ---
 
@@ -297,6 +297,7 @@ Voici quatre courtes contemplations que vous pouvez essayer dans des moments ord
 - *Yogācāra et nature de bouddha* : reconnue plutôt que mise au jour, et ma position sur la nature de bouddha et les débats tibétains.
 - *Qu’est-ce exactement que la « désignation » ?* : ce que signifie « désigné ensemble » et les cinq façons dont on l’entend de travers.
 - *Genjōkōan : lecture intégrale pas à pas* : le fascicule d’ouverture de Dōgen lu d’un bout à l’autre, de ses trois premières phrases à l’éventail de maître Baoche.
+- *Maka Hannya Haramitsu : lecture intégrale pas à pas* : le fascicule de Dōgen sur le *Sūtra du Cœur* lu d’un bout à l’autre, du voir de tout le corps et de « la forme est forme » jusqu’au carillon éolien de maître Rujing.
 - *Une saveur égale* : comment les premières saveurs, vives, mûrissent en une saveur ordinaire et équilibrée, sans fracas.
 - [*La Vue du Canon*](https://atr-passerby.com/the-canon-view/) : la vue complète sans substrat, en points simples.
 

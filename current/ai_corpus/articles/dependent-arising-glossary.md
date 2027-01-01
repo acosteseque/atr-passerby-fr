@@ -1,9 +1,9 @@
 ---
 slug: "dependent-arising-glossary"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Dependent Arising: Words to Know"
 title_fr: "L’Apparition dépendante : mots à connaître"
@@ -14,8 +14,8 @@ tomes: ["V"]
 license: "CC BY-NC-ND 4.0"
 words_en: 4094
 words_fr: 4930
-source_sha256: "d0dd5845ecd9c899671b8fa37dbfacfca02ca76a3186ef8d5ed9d0c9aa6e773f"
-fr_sha256: "35f2b4369064d9aa85ae2a487883fe7ef4e033d9cdf7b6d782419f498c3ff1bd"
+source_sha256: "e652b958e1fc1eedf53f4e5a8931a5dd2f85acacf17815058485dd082f6ef8f7"
+fr_sha256: "0929c4a58f6842ba1334ab6273c4ad3c3adeae0d149fe4d531731c5fb7da4e63"
 images: []
 ---
 
@@ -168,7 +168,7 @@ Chaque partie de la série se termine par quelques mots à connaître. Ils sont 
 - **Phénomène** (*dharma*) : dans la Voie du Milieu, tout ce qui peut être connu, et qui est vide. Dans l’Abhidharma, un élément portant sa propre marque, ultimement là ; ce second sens est ce que la recherche ne trouve pas. *(S2 P1)*
 - **Point de référence opératoire** : une étiquette commode, comme « ce bol », pour aligner différentes vues. Elle les coordonne ; elle ne se tient pas au-dessous d’elles. *(S1 P2)*
 - **Porteur** : quelque chose de supposé persister inchangé à travers le changement : une âme, un soi central, une énergie stockée. Cherché, non trouvé. *(S4 P3)*
-- **Position de dharma** (*hōji*) : chaque instant complet à sa propre place, avec un avant et un après, et pourtant coupé des deux. Désigné, non trouvé. *(S2 P8)*
+- **Position de dharma** (*hōi*) : chaque instant complet à sa propre place, avec un avant et un après, et pourtant coupé des deux. Désigné, non trouvé. *(S2 P8)*
 - **Potentialité** : « pourrait », dit dans un cadre de conditions ; non pas une réserve derrière les apparences. *(S4 P3)*
 - **Prasaṅga** (conséquence) : examiner une vue à partir de ses propres prémisses et montrer ce qui en découle, sans ériger de vue rivale. *(S3 P1)* – examiner une vue à partir de ses propres prémisses et montrer qu’elle se sape elle-même, sans ériger de vue rivale. *(S4 P1)*
 - **Présupposé** : ce qu’une question tient pour acquis. Lorsqu’il échoue, ni oui ni non ne peut être vrai. *(S4 P1)*

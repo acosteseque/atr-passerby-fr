@@ -1,9 +1,9 @@
 ---
 slug: "dogen-s-total-exertion-the-taste-of-one-step"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Dōgen's Total Exertion: The Taste of One Step"
 title_fr: "L’Exercice total chez Dōgen : la saveur d’un pas"
@@ -12,10 +12,10 @@ url_fr_suggested: "https://atr-passerby.com/fr/dogen-s-total-exertion-the-taste-
 primary_tome: "VI"
 tomes: ["VI"]
 license: "CC BY-NC-ND 4.0"
-words_en: 17442
-words_fr: 20210
-source_sha256: "df954fa0d3608a822535a0d4891c37f80b2566d67078c60bed195ed54774c382"
-fr_sha256: "f95960ec5ed6426c54189e6d9e0cc7851cde027a80d065a2de80f04506a9486c"
+words_en: 17468
+words_fr: 20255
+source_sha256: "4fcb83592e7d907c92a14c4593938651867e32336eb93474570d215f1cd64c2f"
+fr_sha256: "3a5a99504565e8e0a343b8e35a553a6a99bebfb3029be9b02bc766417add35dd"
 images: []
 ---
 
@@ -433,7 +433,7 @@ C’est la quatrième raison. Les mots tout faits pour dire la saveur sont les m
 
 #### 5. « Au-delà des mots » n’est pas la réponse
 
-La solution de facilité consiste à dire que la saveur est au-delà des concepts et à en rester là. Je ne prends pas ce chemin. « Je ne confondrais pas l’incapacité à formuler une expérience avec le fait qu’elle transcende toute explication. » Quand l’explication s’arrête à « au-delà des mots », ce qui s’arrête d’ordinaire avec elle, c’est l’examen. Dans *La Grande [Désynchronisation](https://atr-passerby.com/step-1-two-logics/)*, j’ai appelé cela « une forme de contournement spirituel déguisé en sagesse ». L’ancienne vue continue alors sans bruit sous le silence.
+La solution de facilité consiste à dire que la saveur est au-delà des concepts et à en rester là. Je ne prends pas ce chemin. « Je ne confondrais pas l’incapacité à formuler une expérience avec le fait qu’elle transcende toute explication. » Quand l’explication s’arrête à « au-delà des mots », ce qui s’arrête d’ordinaire avec elle, c’est l’examen. Dans *La Grande Désynchronisation*, j’ai appelé cela « une forme de contournement spirituel déguisé en sagesse ». L’ancienne vue continue alors sans bruit sous le silence.
 
 Le silence n’est donc pas de l’humilité ici. C’est souvent l’endroit où survit un fondement caché : une conscience qui est tout, une présence derrière tout cela, un champ dans lequel les choses flottent.
 
@@ -652,6 +652,7 @@ Quelques façons de regarder par vous-même. Aucune n’a besoin de Dōgen.
 - *Valide, fonctionnel et vide : le gâteau de riz peint* : le soi nommé, le char qui transporte et le marcheur qui marche : valides, fonctionnels et vides, tout à la fois.
 - *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* : le vieux cuisinier, la lune dans une goutte de rosée, l’être tout entier, les fleurs qui tombent et le côté laissé dans l’ombre : cinq images de Dōgen, lues à travers l’exercice total.
 - *Genjōkōan : lecture intégrale pas à pas* : le fascicule d’ouverture de Dōgen lu d’un bout à l’autre, de ses trois premières phrases à l’éventail de maître Baoche.
+- *Maka Hannya Haramitsu : lecture intégrale pas à pas* : le fascicule de Dōgen sur le *Sūtra du Cœur* lu d’un bout à l’autre, du voir de tout le corps et de « la forme est forme » jusqu’au carillon éolien de maître Rujing.
 
 ### Sources
 

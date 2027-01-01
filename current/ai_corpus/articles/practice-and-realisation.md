@@ -1,9 +1,9 @@
 ---
 slug: "practice-and-realisation"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Practice and Realisation"
 title_fr: "Pratique et réalisation"
@@ -12,10 +12,10 @@ url_fr_suggested: "https://atr-passerby.com/fr/practice-and-realisation/"
 primary_tome: "VI"
 tomes: ["VI"]
 license: "CC BY-NC-ND 4.0"
-words_en: 1502
-words_fr: 1793
-source_sha256: "d9757e6dc0a4fa21109f5552233dc82d8c28929aa0e6ed453d2f5520df922bb4"
-fr_sha256: "c7973c6092b31e3b76079d913a79badcbe159c960e73029b4ecb50500c5ce062"
+words_en: 1517
+words_fr: 1820
+source_sha256: "7f2179908f56ef42f6bf676f4c744e9f0ffed6b30e6c34abfce24f0c44a55aae"
+fr_sha256: "76b646dea1de63e719df79b2ca810da8fd2eb5eb66b202a69758654bbd2527de"
 images: []
 ---
 
@@ -43,8 +43,9 @@ Ce chapitre présente la vue d’ensemble. Chaque article fait un gros plan sur 
 - Le soi nommé, le char qui fait traverser, le marcheur qui marche → *Valide, fonctionnel et vide : le gâteau de riz peint* (Tome VI)
 - Cinq images de Dōgen, lues à travers l’exercice total → *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* (Tome VI)
 - Le fascicule d’ouverture de Dōgen, lu d’un bout à l’autre → *Genjōkōan : lecture intégrale pas à pas* (Tome VI)
+- Le fascicule de Dōgen sur le *Sūtra du Cœur*, lu d’un bout à l’autre → *Maka Hannya Haramitsu : lecture intégrale pas à pas* (Tome VI)
 
-Dernière mise à jour : 30 déc. 2026
+Dernière mise à jour : 1er janv. 2027
 
 Regardez le vieux dessin du canard-lapin. C’est un canard, puis un lapin. Rien sur la page ne change. Aucun effort ne chasse le canard, et pourtant le basculement ne se produit pas si vous cessez de regarder. Ce chapitre traite de ce type de changement.
 

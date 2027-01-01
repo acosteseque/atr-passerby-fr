@@ -1,9 +1,9 @@
 ---
 slug: "awareness-24-7-comment"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Awareness 24/7 (Comment)"
 title_fr: "La présence consciente 24 h/24, 7 j/7 (commentaire)"
@@ -14,8 +14,8 @@ tomes: ["VI"]
 license: "CC BY-NC-ND 4.0"
 words_en: 6162
 words_fr: 7282
-source_sha256: "46ca47febd077a31ed336fd8ea347191cbe8960979a509ff9454e8b338152ca4"
-fr_sha256: "94f322202f0d1f2c91a4e5bb94f451bd701f9be2a9db5badade394ec32c9179c"
+source_sha256: "9864ba5821b72e00b63dbb4d980ce07425813e9aceb374e4aea8f9da56bca9fd"
+fr_sha256: "2dad023723b5630c96ef259f1c03ad55ba2e685ec5cc9c459bb88fb9d397ab73"
 images: []
 ---
 
@@ -280,7 +280,7 @@ Ce que je rapporte ci-dessus d’autres traditions et de chercheurs est donné e
 - **Conscience auto-connaissante (*svasaṃvedana*, *rang rig*) :** l’affirmation selon laquelle le connaître est connu sans un second sujet connaissant. Je ne la pose pas, pas même à titre de convention ; je ne garde que la négation.
 - **Esprit très subtil de claire lumière :** dans le tantra gelug, le niveau le plus subtil de l’esprit, dont le continuum n’a ni commencement ni fin ; momentané, et vide.
 - **Quatre vides :** dans les tantras, les apparences blanche, rouge et noire ainsi que la claire lumière, qui se lèvent à mesure que les éléments et les esprits grossiers se dissolvent à la mort, dans le sommeil ou dans la pratique profonde.
-- **Position de dharma (*hōji*) :** chez Dōgen, chaque instant complet à sa propre place, avec un avant et un après, et pourtant coupé des deux. Désigné, non trouvé.
+- **Position de dharma (*hōi*) :** chez Dōgen, chaque instant complet à sa propre place, avec un avant et un après, et pourtant coupé des deux. Désigné, non trouvé.
 - **Vue de Senika :** la vue que Dōgen rejette dans le *Bendōwa* : le corps périt, mais une nature de l’esprit est permanente.
 - **Exercice total :** chaque condition se dépensant sans reste en tant qu’événement tout entier ; le chevron de Fazang.
 - **Présence consciente numineuse (*lingzhi*) :** le terme de Zongmi pour un connaître qui ne s’assombrit jamais.

@@ -1,8 +1,8 @@
 ---
 slug: "the-three-natures-and-where-i-part"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
 updated_at: "2026-12-31"
 status: "synced"
 title_en: "Yogācāra: The Three Natures, and Where I Part"

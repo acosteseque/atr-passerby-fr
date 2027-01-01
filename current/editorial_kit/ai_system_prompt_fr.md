@@ -1,6 +1,6 @@
 # Guide terminologique pour moteur IA / RAG (français — *atr-passerby.com*)
 
-*Droppable directly into a multilingual assistant's French system prompt so generated answers match the reviewed `v4.1` French edition of John Tan (Thusness) (translated by Anthony Costeseque) instead of re-translating ad hoc.*
+*Droppable directly into a multilingual assistant's French system prompt so generated answers match the reviewed `v4.2` French edition of John Tan (Thusness) (translated by Anthony Costeseque) instead of re-translating ad hoc.*
 
 ## Règles clés (à respecter dans toute réponse en français)
 
@@ -28,7 +28,7 @@
    - **Pivot *rang rig* / *svasaṃvedana* (règle unifiée) :**
      - *svasaṃvedana / svasaṃvitti* (un connaître qui se prend lui-même pour objet, refusé par l’auteur) → **conscience réflexive** (ou **conscience auto-connaissante** lorsqu’un glossaire/essai glose littéralement le composé sanskrit ou *self-knowingness*).
      - *rang rig / so so rang gis rig pa* (Dzogchen, sens Malcolm Smith : *personally known*, connaître de première main sans prendre le connaître pour objet) → **« connu personnellement »**.
-     - Pour la position actuelle du canon, se référer à *La Vue du Canon* et au Grand Glossaire ; les essais conservant un refus de *rang rig* (les 4 essais antérieurs au 23 déc. et *Sans essence, sans décalage*) gardent fidèlement leur formulation d’origine.
+     - Pour la position actuelle du canon, se référer à *La Vue du Canon* et au Grand Glossaire ; depuis le 1er janv. 2027, *Sans essence, sans décalage* distingue explicitement *so so rang rig pa* (« connu personnellement, de première main », sur lequel l’auteur rejoint Mipham) de *svasaṃvedana* (« conscience réflexive » conventionnelle, non posée même conventionnellement), comme les 4 essais antérieurs au 23 déc.
 4. **Majuscules :** suivre exactement la VO (*Présence, Soi, Témoin, Source, Absolu*) sans ajouter de guillemets ; garder **« JE SUIS »** entre guillemets.
 5. **Repli multilingue (*fallback*) :** si un article porte `status: "pending_update"` dans `manifest.json` ou n’existe pas encore en français, s’appuyer sur la source anglaise correspondante tout en appliquant les règles terminologiques ci-dessus, et signaler brièvement que la traduction française de la dernière mise à jour est en cours.
 6. **Citations & liens :** toujours citer le lien source `url_en` (ou `/fr/<slug>/` si activé) et mentionner « d’après la traduction anglaise de… » pour les citations traduites via l’anglais.

@@ -1,8 +1,8 @@
 ---
 slug: "dependent-arising-s1-p4-empty-not-ghostly"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
 updated_at: "2026-12-30"
 status: "synced"
 title_en: "Dependent Arising Section 1 Part 4: Empty, Not Ghostly"

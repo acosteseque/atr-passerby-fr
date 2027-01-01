@@ -1,9 +1,9 @@
 ---
 slug: "what-exactly-is-designation"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "What Exactly Is “Designation”?"
 title_fr: "Qu’est-ce exactement que la « désignation » ?"
@@ -12,10 +12,10 @@ url_fr_suggested: "https://atr-passerby.com/fr/what-exactly-is-designation/"
 primary_tome: "VI"
 tomes: ["VI", "VII"]
 license: "CC BY-NC-ND 4.0"
-words_en: 8761
-words_fr: 10842
-source_sha256: "a5f69c820f1fccc4c3d56d8604b6d3b955632e844e80bfe6f0739600d224d2d2"
-fr_sha256: "f3dca77889b106b181e54dcf3122d63c986d6d64839702adb090c7c676fd0cc8"
+words_en: 8787
+words_fr: 10887
+source_sha256: "1eea1f2bb9d68d73cb0b2d0366d8e00f9677e37d141d6c46d9a054c8af5c95ca"
+fr_sha256: "b03e2a4403a71552400f567263403f04d8c9612a7b5b48e1caab005334284d3a"
 images: []
 ---
 
@@ -331,6 +331,7 @@ Voir la désignation jusqu’au bout n’enlève pas le monde. Cela vous rend le
 - [*Le char prend vie*](https://atr-passerby.com/anatta-to-emptiness-the-chariot-comes-alive-dependent/) (Tome II).
 - *Valide, fonctionnel et vide : le gâteau de riz peint* : le soi nommé, le char qui transporte et le marcheur qui marche : valide, fonctionnel et vide, tout à la fois.
 - *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* : le vieux cuisinier, la lune dans une goutte de rosée, l’être-entier, les fleurs qui tombent et le côté laissé dans l’ombre : cinq images de Dōgen, lues à la lumière de l’exercice total.
+- *Maka Hannya Haramitsu : lecture intégrale pas à pas* : le fascicule de Dōgen sur le *Sūtra du Cœur* lu d’un bout à l’autre, du voir de tout le corps et de « la forme est forme » jusqu’au carillon éolien de maître Rujing.
 - [*Examen des Quatre Nobles Vérités*](https://atr-passerby.com/nagarjuna-24-examination-of-the-four-noble-truths/) (MMK 24, stance 24.18).
 - *Apparences, épuisement et ainsité* – l’essai complémentaire : les apparences ne sont pas des phénomènes au sens d’entité, et ce qu’épuise l’épuisement des phénomènes dans le Dzogchen.
 - *Ni construit, ni né : l’apparition dépendante comme non-surgissement* : comment surgit la confusion autour de la production, de la connexion, de l’identité et de la continuité, et ce que Nāgārjuna réfute. Avec neuf schémas.
@@ -348,7 +349,7 @@ Les présentations des traditions, des chercheurs et des travaux scientifiques s
 - Bhikkhu Bodhi (dir.), *A Comprehensive Manual of Abhidhamma* (BPS), I §2 Guide, VIII §29–32.
 - Nāgārjuna, *Mūlamadhyamakakārikā* 5.1, 13.8, 18.5, 18.10, 22.11, 24.10, 24.18, 25.19–20, 25.24. [atr-passerby.com](https://atr-passerby.com/nagarjuna-24-examination-of-the-four-noble-truths/)
 - Candrakīrti, *Madhyamakāvatāra* 6.28, trad. angl. Thupten Jinpa, *Candrakīrti’s Entering the Middle Way* ; vérifié d’après C. W. Huntington, *The Emptiness of Emptiness* (1989), qui fournit aussi 3.3 (« vus comme de [simples] reflets »).
-- Candrakīrti, *Madhyamakāvatāra* 6.151, 6.158–159, et *Prasannapadā* sur MMK 24.8 ; Vasubandhu, *Abhidharmakośa* 6.4 : comme les résume Sonam Thakchoe, « The Theory of [Two Truths](https://atr-passerby.com/step-4-the-two-truths/) in India », *Stanford Encyclopedia of Philosophy*. [plato.stanford.edu](https://plato.stanford.edu/entries/twotruths-india/)
+- Candrakīrti, *Madhyamakāvatāra* 6.151, 6.158–159, et *Prasannapadā* sur MMK 24.8 ; Vasubandhu, *Abhidharmakośa* 6.4 : comme les résume Sonam Thakchoe, « The Theory of Two Truths in India », *Stanford Encyclopedia of Philosophy*. [plato.stanford.edu](https://plato.stanford.edu/entries/twotruths-india/)
 - Asaṅga, *Bodhisattvabhūmi*, chapitre *Tattvārtha* : Janice D. Willis, *On Knowing Reality* (Columbia University Press, 1979), p. 103–104.
 - Yogācāra : Szilvia Szanyi, « Yogācāra », *Stanford Encyclopedia of Philosophy*. [plato.stanford.edu](https://plato.stanford.edu/entries/yogacara/)
 - Dharmakīrti, *Nyāyabindu* 1.5, avec le commentaire de Dharmottara : Th. Stcherbatsky, *Buddhist Logic*, vol. II (Léningrad, 1930), p. 19–20. [archive.org](https://archive.org/details/in.ernet.dli.2015.126229)

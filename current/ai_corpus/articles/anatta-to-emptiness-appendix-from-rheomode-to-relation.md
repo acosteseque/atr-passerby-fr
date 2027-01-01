@@ -1,8 +1,8 @@
 ---
 slug: "anatta-to-emptiness-appendix-from-rheomode-to-relation"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
 updated_at: "2026-12-31"
 status: "synced"
 title_en: "Appendix: From Rheomode to Relation"

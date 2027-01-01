@@ -1,9 +1,9 @@
 ---
 slug: "when-thinking-drains-the-qi"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "When Thinking Drains the Qi"
 title_fr: "Quand la pensée épuise le qi"
@@ -14,8 +14,8 @@ tomes: ["VI"]
 license: "CC BY-NC-ND 4.0"
 words_en: 2263
 words_fr: 2625
-source_sha256: "1103d2257b9113f1ed98a82ce988e95484c50762b3f234c81e4bac2c481192f4"
-fr_sha256: "de64d58ac6a5376899802398fd3860b2d17fa877585beacce05d76d560b0b956"
+source_sha256: "602bf7b29767538f4f4e6b3ff84560a77dd9973bac6fdce2794c5af2c85a9cb1"
+fr_sha256: "7e6429450f2ef4f82a2b3647e643aac542e0db3339e5605a9c5bf41dd27ef9a8"
 images: []
 ---
 
@@ -98,7 +98,7 @@ C’est précis, et cela s’accorde mieux avec les résultats modernes que la v
 
 #### Idée fausse 6 : d’où vient « penser blesse la Rate »
 
-Le rapport de l’IA situait l’adage 思伤脾, « penser blesse la Rate », dans le *Lingshu*, chapitre 8 (本神). Cet adage de quatre caractères provient du *Suwen*, chapitre 5 (阴阳应象大论). Le *Lingshu* 8 dit quelque chose de proche mais de différent : 脾愁忧而不解则伤意, « lorsque l’inquiétude dans la Rate n’est pas résolue, elle blesse le *yi* (l’intention) ».
+Le rapport de l’IA situait l’adage 思伤脾, « penser blesse la Rate », dans le *Lingshu*, chapitre 8 (本神). Cet adage de trois caractères provient du *Suwen*, chapitre 5 (阴阳应象大论). Le *Lingshu* 8 dit quelque chose de proche mais de différent : 脾愁忧而不解则伤意, « lorsque l’inquiétude dans la Rate n’est pas résolue, elle blesse le *yi* (l’intention) ».
 
 Le rapport affirmait aussi que le *Neijing* enseigne qu’une Rate faible ne parvient pas à produire le Sang du Cœur, si bien que le *shen* ne peut s’apaiser la nuit. Cette idée appartient à la médecine chinoise ultérieure, non au *Lingshu* 8. Elle peut être utile, mais elle doit porter sa propre date.
 

@@ -1,9 +1,9 @@
 ---
 slug: "yogacara-and-buddha-nature"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Yogācāra and Buddha Nature: Is Mind-Only a Substance View?"
 title_fr: "Yogācāra et nature de bouddha : le « Rien-qu’Esprit » est-il une vue substantialiste ?"
@@ -14,7 +14,7 @@ tomes: ["VI"]
 license: "CC BY-NC-ND 4.0"
 words_en: 8421
 words_fr: 10243
-source_sha256: "ba8e6234a456e486f203386e36ffa85db4b6d0e6566e5291f931fd9675db91d8"
+source_sha256: "7ae2631e0b78bc0c8726a38663c28f6009e6ea9af5a45396cb91f2c5bcb7eede"
 fr_sha256: "10147cd4df8313b7de764377ba984afca6c1186c1dddd61046ce4ba7155591bc"
 images: []
 ---

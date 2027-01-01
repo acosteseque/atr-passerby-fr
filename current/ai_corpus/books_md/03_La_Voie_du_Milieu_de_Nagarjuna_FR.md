@@ -12,9 +12,9 @@ Chaque chapitre s’accompagne du texte sanskrit (issu du texte électronique GR
 
 ## Note sur la présente édition
 
-Cette édition française (**version 4.1**, 31 décembre 2026) réunit en neuf tomes les écrits que John Tan publie en anglais sur le site *atr-passerby.com*. Elle suit le texte du site tel qu’il se présentait le **31 décembre 2026** (la collection intégrant 148 schémas vectoriels et 1 illustration d’origine traduits en français ; le présent tome contient 100 schémas traduits). Les noms de plume de l’auteur, *Thusness* et *PasserBy*, ne sont pas traduits. Chaque tome peut se lire seul et dans n’importe quel ordre : cette note figure donc en tête de chacun. Lorsqu’un chapitre renvoie à un autre tome, le numéro du tome suit le titre cité.
+Cette édition française (**version 4.2**, 1er janvier 2027) réunit en neuf tomes les écrits que John Tan publie en anglais sur le site *atr-passerby.com*. Elle suit le texte du site tel qu’il se présentait le **1er janvier 2027** (la collection intégrant 148 schémas vectoriels et 1 illustration d’origine traduits en français ; le présent tome contient 100 schémas traduits). Les noms de plume de l’auteur, *Thusness* et *PasserBy*, ne sont pas traduits. Chaque tome peut se lire seul et dans n’importe quel ordre : cette note figure donc en tête de chacun. Lorsqu’un chapitre renvoie à un autre tome, le numéro du tome suit le titre cité.
 
-**Traduction française et autorisation.** Traduction française par **Anthony Costeseque**, réalisée et diffusée à titre strictement non commercial avec l’aimable autorisation de John Tan, en conservant l’attribution d’origine et les licences ci-dessous.
+**Traduction française et autorisation.** Traduction française (assistée par IA) par **Anthony Costeseque**, réalisée et diffusée à titre strictement non commercial avec l’aimable autorisation de John Tan, en conservant l’attribution d’origine et les licences ci-dessous.
 
 **Les neuf tomes.** I. *La Nécessité logique d’un monde sans substrat* · II. *La Transition d’anatta à la vacuité* · III. *La Voie du Milieu de Nāgārjuna* *(CC BY-NC-SA 4.0)* · IV. *La Logique après anatta* *(incluant L’Observateur et la Saveur de la présence en partie III)* · V. *L’Apparition dépendante* · VI. *Explorations (classées par thème)* · VII. *Lectures essentielles* · VIII. *Articles complets – Les quatre essais phares* · IX. *Guide du site, La Vue du Canon et Grand Glossaire*.
 
@@ -67,8 +67,8 @@ Le chapitre est court : deux stances d’hommage et quatorze stances d’argume
 
 La traduction [anglaise – N.d.T.] est nouvelle, faite sur le sanskrit pour ce site. Le texte sanskrit est donné au-dessus de chaque stance ; il suit le corpus électronique [GRETIL](https://gretil.sub.uni-goettingen.de/) (saisie par Douglas Bachman, révision par Richard Mahoney ; [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)), qui n’inclut pas l’hommage. Le texte sanskrit conserve ici cette licence.
 
-**Hommage**
-*anirodham anutpādam anucchedam aśāśvatam | anekārtham anānārtham anāgamam anirgamam || yaḥ pratītyasamutpādaṃ prapañcopaśamaṃ śivam | deśayām āsa saṃbuddhas taṃ vande vadatāṃ varam ||*
+**Hommage**  
+*anirodham anutpādam anucchedam aśāśvatam | anekārtham anānārtham anāgamam anirgamam || yaḥ pratītyasamutpādaṃ prapañcopaśamaṃ śivam | deśayām āsa saṃbuddhas taṃ vande vadatāṃ varam ||*  
 Sans cessation, sans surgissement, sans anéantissement, sans permanence, ni un ni multiple, sans venue et sans départ : ainsi le pleinement éveillé a enseigné l’apparition dépendante, l’apaisement des élaborations, la paix. Devant lui, le meilleur de tous ceux qui parlent, je m’incline.
 
 **1.1**  
@@ -3141,7 +3141,7 @@ Si l’effet est présent dans la réunion de la cause et des conditions, on dev
 Si l’effet n’est pas présent dans la réunion de la cause et des conditions, alors les causes et les conditions ne différeraient en rien de ce qui n’est ni cause ni condition.
 
 **20.5**  
-*hetuṃ phalasya dattvā ca yadi hetur nirudhyate | yad dattaṃ yan nirudhaṃ ca hetor ātmadvayaṃ bhavet ||*  
+*hetuṃ phalasya dattvā ca yadi hetur nirudhyate | yad dattaṃ yan niruddhaṃ ca hetor ātmadvayaṃ bhavet ||*  
 Si la cause donne son pouvoir causal à l’effet puis cesse, la cause aurait deux soi : l’un qui a été donné et l’autre qui a cessé.
 
 **20.6**  

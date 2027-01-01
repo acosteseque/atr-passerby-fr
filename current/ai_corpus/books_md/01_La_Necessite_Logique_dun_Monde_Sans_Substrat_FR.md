@@ -12,9 +12,9 @@ Deux articles bonus officiels en seconde partie prolongent directement cette enq
 
 ## Note sur la présente édition
 
-Cette édition française (**version 4.1**, 31 décembre 2026) réunit en neuf tomes les écrits que John Tan publie en anglais sur le site *atr-passerby.com*. Elle suit le texte du site tel qu’il se présentait le **31 décembre 2026** (la collection intégrant 148 schémas vectoriels et 1 illustration d’origine traduits en français ; le présent tome contient 9 schémas traduits). Les noms de plume de l’auteur, *Thusness* et *PasserBy*, ne sont pas traduits. Chaque tome peut se lire seul et dans n’importe quel ordre : cette note figure donc en tête de chacun. Lorsqu’un chapitre renvoie à un autre tome, le numéro du tome suit le titre cité.
+Cette édition française (**version 4.2**, 1er janvier 2027) réunit en neuf tomes les écrits que John Tan publie en anglais sur le site *atr-passerby.com*. Elle suit le texte du site tel qu’il se présentait le **1er janvier 2027** (la collection intégrant 148 schémas vectoriels et 1 illustration d’origine traduits en français ; le présent tome contient 9 schémas traduits). Les noms de plume de l’auteur, *Thusness* et *PasserBy*, ne sont pas traduits. Chaque tome peut se lire seul et dans n’importe quel ordre : cette note figure donc en tête de chacun. Lorsqu’un chapitre renvoie à un autre tome, le numéro du tome suit le titre cité.
 
-**Traduction française et autorisation.** Traduction française par **Anthony Costeseque**, réalisée et diffusée à titre strictement non commercial avec l’aimable autorisation de John Tan, en conservant l’attribution d’origine et les licences ci-dessous.
+**Traduction française et autorisation.** Traduction française (assistée par IA) par **Anthony Costeseque**, réalisée et diffusée à titre strictement non commercial avec l’aimable autorisation de John Tan, en conservant l’attribution d’origine et les licences ci-dessous.
 
 **Les neuf tomes.** I. *La Nécessité logique d’un monde sans substrat* · II. *La Transition d’anatta à la vacuité* · III. *La Voie du Milieu de Nāgārjuna* *(CC BY-NC-SA 4.0)* · IV. *La Logique après anatta* *(incluant L’Observateur et la Saveur de la présence en partie III)* · V. *L’Apparition dépendante* · VI. *Explorations (classées par thème)* · VII. *Lectures essentielles* · VIII. *Articles complets – Les quatre essais phares* · IX. *Guide du site, La Vue du Canon et Grand Glossaire*.
 
@@ -1359,7 +1359,7 @@ La réponse à l’objection n’est donc ni « conceptuel jusqu’au fond �
 
 ## Le rôle de la fonction dans la réalité conventionnelle
 
-**À lire avec** *Fonction sans substance* (Tome IV), *Cause et effet* (Tome VI), *L’Apparition dépendante : guide de lecture* (Tome V).
+**À lire avec** *Fonction sans substance* (Tome IV), *Cause et effet* (Tome VI), *Maka Hannya Haramitsu : lecture intégrale pas à pas* (Tome VI), *L’Apparition dépendante : guide de lecture* (Tome V).
 
 ### Fonction sans pouvoir propre
 
@@ -2018,7 +2018,7 @@ Les deux vérités ne sont pas deux niveaux, où la vérité conventionnelle ser
 
 ##### D. La négation non-implicative
 
-La recherche retire le porteur et ne met rien à sa place. Les logiciens indiens distinguaient deux sortes de négation. Une négation *implicative* nie une chose et en affirme par là une autre : « l’homme n’est pas maigre, bien qu’il ne mange pas le jour » implique qu’il mange la nuit. [Le texte anglais porte *is not fat* (« n’est pas gros ») ; la traduction suit le sens de l’exemple classique, celui de l’homme gros qui ne mange pas le jour. – N.d.T.] Une négation *non-implicative* nie simplement, et n’implique rien de plus : « un brahmane ne boit pas d’alcool » n’affirme rien quant à ce qu’il boit à la place.
+La recherche retire le porteur et ne met rien à sa place. Les logiciens indiens distinguaient deux sortes de négation. Une négation *implicative* nie une chose et en affirme par là une autre : « l’homme est gros, bien qu’il ne mange pas le jour » implique qu’il mange la nuit. Une négation *non-implicative* nie simplement, et n’implique rien de plus : « un brahmane ne boit pas d’alcool » n’affirme rien quant à ce qu’il boit à la place.
 
 La vacuité du soi est une négation non-implicative. « Aucune âme ne poursuit son voyage » ne signifie pas « quelque chose d’autre poursuit son voyage à sa place » : ni une âme plus subtile, ni un flux, ni une énergie, ni la vacuité elle-même. Bien des tentatives manquées d’expliquer la renaissance, dans l’histoire bouddhique comme dans les livres modernes de vulgarisation, nient l’âme puis installent discrètement un substitut. La méthode de cet article consiste à repérer chaque substitut dès qu’il apparaît.
 
@@ -2034,9 +2034,9 @@ Il est utile de distinguer trois sortes d’affirmations que l’on confond ais�
 
 Trois choses en découlent.
 
-1. **La première colonne ne prouve pas la deuxième.** Montrer que la renaissance n’a pas besoin de porteur lève une objection contre elle. Cela ne montre pas que la renaissance a lieu. Écarter un mauvais argument contre quelque chose ne revient pas à fournir un bon argument en sa faveur.
-2. **La deuxième colonne n’est pas affaiblie par son caractère conventionnel.** La tradition affirme la renaissance de la même manière qu’elle affirme que le feu brûle et que la bienveillance tend vers le bonheur : comme désignée, comme opérante et comme vide.
-3. **La troisième colonne n’est pas tranchée par les deux premières.** Ni la logique ni la tradition ne peuvent confirmer un récit particulier. La partie V, § 4, y revient.
+1. **La première ligne ne prouve pas la deuxième.** Montrer que la renaissance n’a pas besoin de porteur lève une objection contre elle. Cela ne montre pas que la renaissance a lieu. Écarter un mauvais argument contre quelque chose ne revient pas à fournir un bon argument en sa faveur.
+2. **La deuxième ligne n’est pas affaiblie par son caractère conventionnel.** La tradition affirme la renaissance de la même manière qu’elle affirme que le feu brûle et que la bienveillance tend vers le bonheur : comme désignée, comme opérante et comme vide.
+3. **La troisième ligne n’est pas tranchée par les deux premières.** Ni la logique ni la tradition ne peuvent confirmer un récit particulier. La partie V, § 4, y revient.
 
 #### 5. La position de cet article
 
@@ -2474,7 +2474,7 @@ L’inquiétude plus profonde qui sous-tend cette objection est que, sans soi, l
 
 ##### A. Une question qui relève des éléments de preuve
 
-Savoir si telle assertion particulière sur la renaissance est vraie n’est pas une question à laquelle la logique de la vacuité puisse répondre, ni une question que l’affirmation de la tradition puisse trancher. Cette question a sa place dans la troisième colonne du tableau de la Partie I, § 4.
+Savoir si telle assertion particulière sur la renaissance est vraie n’est pas une question à laquelle la logique de la vacuité puisse répondre, ni une question que l’affirmation de la tradition puisse trancher. Cette question a sa place dans la troisième ligne du tableau de la Partie I, § 4.
 
 Les recherches modernes les plus connues sur la question ont été entreprises par le psychiatre Ian Stevenson, de l’Université de Virginie, dont l’ouvrage *Twenty Cases Suggestive of Reincarnation* (1966) a été la première d’une longue série d’études consacrées à de jeunes enfants rapportant des souvenirs d’une vie antérieure. Ce travail a été poursuivi par Jim Tucker, dont le livre *Life Before Life* (2005) en propose une synthèse destinée au grand public. Les chercheurs rapportent des cas dans lesquels les déclarations d’un enfant ont été consignées avant que la personne antérieure ne soit identifiée, et où bon nombre de ces déclarations se sont par la suite révélées concordantes. Les critiques ont soulevé des questions portant sur les méthodes d’entretien, sur les cultures dans lesquelles la plupart de ces cas ont été recensés, ainsi que sur la possibilité qu’une information ait circulé par des moyens ordinaires.
 

@@ -1,9 +1,9 @@
 ---
 slug: "genjokoan-a-complete-walkthrough"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Genjōkōan: A Complete Walkthrough"
 title_fr: "Genjōkōan : lecture intégrale pas à pas"
@@ -12,10 +12,10 @@ url_fr_suggested: "https://atr-passerby.com/fr/genjokoan-a-complete-walkthrough/
 primary_tome: "VI"
 tomes: ["VI"]
 license: "CC BY-NC-ND 4.0"
-words_en: 6810
-words_fr: 8149
-source_sha256: "f804b87a0210ecf0e52c415f6b67c4573c18fc7f413aad2c2adc453ad467a14a"
-fr_sha256: "0cdc91644151008512801a456fdcef733d2c375374bb4076cde9e4a27ed66638"
+words_en: 6817
+words_fr: 8159
+source_sha256: "ed851bd860ff5e6eeefba4406eacafac7923377799aa49b823167e3bfebd2869"
+fr_sha256: "0869defc2f5a50b0f6925ed51d4d23bc01400907be449f2b7dfa4bf04179467a"
 images: []
 ---
 
@@ -322,6 +322,6 @@ Prenez du recul et lisez le *Genjōkōan* de la première à la dernière ligne 
 
 #### Lectures associées sur atr-passerby.com
 
-- **Essais de la section Dōgen :** *Eihei Dōgen et l’exercice total : introduction* · *L’Exercice total chez Dōgen : la saveur d’un pas* · *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* · *Valide, fonctionnel et vide : le gâteau de riz peint*.
+- **Essais de la section Dōgen :** *Eihei Dōgen et l’exercice total : introduction* · *L’Exercice total chez Dōgen : la saveur d’un pas* · *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* · *Valide, fonctionnel et vide : le gâteau de riz peint* · *Maka Hannya Haramitsu : lecture intégrale pas à pas*.
 - ***L’Apparition dépendante* (section 2) :** *Complet, et dépendant* · *La rive et la barque* · *Bois de chauffage et cendre* · *Le poisson et l’oiseau* · *Exercice total : Huayan*.
 - **Livres et Explorations :** *La Transition d’anatta à la vacuité* ([*La saveur de l’exercice total*](https://atr-passerby.com/anatta-to-emptiness-the-taste-of-total-exertion/)) · *Clarté lumineuse : ce qui manque à la MMK* · *Un monde sans substrat* ([*Chapitre 12 : dissolution des mondes interne et externe*](https://atr-passerby.com/substrateless-world-12-dissolution-of-internal-vs-external/)).

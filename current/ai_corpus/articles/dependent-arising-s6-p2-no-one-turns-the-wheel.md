@@ -1,8 +1,8 @@
 ---
 slug: "dependent-arising-s6-p2-no-one-turns-the-wheel"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
 updated_at: "2026-12-31"
 status: "synced"
 title_en: "Dependent Arising Section 6 Part 2: No One Turns the Wheel"

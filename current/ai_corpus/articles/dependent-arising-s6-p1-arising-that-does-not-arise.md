@@ -1,9 +1,9 @@
 ---
 slug: "dependent-arising-s6-p1-arising-that-does-not-arise"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Dependent Arising Section 6 Part 1: Arising That Does Not Arise"
 title_fr: "L’Apparition dépendante, section 6, partie 1 : Le surgissement qui ne surgit pas"
@@ -14,7 +14,7 @@ tomes: ["V"]
 license: "CC BY-NC-ND 4.0"
 words_en: 2418
 words_fr: 2785
-source_sha256: "1aeeedb8be7790c2f6add0e6be815dd6a443fc1bf9da0359a3fc3f022ee8e0b8"
+source_sha256: "adf9934486fa2ef9a9dab2dcee2e460cf51a34e4c1fe636c8fab1a3f12ebc1d6"
 fr_sha256: "cdab59fb3392e1c19e283fd23a87e07ce6936e08bc35d9fa06c4455f2047543c"
 images: []
 ---

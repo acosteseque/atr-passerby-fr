@@ -1,8 +1,8 @@
 ---
 slug: "anatta-to-emptiness-a-beginner-s-companion-to-the-main-text"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
 updated_at: "2026-12-31"
 status: "synced"
 title_en: "A Beginner's Companion to the Main Text"

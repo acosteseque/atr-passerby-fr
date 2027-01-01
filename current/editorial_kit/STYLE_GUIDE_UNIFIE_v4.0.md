@@ -2,8 +2,8 @@
 
 **Projet :** Traduction française des écrits de John Tan (*Thusness* / *PasserBy*, `atr-passerby.com`)  
 **Statut :** **Source de vérité unique** (remplace les trois fichiers historiques `consignes_de_revision_v3.1_base.md`, `LOT_2026-12-29/pretrad/consignes_v40.md` et `consignes_addendum_v4.0.md`, conservés en archive).  
-**Socle :** `2026-12-30` · **9 tomes** · **204 articles uniques** (`227` emplacements) · **342 termes** au Grand Glossaire (`148` SVG + `1` PNG).  
-**En cas de doute ou de conflit :** ce document prime sur toute note antérieure. Il complète le [Grand Glossaire `v4.1`](grand_glossaire_347_fr_v4.1.md) et le prompt RAG [ai_system_prompt_fr.md](ai_system_prompt_fr.md).
+**Socle courant (`v4.2`) :** `2027-01-01` · **9 tomes** · **207 articles uniques** (`230` emplacements) · **350 entrées** uniques au Grand Glossaire (`351` termes VO ; `148` SVG + `1` PNG).  
+**En cas de doute ou de conflit :** ce document prime sur toute note antérieure. Il complète le [Grand Glossaire `v4.2`](grand_glossaire_350_fr_v4.2.md) et le prompt RAG [ai_system_prompt_fr.md](ai_system_prompt_fr.md).
 
 ---
 
@@ -192,7 +192,7 @@ Les textes `v3.1` et `v4.0` distinguaient d’abord *self-awareness* = « consci
 - ***svasaṃvedana / svasaṃvitti*** (Yogācāra et logiciens : un connaître qui se prend lui-même pour objet — **toujours refusé** par l’auteur) → **« conscience réflexive »** (libellé unifié) ou **« conscience auto-connaissante »** lorsqu’un glossaire/essai post-pivot glose littéralement le composé sanskrit *svasaṃvedana* ou rend le terme anglais ***self-knowingness*** (ex. `N2` `luminous-clarity-what-mmk-lacks`).
 - ***rang rig / so so rang gis rig pa*** (Dzogchen, sens Malcolm Smith : *personally known*, connaître de première main sans prendre le connaître pour objet — **accepté** ; désaccord avec Mipham retiré) → **« connu personnellement »**.
 - **Essais antérieurs au pivot (`N2`, `N4`, `N5`, `N7`) :** conserver la thèse exacte de la VO (qui rejette encore *rang rig* comme réflexif), unifier le libellé sur **« conscience réflexive (*rang rig*) »**, et maintenir le bref `[N.d.T.]` sur `N5` et `N7` renvoyant vers *La Vue du Canon* et le Grand Glossaire.
-- *(Note `v4.0.1` : `export_distribution_package.py` L351 / `ai_system_prompt_fr.md` ne mentionne pas encore « connu personnellement » — à aligner sur la présente règle avant le prochain export.)*
+- *(Aligné en `v4.2` dans `ai_system_prompt_fr.md`, `N10` `no-essence-no-lag` et le Grand Glossaire unifié : accord avec Mipham sur *so so rang rig pa* — « connu personnellement, de première main » — et rejet maintenu même conventionnellement sur la seule conscience réflexive *svasaṃvedana / rang rig*.)*
 
 ### 3.2 Pivot plasticité (`28 déc. 2026`)
 

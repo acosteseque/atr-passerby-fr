@@ -1,9 +1,9 @@
 ---
 slug: "what-elaborations-are"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "What Elaborations (Prapañca) Are"
 title_fr: "Ce que sont les élaborations (prapañca)"
@@ -14,7 +14,7 @@ tomes: ["VI"]
 license: "CC BY-NC-ND 4.0"
 words_en: 11370
 words_fr: 13718
-source_sha256: "80a20aab7af8fd03b41654b86895006bb0dff47faef0fb108087f4d3343a2e6f"
+source_sha256: "182a9a0ff0c744d084d3b636415daea9301d951045779984b328ef27f669c2bf"
 fr_sha256: "90cb718d42d698f4975e58889707ec32762ae389f65f225e6bd532e4e3be24db"
 images: []
 ---

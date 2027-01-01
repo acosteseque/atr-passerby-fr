@@ -1,9 +1,9 @@
 ---
 slug: "observer-2-vividness-without-a-viewer"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Vividness Without a Viewer"
 title_fr: "Vivacité sans spectateur"
@@ -14,8 +14,8 @@ tomes: ["IV"]
 license: "CC BY-NC-ND 4.0"
 words_en: 1168
 words_fr: 1229
-source_sha256: "7a3311e87dcba8094e57b12165bac432759589ba7d495888ae90ce83066e631b"
-fr_sha256: "7c8ee958719a338fa9a2087b0aaa3250ac59ae37d3c1140ef44783bfd08669a0"
+source_sha256: "57d65f4cde4a941f9512a9c7a930b8d335041e046978c15a0ccabcead4375eef"
+fr_sha256: "864ea4a10dc35609737ee85f768e814aba0ac53794ecc2ffc81b6680edfb41e5"
 images: []
 ---
 
@@ -31,7 +31,7 @@ Ce qui change, ce n’est pas la vivacité. Ce qui change, c’est l’architect
 
 Pensez à la couleur rouge. Une tache de rouge est vue à la lumière ordinaire. Demandez-vous ce qu’est le rouge. Ce n’est pas la longueur d’onde de la lumière, qui est une quantité mesurée sur des instruments. Ce ne sont pas les cellules en cône de l’œil, qui réagissent à la lumière selon des modalités que l’on peut décrire. Ce n’est pas la surface, qui réfléchit la lumière mais n’a aucune couleur propre dans l’obscurité. Ce n’est pas l’attention qui le distingue. Et pourtant, le rouge n’est séparé d’aucun de ces éléments. Changez la lumière et le rouge change. Changez l’œil et il change. Changez l’attention et ce qui se détache change avec elle.
 
-Le même gris paraît plus clair sur un fond sombre et plus sombre sur un fond lumineux. Le rouge n’est pas dans le gris, ni dans le fond environnant. Il apparaît dans une relation entre eux. Voilà à quoi ressemble la dépendance lorsqu’elle est vue directement. Le rouge dépend de ses conditions, et il est vif en lui-même. Il n’a pas besoin d’un spectateur derrière lui pour être rouge. Il a besoin de la lumière, de l’œil, du fond environnant et du voir, et une fois ceux-ci présents, il est complet dans l’apparence même qu’il est.
+Le même gris paraît plus clair sur un fond sombre et plus sombre sur un fond lumineux. La clarté n’est pas dans le gris, ni dans le fond environnant. Elle apparaît dans une relation entre eux. Voilà à quoi ressemble la dépendance lorsqu’elle est vue directement. Le rouge dépend de ses conditions, et il est vif en lui-même. Il n’a pas besoin d’un spectateur derrière lui pour être rouge. Il a besoin de la lumière, de l’œil, du fond environnant et du voir, et une fois ceux-ci présents, il est complet dans l’apparence même qu’il est.
 
 Un lecteur peut raisonnablement se demander si cette dépendance n’est pas elle-même une sorte de fait intérieur. Le rouge dépend-il de l’esprit, et l’esprit est-il alors le fondement ? Cette question ramène au témoin, et il y sera répondu plus amplement dans les chapitres suivants. Pour l’heure, le lecteur devrait voir que la dépendance est visible dans l’apparaître. Nul besoin d’un argument pour montrer que le rouge est dépendant. Il se montre tel au moment même où il se montre comme rouge.
 

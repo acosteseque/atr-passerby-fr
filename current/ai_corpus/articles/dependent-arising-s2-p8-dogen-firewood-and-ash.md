@@ -1,9 +1,9 @@
 ---
 slug: "dependent-arising-s2-p8-dogen-firewood-and-ash"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Dependent Arising Section 2 Part 8: Dōgen: Firewood and Ash"
 title_fr: "L’Apparition dépendante, section 2, partie 8 – Dōgen : bois de chauffage et cendre"
@@ -14,8 +14,8 @@ tomes: ["V", "VI"]
 license: "CC BY-NC-ND 4.0"
 words_en: 2423
 words_fr: 2909
-source_sha256: "d5f6f89eb38b1e258cabaa9a63a1ec8716ae90edc84114bf942d71038a94762e"
-fr_sha256: "c80e4d9a6cfa30f129fb6cce8bdffbbaef3a898cdd71d2a755a51ebae90ced1f"
+source_sha256: "3a5a604b9cce93a479b9238f245cd2e6df4982ad943ecacb39a97ad4a7955cfb"
+fr_sha256: "fb1d7d5803c66bd92987d85c03705daf01246e3155b69392622835110c0cf335"
 images: []
 ---
 
@@ -125,7 +125,7 @@ Dans la partie 9, *Dōgen : le poisson et l’oiseau*, j’aborde son image du 
 
 ### Mots à connaître
 
-- **Position de dharma** (*hōji*) : chaque instant complet à sa propre place, avec un avant et un après, et pourtant coupé des deux. Désigné, non trouvé.
+- **Position de dharma** (*hōi*) : chaque instant complet à sa propre place, avec un avant et un après, et pourtant coupé des deux. Désigné, non trouvé.
 - **Être-temps** (*uji*) : l’être est le temps, et le temps est l’être. Aucun temps en dehors des choses, et aucune chose en dehors de son temps.
 - **Passage** (*kyōryaku*) : le passage du temps, sans rien d’extérieur qui le traverse. Le printemps passe en tant que printemps.
 - **Rien de porté :** la saveur du bois de chauffage et de la cendre. Chaque instant frais et entièrement lui-même.

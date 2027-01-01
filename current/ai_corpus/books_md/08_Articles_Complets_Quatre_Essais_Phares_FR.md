@@ -8,13 +8,13 @@
 
 Ce huitième volume présente, en édition autonome, les quatre grands essais phares mis en avant sur *atr-passerby.com* (*Complete Articles*) : *Les cinq logiques fondamentales de la MMK*, *Décoder anatta et le chapitre 3 de la MMK*, *Clarté lumineuse : ce qui manque à la MMK* et *Eihei Dōgen et l’exercice total : introduction*.
 
-Ces quatre textes intégraux sont issus de la même source française révisée (`v4.1`) que les Tomes IV et VI, avec leurs schémas traduits, afin de pouvoir être lus et partagés comme un recueil de synthèse à part entière.
+Ces quatre textes intégraux sont issus de la même source française révisée (`v4.2`) que les Tomes IV et VI, avec leurs schémas traduits, afin de pouvoir être lus et partagés comme un recueil de synthèse à part entière.
 
 ## Note sur la présente édition
 
-Cette édition française (**version 4.1**, 31 décembre 2026) réunit en neuf tomes les écrits que John Tan publie en anglais sur le site *atr-passerby.com*. Elle suit le texte du site tel qu’il se présentait le **31 décembre 2026** (la collection intégrant 148 schémas vectoriels et 1 illustration d’origine traduits en français ; le présent tome contient 3 schémas traduits). Les noms de plume de l’auteur, *Thusness* et *PasserBy*, ne sont pas traduits. Chaque tome peut se lire seul et dans n’importe quel ordre : cette note figure donc en tête de chacun. Lorsqu’un chapitre renvoie à un autre tome, le numéro du tome suit le titre cité.
+Cette édition française (**version 4.2**, 1er janvier 2027) réunit en neuf tomes les écrits que John Tan publie en anglais sur le site *atr-passerby.com*. Elle suit le texte du site tel qu’il se présentait le **1er janvier 2027** (la collection intégrant 148 schémas vectoriels et 1 illustration d’origine traduits en français ; le présent tome contient 3 schémas traduits). Les noms de plume de l’auteur, *Thusness* et *PasserBy*, ne sont pas traduits. Chaque tome peut se lire seul et dans n’importe quel ordre : cette note figure donc en tête de chacun. Lorsqu’un chapitre renvoie à un autre tome, le numéro du tome suit le titre cité.
 
-**Traduction française et autorisation.** Traduction française par **Anthony Costeseque**, réalisée et diffusée à titre strictement non commercial avec l’aimable autorisation de John Tan, en conservant l’attribution d’origine et les licences ci-dessous.
+**Traduction française et autorisation.** Traduction française (assistée par IA) par **Anthony Costeseque**, réalisée et diffusée à titre strictement non commercial avec l’aimable autorisation de John Tan, en conservant l’attribution d’origine et les licences ci-dessous.
 
 **Les neuf tomes.** I. *La Nécessité logique d’un monde sans substrat* · II. *La Transition d’anatta à la vacuité* · III. *La Voie du Milieu de Nāgārjuna* *(CC BY-NC-SA 4.0)* · IV. *La Logique après anatta* *(incluant L’Observateur et la Saveur de la présence en partie III)* · V. *L’Apparition dépendante* · VI. *Explorations (classées par thème)* · VII. *Lectures essentielles* · VIII. *Articles complets – Les quatre essais phares* · IX. *Guide du site, La Vue du Canon et Grand Glossaire*.
 
@@ -134,7 +134,7 @@ La question est de savoir ce que les cinq logiques font réellement à la logiqu
 
 ### Ce que dit la science
 
-La recherche empirique ne peut pas prouver la Voie du Milieu, et la Voie du Milieu n’attend rien d’un laboratoire. Pourtant, trois courants de recherche moderne font écho à ce que visent ces cinq logiques, et il vaut la peine de noter à la fois là où ils concordent et là où ils s’arrêtent.
+La recherche empirique ne peut pas prouver la Voie du Milieu, et la Voie du Milieu n’attend rien d’un laboratoire. Pourtant, quatre courants de recherche moderne font écho à ce que visent ces cinq logiques, et il vaut la peine de noter à la fois là où ils concordent et là où ils s’arrêtent.
 
 **L’essentialisme psychologique : pourquoi l’habitude est inscrite en nous.** La psychologue du développement Susan Gelman (2004, *Trends in Cognitive Sciences*, ainsi que sa synthèse ultérieure *Childhood Essentialism*) passe en revue des décennies d’expériences montrant que les jeunes enfants raisonnent déjà comme si les catégories et les choses portaient en elles un noyau caché, non évident et immuable. Peignez un raton laveur pour qu’il ressemble à une mouffette, et la plupart des enfants d’âge scolaire continuent d’affirmer que c’est un raton laveur en raison de ce qui réside, invisible, à l’intérieur. À la suite de Douglas Medin et Andrew Ortony, Gelman appelle cela un **emplacement réservé à l’essence** : les gens ne peuvent ni montrer ni nommer l’essence, mais leurs inférences se comportent comme si un noyau invisible maintenait les caractéristiques ensemble – à la manière dont on infère une planète invisible à partir de l’attraction gravitationnelle exercée sur les étoiles voisines. Il s’agit ici de psychologie cognitive décrivant un biais humain inné, et non d’une preuve métaphysique. Pourtant, cela correspond nettement à ce que les traditions bouddhistes appellent la **saisie innée** (*sahaja*, tib. *lhan skyes*) : le sentiment non appris d’un « cela » se tenant derrière les apparences, avant même que nous ayons jamais lu un livre de philosophie.
 
@@ -1122,13 +1122,15 @@ Chaque tradition affirme la clarté lumineuse – et chaque tradition comporte �
 
 **Les *sutta*.** Le passage racine de l’*Aṅguttara Nikāya* est bref et pratique :
 
-> Cet esprit, mendiants, est rayonnant. Mais il est corrompu par des corruptions de passage. AN 1.49 · d’après la traduction anglaise de Bhikkhu Sujato (AN 1.51 dans la numérotation de Ṭhānissaro Bhikkhu)
+> Cet esprit, mendiants, est rayonnant. Mais il est corrompu par des corruptions de passage.  
+> AN 1.49 · d’après la traduction anglaise de Bhikkhu Sujato (AN 1.51 dans la numérotation de Ṭhānissaro Bhikkhu)
 
 Les lignes suivantes disent qu’une personne ordinaire ne le comprend pas et ne développe donc pas l’esprit ; un noble disciple, si (AN 1.51–52). Tel que je le lis : *« les souillures sont “venues du dehors” : elles n’appartiennent pas à la nature de l’esprit, parce que l’esprit n’a aucune nature propre à laquelle elles puissent appartenir. Sa clarté n’a jamais été sombre. La phrase n’a besoin de rien d’autre. Elle n’a pas besoin d’une lampe toujours allumée derrière les six »* (*Luminosité*). Et le MN 38 règle le reste : la conscience ne surgit jamais sans cause.
 
 On lit souvent à côté un second passage, tiré du *Kevaddha Sutta* (DN 11) et du MN 49 :
 
-> Conscience où aucune forme n’apparaît, / infinie, rayonnante de toutes parts. / Ici l’eau et la terre, / le feu et l’air n’ont pas d’appui. DN 11 · d’après la traduction anglaise de Bhikkhu Sujato
+> Conscience où aucune forme n’apparaît, / infinie, rayonnante de toutes parts. / Ici l’eau et la terre, / le feu et l’air n’ont pas d’appui.  
+> DN 11 · d’après la traduction anglaise de Bhikkhu Sujato
 
 Les lecteurs modernes se divisent nettement sur ce point. Ṭhānissaro Bhikkhu le rend par « conscience sans surface » et le lit comme une conscience en dehors des agrégats, *« libre de toute dépendance à l’égard des conditions, quelle qu’elle soit »* (note sur le MN 49). En comparant le pāli aux parallèles chinois et sanskrits, Bhikkhu Anālayo relie l’esprit rayonnant à la concentration et remet en question l’expression même de « rayonnante de toutes parts » ; il suggère qu’elle a pu signifier à l’origine « abandonnée de toutes parts » (⚠ je rapporte l’article d’Anālayo d’après des résumés ; voir Sources).
 
@@ -1178,17 +1180,20 @@ Parmi tous les maîtres classiques, **Dōgen** est celui qui est le plus près d
 
 **La vue que Dōgen refuse.** Dans *Sokushin Zebutsu* (« Votre esprit même est Bouddha »), Dōgen expose un enseignement qui circulait comme du Zen à son époque :
 
-> Bien que les choses physiques aillent et viennent, et que les conditions surgissent et disparaissent, cette Intelligence spirituelle existe à jamais, immuable… l’Intelligence spirituelle seule demeure dans sa nature originelle, toujours claire et éclatante. Même si l’aspect corporel finit par se décomposer, l’Intelligence spirituelle en sort intacte, tout comme, lorsqu’une maison est entièrement détruite par un incendie, le maître de maison sort et s’échappe. Dōgen, *Sokushin Zebutsu* · d’après la traduction anglaise d’Hubert Nearman
+> Bien que les choses physiques aillent et viennent, et que les conditions surgissent et disparaissent, cette Intelligence spirituelle existe à jamais, immuable… l’Intelligence spirituelle seule demeure dans sa nature originelle, toujours claire et éclatante. Même si l’aspect corporel finit par se décomposer, l’Intelligence spirituelle en sort intacte, tout comme, lorsqu’une maison est entièrement détruite par un incendie, le maître de maison sort et s’échappe.  
+> Dōgen, *Sokushin Zebutsu* · d’après la traduction anglaise d’Hubert Nearman
 
 Il appelle cela la vue des shrenikas non-bouddhistes, cite le maître national Echū contre elle et avertit : *« Lorsque vous décelez la vue discriminante des shrenikas non-bouddhistes, ne la suivez pas. »* C’est mot pour mot l’image substantialiste à deux niveaux : une clarté qui se tient à part sous les conditions passagères et s’échappe intacte. Dōgen ne nie pas la clarté ; il nie que la clarté se tienne à part et dure.
 
 **Ce que dit Dōgen à la place.** Cet essai même se tourne directement vers le devant de la scène :
 
-> Maintenant vous le savez clairement : ce qu’on appelle « esprit » est la grande terre avec ses montagnes et ses rivières ; c’est le soleil, la lune et les étoiles… L’esprit qui est soleil, lune et étoiles est simplement soleil, lune et étoiles : il n’y a ni brouillard ni brume pour obscurcir sa clarté. Dōgen, *Sokushin Zebutsu* · d’après la traduction anglaise d’Hubert Nearman
+> Maintenant vous le savez clairement : ce qu’on appelle « esprit » est la grande terre avec ses montagnes et ses rivières ; c’est le soleil, la lune et les étoiles… L’esprit qui est soleil, lune et étoiles est simplement soleil, lune et étoiles : il n’y a ni brouillard ni brume pour obscurcir sa clarté.  
+> Dōgen, *Sokushin Zebutsu* · d’après la traduction anglaise d’Hubert Nearman
 
 Et dans *Kōmyō* (« Rayonnement »), reprenant une parole Chan selon laquelle l’univers entier est notre propre rayonnement, il écrit :
 
-> En bref, la Lumière si claire est la luminosité de toutes les centaines de choses qui germent comme des brins d’herbe, sans que rien soit ajouté ni retranché à leurs racines, tiges, branches, feuilles, fruits, à leur lueur ou à leur couleur. Dōgen, *Kōmyō* · d’après la traduction anglaise d’Hubert Nearman
+> En bref, la Lumière si claire est la luminosité de toutes les centaines de choses qui germent comme des brins d’herbe, sans que rien soit ajouté ni retranché à leurs racines, tiges, branches, feuilles, fruits, à leur lueur ou à leur couleur.  
+> Dōgen, *Kōmyō* · d’après la traduction anglaise d’Hubert Nearman
 
 Et : *« Les herbes et les arbres, les murs et les clôtures, ainsi que la peau, la chair, les os et la moelle sont l’écarlate et le blanc de l’Éclat. »*
 
@@ -1525,7 +1530,7 @@ Cette première phase peut arriver avec un « boum » indubitable – vif, f
 
 #### Phase 2 : la Grande Désynchronisation (quand la saveur devance la vue)
 
-Juste après cette ouverture exaltante vient une période de friction que beaucoup de pratiquants interprètent mal. Dans le Tome II, je l’ai appelée **la Grande [Désynchronisation](https://atr-passerby.com/step-1-two-logics/)** : l’expérience directe est devenue non-substantialiste, mais le cadre conceptuel hérité reste obstinément substantialiste.
+Juste après cette ouverture exaltante vient une période de friction que beaucoup de pratiquants interprètent mal. Dans le Tome II, je l’ai appelée **la Grande Désynchronisation** : l’expérience directe est devenue non-substantialiste, mais le cadre conceptuel hérité reste obstinément substantialiste.
 
 Le soi est tombé ; il est donc tentant de supposer que le travail est fini. Pourtant, l’habitude substantialiste n’a fait que migrer. L’espace se tient toujours là, sans bruit, comme un contenant indépendant ; le temps défile toujours comme un tapis roulant ; les conditions ont toujours l’air de facteurs qui existent par eux-mêmes, se rencontrent et interagissent ; le langage parle toujours d’abord en noms, puis en verbes. C’est exactement cette friction qui marque la transition entre la Phase Cinq et la Phase Six sur ma carte.
 
@@ -1539,7 +1544,7 @@ Cette phase n’est ni une erreur ni un recul. La friction cognitive est la pres
 
 #### Phase 3 : synchronisation par la désignation dépendante (le déclic du char)
 
-Le tournant qui permet de sortir de la désynchronisation vient rarement d’une absorption méditative plus profonde. Pour moi, il est venu quand le dialogue de Nāgasena sur le char – et l’analyse en sept points de Candrakīrti – a cessé d’être une habile analogie ancienne pour faire déclic comme description exacte de cet instant même.
+Le tournant qui permet de sortir de la [désynchronisation](https://atr-passerby.com/step-1-two-logics/) vient rarement d’une absorption méditative plus profonde. Pour moi, il est venu quand le dialogue de Nāgasena sur le char – et l’analyse en sept points de Candrakīrti – a cessé d’être une habile analogie ancienne pour faire déclic comme description exacte de cet instant même.
 
 Le char ne fait pas paraître l’exercice total plus intense ; il démonte l’unique présupposé persistant qui empêchait tous les fragments de s’emboîter : la croyance que les conditions existent d’abord indépendamment, pour s’assembler ensuite en un événement. Une fois que vous voyez que les roues et le char, les conditions et l’effet, la barque et le ramer, le bois de chauffage et le brûler sont **désignés ensemble**, sans qu’aucun précède les autres et sans qu’on puisse en trouver un seul de son propre côté, tout le tableau se met en place d’un coup :
 
@@ -1623,3 +1628,4 @@ Parce que les écrits de Dōgen touchent à la fois à la saveur vécue et à un
 - Essai complémentaire : *Valide, fonctionnel et vide : le gâteau de riz peint* : le soi nommé, le char qui fait traverser et le marcheur qui marche.
 - Essai complémentaire : *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* : le vieux cuisinier, la lune dans une goutte de rosée, l’être tout entier, les fleurs qui tombent et le côté laissé sombre.
 - Essai complémentaire : *Genjōkōan : lecture intégrale pas à pas* : le fascicule d’ouverture de Dōgen lu d’un bout à l’autre, de ses trois premières phrases à l’éventail de maître Baoche.
+- Essai complémentaire : *Maka Hannya Haramitsu : lecture intégrale pas à pas* : le fascicule de Dōgen sur le *Sūtra du Cœur* lu d’un bout à l’autre, du voir de tout le corps et de « la forme est forme » jusqu’au carillon éolien de maître Rujing.

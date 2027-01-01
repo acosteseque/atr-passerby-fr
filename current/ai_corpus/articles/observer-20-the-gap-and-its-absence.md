@@ -1,8 +1,8 @@
 ---
 slug: "observer-20-the-gap-and-its-absence"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
 updated_at: "2026-12-30"
 status: "synced"
 title_en: "The Gap and Its Absence"

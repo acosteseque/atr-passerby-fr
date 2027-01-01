@@ -1,9 +1,9 @@
 ---
 slug: "eihei-dogen-and-total-exertion-introduction"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Eihei Dōgen and Total Exertion: An Introduction"
 title_fr: "Eihei Dōgen et l’exercice total : introduction"
@@ -12,10 +12,10 @@ url_fr_suggested: "https://atr-passerby.com/fr/eihei-dogen-and-total-exertion-in
 primary_tome: "VI"
 tomes: ["VI", "VIII"]
 license: "CC BY-NC-ND 4.0"
-words_en: 5317
-words_fr: 6444
-source_sha256: "ab6f136f185ae1adf3d7b175f6e14348d8027e7157350c797a2ebb2b5617a6a6"
-fr_sha256: "2e43bb2ce6db1eb791859e9ad7587ca70ad41c012b0edce91be35d7ea9d25a62"
+words_en: 5345
+words_fr: 6492
+source_sha256: "2841ac02da90f69c8efeb5503df83d9eeb6349761fe2af4571c7caae1e06f121"
+fr_sha256: "f2e16b506f5b2036a6663f4a774278930d3fd864034902d7cd67a2a09fdcad58"
 images: ["assets/dogen/dogen_svg_01.svg", "assets/dogen/dogen_svg_02.svg", "assets/dogen/dogen_svg_03.svg"]
 ---
 
@@ -180,7 +180,7 @@ Cette première phase peut arriver avec un « boum » indubitable – vif, f
 
 #### Phase 2 : la Grande Désynchronisation (quand la saveur devance la vue)
 
-Juste après cette ouverture exaltante vient une période de friction que beaucoup de pratiquants interprètent mal. Dans le Tome II, je l’ai appelée **la Grande [Désynchronisation](https://atr-passerby.com/step-1-two-logics/)** : l’expérience directe est devenue non-substantialiste, mais le cadre conceptuel hérité reste obstinément substantialiste.
+Juste après cette ouverture exaltante vient une période de friction que beaucoup de pratiquants interprètent mal. Dans le Tome II, je l’ai appelée **la Grande Désynchronisation** : l’expérience directe est devenue non-substantialiste, mais le cadre conceptuel hérité reste obstinément substantialiste.
 
 Le soi est tombé ; il est donc tentant de supposer que le travail est fini. Pourtant, l’habitude substantialiste n’a fait que migrer. L’espace se tient toujours là, sans bruit, comme un contenant indépendant ; le temps défile toujours comme un tapis roulant ; les conditions ont toujours l’air de facteurs qui existent par eux-mêmes, se rencontrent et interagissent ; le langage parle toujours d’abord en noms, puis en verbes. C’est exactement cette friction qui marque la transition entre la Phase Cinq et la Phase Six sur ma carte.
 
@@ -194,7 +194,7 @@ Cette phase n’est ni une erreur ni un recul. La friction cognitive est la pres
 
 #### Phase 3 : synchronisation par la désignation dépendante (le déclic du char)
 
-Le tournant qui permet de sortir de la désynchronisation vient rarement d’une absorption méditative plus profonde. Pour moi, il est venu quand le dialogue de Nāgasena sur le char – et l’analyse en sept points de Candrakīrti – a cessé d’être une habile analogie ancienne pour faire déclic comme description exacte de cet instant même.
+Le tournant qui permet de sortir de la [désynchronisation](https://atr-passerby.com/step-1-two-logics/) vient rarement d’une absorption méditative plus profonde. Pour moi, il est venu quand le dialogue de Nāgasena sur le char – et l’analyse en sept points de Candrakīrti – a cessé d’être une habile analogie ancienne pour faire déclic comme description exacte de cet instant même.
 
 Le char ne fait pas paraître l’exercice total plus intense ; il démonte l’unique présupposé persistant qui empêchait tous les fragments de s’emboîter : la croyance que les conditions existent d’abord indépendamment, pour s’assembler ensuite en un événement. Une fois que vous voyez que les roues et le char, les conditions et l’effet, la barque et le ramer, le bois de chauffage et le brûler sont **désignés ensemble**, sans qu’aucun précède les autres et sans qu’on puisse en trouver un seul de son propre côté, tout le tableau se met en place d’un coup :
 
@@ -278,3 +278,4 @@ Parce que les écrits de Dōgen touchent à la fois à la saveur vécue et à un
 - Essai complémentaire : *Valide, fonctionnel et vide : le gâteau de riz peint* : le soi nommé, le char qui fait traverser et le marcheur qui marche.
 - Essai complémentaire : *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* : le vieux cuisinier, la lune dans une goutte de rosée, l’être tout entier, les fleurs qui tombent et le côté laissé sombre.
 - Essai complémentaire : *Genjōkōan : lecture intégrale pas à pas* : le fascicule d’ouverture de Dōgen lu d’un bout à l’autre, de ses trois premières phrases à l’éventail de maître Baoche.
+- Essai complémentaire : *Maka Hannya Haramitsu : lecture intégrale pas à pas* : le fascicule de Dōgen sur le *Sūtra du Cœur* lu d’un bout à l’autre, du voir de tout le corps et de « la forme est forme » jusqu’au carillon éolien de maître Rujing.

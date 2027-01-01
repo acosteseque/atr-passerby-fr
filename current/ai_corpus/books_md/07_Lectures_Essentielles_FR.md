@@ -6,15 +6,15 @@
 
 ## Présentation éditoriale
 
-Ce septième volume réunit la sélection officielle des douze *Lectures essentielles* (*Must Reads*) d’*atr-passerby.com* au 31 décembre 2026. Conçu comme une porte d’entrée autonome et progressive, il rassemble les textes clés portant sur les cinq logiques fondamentales de la MMK, l’apparition dépendante, le parcours post-*anatta*, le voir direct, le décodage d’*anatta*, les conditions, la désignation, le conventionnel et le temps.
+Ce septième volume réunit la sélection officielle des douze *Lectures essentielles* (*Must Reads*) d’*atr-passerby.com* au 1er janvier 2027. Conçu comme une porte d’entrée autonome et progressive, il rassemble les textes clés portant sur les cinq logiques fondamentales de la MMK, l’apparition dépendante, le parcours post-*anatta*, le voir direct, le décodage d’*anatta*, les conditions, la désignation, le conventionnel et le temps.
 
-Ces douze essais sont reproduits exactement à l’identique depuis la même source française révisée (`v4.1`) que les tomes thématiques où ils figurent également (Tomes II, IV, V et VI).
+Ces douze essais sont reproduits exactement à l’identique depuis la même source française révisée (`v4.2`) que les tomes thématiques où ils figurent également (Tomes II, IV, V et VI).
 
 ## Note sur la présente édition
 
-Cette édition française (**version 4.1**, 31 décembre 2026) réunit en neuf tomes les écrits que John Tan publie en anglais sur le site *atr-passerby.com*. Elle suit le texte du site tel qu’il se présentait le **31 décembre 2026** (la collection intégrant 148 schémas vectoriels et 1 illustration d’origine traduits en français ; le présent tome contient 3 schémas traduits). Les noms de plume de l’auteur, *Thusness* et *PasserBy*, ne sont pas traduits. Chaque tome peut se lire seul et dans n’importe quel ordre : cette note figure donc en tête de chacun. Lorsqu’un chapitre renvoie à un autre tome, le numéro du tome suit le titre cité.
+Cette édition française (**version 4.2**, 1er janvier 2027) réunit en neuf tomes les écrits que John Tan publie en anglais sur le site *atr-passerby.com*. Elle suit le texte du site tel qu’il se présentait le **1er janvier 2027** (la collection intégrant 148 schémas vectoriels et 1 illustration d’origine traduits en français ; le présent tome contient 3 schémas traduits). Les noms de plume de l’auteur, *Thusness* et *PasserBy*, ne sont pas traduits. Chaque tome peut se lire seul et dans n’importe quel ordre : cette note figure donc en tête de chacun. Lorsqu’un chapitre renvoie à un autre tome, le numéro du tome suit le titre cité.
 
-**Traduction française et autorisation.** Traduction française par **Anthony Costeseque**, réalisée et diffusée à titre strictement non commercial avec l’aimable autorisation de John Tan, en conservant l’attribution d’origine et les licences ci-dessous.
+**Traduction française et autorisation.** Traduction française (assistée par IA) par **Anthony Costeseque**, réalisée et diffusée à titre strictement non commercial avec l’aimable autorisation de John Tan, en conservant l’attribution d’origine et les licences ci-dessous.
 
 **Les neuf tomes.** I. *La Nécessité logique d’un monde sans substrat* · II. *La Transition d’anatta à la vacuité* · III. *La Voie du Milieu de Nāgārjuna* *(CC BY-NC-SA 4.0)* · IV. *La Logique après anatta* *(incluant L’Observateur et la Saveur de la présence en partie III)* · V. *L’Apparition dépendante* · VI. *Explorations (classées par thème)* · VII. *Lectures essentielles* · VIII. *Articles complets – Les quatre essais phares* · IX. *Guide du site, La Vue du Canon et Grand Glossaire*.
 
@@ -129,7 +129,7 @@ La question est de savoir ce que les cinq logiques font réellement à la logiqu
 
 ### Ce que dit la science
 
-La recherche empirique ne peut pas prouver la Voie du Milieu, et la Voie du Milieu n’attend rien d’un laboratoire. Pourtant, trois courants de recherche moderne font écho à ce que visent ces cinq logiques, et il vaut la peine de noter à la fois là où ils concordent et là où ils s’arrêtent.
+La recherche empirique ne peut pas prouver la Voie du Milieu, et la Voie du Milieu n’attend rien d’un laboratoire. Pourtant, quatre courants de recherche moderne font écho à ce que visent ces cinq logiques, et il vaut la peine de noter à la fois là où ils concordent et là où ils s’arrêtent.
 
 **L’essentialisme psychologique : pourquoi l’habitude est inscrite en nous.** La psychologue du développement Susan Gelman (2004, *Trends in Cognitive Sciences*, ainsi que sa synthèse ultérieure *Childhood Essentialism*) passe en revue des décennies d’expériences montrant que les jeunes enfants raisonnent déjà comme si les catégories et les choses portaient en elles un noyau caché, non évident et immuable. Peignez un raton laveur pour qu’il ressemble à une mouffette, et la plupart des enfants d’âge scolaire continuent d’affirmer que c’est un raton laveur en raison de ce qui réside, invisible, à l’intérieur. À la suite de Douglas Medin et Andrew Ortony, Gelman appelle cela un **emplacement réservé à l’essence** : les gens ne peuvent ni montrer ni nommer l’essence, mais leurs inférences se comportent comme si un noyau invisible maintenait les caractéristiques ensemble – à la manière dont on infère une planète invisible à partir de l’attraction gravitationnelle exercée sur les étoiles voisines. Il s’agit ici de psychologie cognitive décrivant un biais humain inné, et non d’une preuve métaphysique. Pourtant, cela correspond nettement à ce que les traditions bouddhistes appellent la **saisie innée** (*sahaja*, tib. *lhan skyes*) : le sentiment non appris d’un « cela » se tenant derrière les apparences, avant même que nous ayons jamais lu un livre de philosophie.
 
@@ -645,10 +645,11 @@ Lancer une pomme, voir une montagne : ces exemples quotidiens sont approfondis 
 3. *Valide, fonctionnel et vide : le gâteau de riz peint* (Tome VI) – Le soi nommé, le char qui fait traverser, le marcheur qui marche : valides, fonctionnels et vides, tout à la fois.
 4. *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* (Tome VI) – Le vieux cuisinier, la lune dans une goutte de rosée, l’être tout entier, les fleurs qui tombent et le côté laissé dans l’ombre : cinq images de Dōgen, lues à travers l’exercice total.
 5. *Genjōkōan : lecture intégrale pas à pas* (Tome VI) – Le fascicule d’ouverture de Dōgen lu d’un bout à l’autre, de ses trois premières phrases à l’éventail de maître Baoche.
-6. *La lampe qui ne s’éclaire pas elle-même* (Tome VI, *Luminosité*) – La clarté ne manque jamais, et n’est jamais une lumière qui brille sur elle-même. ([Regarder](https://youtu.be/CLaVziIJkOI))
-7. *Apparences insubstantielles* – Vives, opérantes et vides. ([Regarder](https://youtu.be/ogR7urDZCQE))
-8. *Les limites des outils* – Présenter ce qui apparaît avec vivacité. ([Regarder](https://youtu.be/QqAbkXRRqqY))
-9. *Les six pouvoirs* – Les six connaissances supérieures, lues sans poser de fondement caché. ([Regarder](https://youtu.be/Q1gwOAySqFs))
+6. *Maka Hannya Haramitsu : lecture intégrale pas à pas* (Tome VI) – Le fascicule de Dōgen sur le *Sūtra du Cœur* lu d’un bout à l’autre, du voir de tout le corps et de « la forme est forme » jusqu’au carillon éolien de maître Rujing.
+7. *La lampe qui ne s’éclaire pas elle-même* (Tome VI, *Luminosité*) – La clarté ne manque jamais, et n’est jamais une lumière qui brille sur elle-même. ([Regarder](https://youtu.be/CLaVziIJkOI))
+8. *Apparences insubstantielles* – Vives, opérantes et vides. ([Regarder](https://youtu.be/ogR7urDZCQE))
+9. *Les limites des outils* – Présenter ce qui apparaît avec vivacité. ([Regarder](https://youtu.be/QqAbkXRRqqY))
+10. *Les six pouvoirs* – Les six connaissances supérieures, lues sans poser de fondement caché. ([Regarder](https://youtu.be/Q1gwOAySqFs))
 
 ### Section 3 : Esprit et matière
 
@@ -2482,6 +2483,7 @@ Voir la désignation jusqu’au bout n’enlève pas le monde. Cela vous rend le
 - [*Le char prend vie*](https://atr-passerby.com/anatta-to-emptiness-the-chariot-comes-alive-dependent/) (Tome II).
 - *Valide, fonctionnel et vide : le gâteau de riz peint* : le soi nommé, le char qui transporte et le marcheur qui marche : valide, fonctionnel et vide, tout à la fois.
 - *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* : le vieux cuisinier, la lune dans une goutte de rosée, l’être-entier, les fleurs qui tombent et le côté laissé dans l’ombre : cinq images de Dōgen, lues à la lumière de l’exercice total.
+- *Maka Hannya Haramitsu : lecture intégrale pas à pas* : le fascicule de Dōgen sur le *Sūtra du Cœur* lu d’un bout à l’autre, du voir de tout le corps et de « la forme est forme » jusqu’au carillon éolien de maître Rujing.
 - [*Examen des Quatre Nobles Vérités*](https://atr-passerby.com/nagarjuna-24-examination-of-the-four-noble-truths/) (MMK 24, stance 24.18).
 - *Apparences, épuisement et ainsité* – l’essai complémentaire : les apparences ne sont pas des phénomènes au sens d’entité, et ce qu’épuise l’épuisement des phénomènes dans le Dzogchen.
 - *Ni construit, ni né : l’apparition dépendante comme non-surgissement* : comment surgit la confusion autour de la production, de la connexion, de l’identité et de la continuité, et ce que Nāgārjuna réfute. Avec neuf schémas.
@@ -2499,7 +2501,7 @@ Les présentations des traditions, des chercheurs et des travaux scientifiques s
 - Bhikkhu Bodhi (dir.), *A Comprehensive Manual of Abhidhamma* (BPS), I §2 Guide, VIII §29–32.
 - Nāgārjuna, *Mūlamadhyamakakārikā* 5.1, 13.8, 18.5, 18.10, 22.11, 24.10, 24.18, 25.19–20, 25.24. [atr-passerby.com](https://atr-passerby.com/nagarjuna-24-examination-of-the-four-noble-truths/)
 - Candrakīrti, *Madhyamakāvatāra* 6.28, trad. angl. Thupten Jinpa, *Candrakīrti’s Entering the Middle Way* ; vérifié d’après C. W. Huntington, *The Emptiness of Emptiness* (1989), qui fournit aussi 3.3 (« vus comme de [simples] reflets »).
-- Candrakīrti, *Madhyamakāvatāra* 6.151, 6.158–159, et *Prasannapadā* sur MMK 24.8 ; Vasubandhu, *Abhidharmakośa* 6.4 : comme les résume Sonam Thakchoe, « The Theory of [Two Truths](https://atr-passerby.com/step-4-the-two-truths/) in India », *Stanford Encyclopedia of Philosophy*. [plato.stanford.edu](https://plato.stanford.edu/entries/twotruths-india/)
+- Candrakīrti, *Madhyamakāvatāra* 6.151, 6.158–159, et *Prasannapadā* sur MMK 24.8 ; Vasubandhu, *Abhidharmakośa* 6.4 : comme les résume Sonam Thakchoe, « The Theory of Two Truths in India », *Stanford Encyclopedia of Philosophy*. [plato.stanford.edu](https://plato.stanford.edu/entries/twotruths-india/)
 - Asaṅga, *Bodhisattvabhūmi*, chapitre *Tattvārtha* : Janice D. Willis, *On Knowing Reality* (Columbia University Press, 1979), p. 103–104.
 - Yogācāra : Szilvia Szanyi, « Yogācāra », *Stanford Encyclopedia of Philosophy*. [plato.stanford.edu](https://plato.stanford.edu/entries/yogacara/)
 - Dharmakīrti, *Nyāyabindu* 1.5, avec le commentaire de Dharmottara : Th. Stcherbatsky, *Buddhist Logic*, vol. II (Léningrad, 1930), p. 19–20. [archive.org](https://archive.org/details/in.ernet.dli.2015.126229)

@@ -6,15 +6,15 @@
 
 ## Présentation éditoriale
 
-Ce sixième volume rassemble l’ensemble des cinquante-huit essais, séries et études thématiques publiés sur *atr-passerby.com* au 31 décembre 2026, organisés selon les sept thèmes officiels du site : la vue elle-même (13 textes), l’esprit (11 textes), la science et le Dharma (9 textes), la mort, la renaissance et les pouvoirs (3 textes), le corps, l’énergie et les éléments (5 textes), Dōgen et l’exercice total (10 textes) et la pratique dans la vie quotidienne (7 textes).
+Ce sixième volume rassemble l’ensemble des cinquante-neuf essais, séries et études thématiques publiés sur *atr-passerby.com* au 1er janvier 2027, organisés selon les sept thèmes officiels du site : la vue elle-même (13 textes), l’esprit (11 textes), la science et le Dharma (9 textes), la mort, la renaissance et les pouvoirs (3 textes), le corps, l’énergie et les éléments (5 textes), Dōgen et l’exercice total (11 textes) et la pratique dans la vie quotidienne (7 textes).
 
-Il intègre l’ensemble des nouveaux essais de fin décembre 2026 – dont la grande étude *Ni construit, ni né : l’apparition dépendante comme non-surgissement* (avec ses neuf schémas originaux), le cycle Dōgen (avec ses trois schémas et *Genjōkōan : lecture intégrale pas à pas*), *Clarté lumineuse : ce qui manque à la MMK*, *Sans essence, sans décalage : plasticité sans obstacle et union de l’apparence et de la vacuité chez Mipham*, *Qu’est-ce exactement que la « désignation » ?*, *Apparences, épuisement et ainsité* et *Rien n’attend hors de la chaîne*.
+Il intègre l’ensemble des nouveaux essais de fin décembre 2026 et du 1er janvier 2027 – dont la grande étude *Ni construit, ni né : l’apparition dépendante comme non-surgissement* (avec ses neuf schémas originaux), le cycle Dōgen (avec ses trois schémas, *Genjōkōan : lecture intégrale pas à pas* et *Maka Hannya Haramitsu : lecture intégrale pas à pas*), *Clarté lumineuse : ce qui manque à la MMK*, *Sans essence, sans décalage : plasticité sans obstacle et union de l’apparence et de la vacuité chez Mipham*, *Qu’est-ce exactement que la « désignation » ?*, *Apparences, épuisement et ainsité* et *Rien n’attend hors de la chaîne*.
 
 ## Note sur la présente édition
 
-Cette édition française (**version 4.1**, 31 décembre 2026) réunit en neuf tomes les écrits que John Tan publie en anglais sur le site *atr-passerby.com*. Elle suit le texte du site tel qu’il se présentait le **31 décembre 2026** (la collection intégrant 148 schémas vectoriels et 1 illustration d’origine traduits en français ; le présent tome contient 26 schémas traduits). Les noms de plume de l’auteur, *Thusness* et *PasserBy*, ne sont pas traduits. Chaque tome peut se lire seul et dans n’importe quel ordre : cette note figure donc en tête de chacun. Lorsqu’un chapitre renvoie à un autre tome, le numéro du tome suit le titre cité.
+Cette édition française (**version 4.2**, 1er janvier 2027) réunit en neuf tomes les écrits que John Tan publie en anglais sur le site *atr-passerby.com*. Elle suit le texte du site tel qu’il se présentait le **1er janvier 2027** (la collection intégrant 148 schémas vectoriels et 1 illustration d’origine traduits en français ; le présent tome contient 26 schémas traduits). Les noms de plume de l’auteur, *Thusness* et *PasserBy*, ne sont pas traduits. Chaque tome peut se lire seul et dans n’importe quel ordre : cette note figure donc en tête de chacun. Lorsqu’un chapitre renvoie à un autre tome, le numéro du tome suit le titre cité.
 
-**Traduction française et autorisation.** Traduction française par **Anthony Costeseque**, réalisée et diffusée à titre strictement non commercial avec l’aimable autorisation de John Tan, en conservant l’attribution d’origine et les licences ci-dessous.
+**Traduction française et autorisation.** Traduction française (assistée par IA) par **Anthony Costeseque**, réalisée et diffusée à titre strictement non commercial avec l’aimable autorisation de John Tan, en conservant l’attribution d’origine et les licences ci-dessous.
 
 **Les neuf tomes.** I. *La Nécessité logique d’un monde sans substrat* · II. *La Transition d’anatta à la vacuité* · III. *La Voie du Milieu de Nāgārjuna* *(CC BY-NC-SA 4.0)* · IV. *La Logique après anatta* *(incluant L’Observateur et la Saveur de la présence en partie III)* · V. *L’Apparition dépendante* · VI. *Explorations (classées par thème)* · VII. *Lectures essentielles* · VIII. *Articles complets – Les quatre essais phares* · IX. *Guide du site, La Vue du Canon et Grand Glossaire*.
 
@@ -122,10 +122,11 @@ Lancer une pomme, voir une montagne : ces exemples quotidiens sont approfondis 
 3. *Valide, fonctionnel et vide : le gâteau de riz peint* (Tome VI) – Le soi nommé, le char qui fait traverser, le marcheur qui marche : valides, fonctionnels et vides, tout à la fois.
 4. *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* (Tome VI) – Le vieux cuisinier, la lune dans une goutte de rosée, l’être tout entier, les fleurs qui tombent et le côté laissé dans l’ombre : cinq images de Dōgen, lues à travers l’exercice total.
 5. *Genjōkōan : lecture intégrale pas à pas* (Tome VI) – Le fascicule d’ouverture de Dōgen lu d’un bout à l’autre, de ses trois premières phrases à l’éventail de maître Baoche.
-6. *La lampe qui ne s’éclaire pas elle-même* (Tome VI, *Luminosité*) – La clarté ne manque jamais, et n’est jamais une lumière qui brille sur elle-même. ([Regarder](https://youtu.be/CLaVziIJkOI))
-7. *Apparences insubstantielles* – Vives, opérantes et vides. ([Regarder](https://youtu.be/ogR7urDZCQE))
-8. *Les limites des outils* – Présenter ce qui apparaît avec vivacité. ([Regarder](https://youtu.be/QqAbkXRRqqY))
-9. *Les six pouvoirs* – Les six connaissances supérieures, lues sans poser de fondement caché. ([Regarder](https://youtu.be/Q1gwOAySqFs))
+6. *Maka Hannya Haramitsu : lecture intégrale pas à pas* (Tome VI) – Le fascicule de Dōgen sur le *Sūtra du Cœur* lu d’un bout à l’autre, du voir de tout le corps et de « la forme est forme » jusqu’au carillon éolien de maître Rujing.
+7. *La lampe qui ne s’éclaire pas elle-même* (Tome VI, *Luminosité*) – La clarté ne manque jamais, et n’est jamais une lumière qui brille sur elle-même. ([Regarder](https://youtu.be/CLaVziIJkOI))
+8. *Apparences insubstantielles* – Vives, opérantes et vides. ([Regarder](https://youtu.be/ogR7urDZCQE))
+9. *Les limites des outils* – Présenter ce qui apparaît avec vivacité. ([Regarder](https://youtu.be/QqAbkXRRqqY))
+10. *Les six pouvoirs* – Les six connaissances supérieures, lues sans poser de fondement caché. ([Regarder](https://youtu.be/Q1gwOAySqFs))
 
 ### Section 3 : Esprit et matière
 
@@ -2217,6 +2218,7 @@ Voir la désignation jusqu’au bout n’enlève pas le monde. Cela vous rend le
 - [*Le char prend vie*](https://atr-passerby.com/anatta-to-emptiness-the-chariot-comes-alive-dependent/) (Tome II).
 - *Valide, fonctionnel et vide : le gâteau de riz peint* : le soi nommé, le char qui transporte et le marcheur qui marche : valide, fonctionnel et vide, tout à la fois.
 - *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* : le vieux cuisinier, la lune dans une goutte de rosée, l’être-entier, les fleurs qui tombent et le côté laissé dans l’ombre : cinq images de Dōgen, lues à la lumière de l’exercice total.
+- *Maka Hannya Haramitsu : lecture intégrale pas à pas* : le fascicule de Dōgen sur le *Sūtra du Cœur* lu d’un bout à l’autre, du voir de tout le corps et de « la forme est forme » jusqu’au carillon éolien de maître Rujing.
 - [*Examen des Quatre Nobles Vérités*](https://atr-passerby.com/nagarjuna-24-examination-of-the-four-noble-truths/) (MMK 24, stance 24.18).
 - *Apparences, épuisement et ainsité* – l’essai complémentaire : les apparences ne sont pas des phénomènes au sens d’entité, et ce qu’épuise l’épuisement des phénomènes dans le Dzogchen.
 - *Ni construit, ni né : l’apparition dépendante comme non-surgissement* : comment surgit la confusion autour de la production, de la connexion, de l’identité et de la continuité, et ce que Nāgārjuna réfute. Avec neuf schémas.
@@ -2234,7 +2236,7 @@ Les présentations des traditions, des chercheurs et des travaux scientifiques s
 - Bhikkhu Bodhi (dir.), *A Comprehensive Manual of Abhidhamma* (BPS), I §2 Guide, VIII §29–32.
 - Nāgārjuna, *Mūlamadhyamakakārikā* 5.1, 13.8, 18.5, 18.10, 22.11, 24.10, 24.18, 25.19–20, 25.24. [atr-passerby.com](https://atr-passerby.com/nagarjuna-24-examination-of-the-four-noble-truths/)
 - Candrakīrti, *Madhyamakāvatāra* 6.28, trad. angl. Thupten Jinpa, *Candrakīrti’s Entering the Middle Way* ; vérifié d’après C. W. Huntington, *The Emptiness of Emptiness* (1989), qui fournit aussi 3.3 (« vus comme de [simples] reflets »).
-- Candrakīrti, *Madhyamakāvatāra* 6.151, 6.158–159, et *Prasannapadā* sur MMK 24.8 ; Vasubandhu, *Abhidharmakośa* 6.4 : comme les résume Sonam Thakchoe, « The Theory of [Two Truths](https://atr-passerby.com/step-4-the-two-truths/) in India », *Stanford Encyclopedia of Philosophy*. [plato.stanford.edu](https://plato.stanford.edu/entries/twotruths-india/)
+- Candrakīrti, *Madhyamakāvatāra* 6.151, 6.158–159, et *Prasannapadā* sur MMK 24.8 ; Vasubandhu, *Abhidharmakośa* 6.4 : comme les résume Sonam Thakchoe, « The Theory of Two Truths in India », *Stanford Encyclopedia of Philosophy*. [plato.stanford.edu](https://plato.stanford.edu/entries/twotruths-india/)
 - Asaṅga, *Bodhisattvabhūmi*, chapitre *Tattvārtha* : Janice D. Willis, *On Knowing Reality* (Columbia University Press, 1979), p. 103–104.
 - Yogācāra : Szilvia Szanyi, « Yogācāra », *Stanford Encyclopedia of Philosophy*. [plato.stanford.edu](https://plato.stanford.edu/entries/yogacara/)
 - Dharmakīrti, *Nyāyabindu* 1.5, avec le commentaire de Dharmottara : Th. Stcherbatsky, *Buddhist Logic*, vol. II (Léningrad, 1930), p. 19–20. [archive.org](https://archive.org/details/in.ernet.dli.2015.126229)
@@ -2475,7 +2477,7 @@ Cette section donne ma propre réponse aux trois questions du sous-titre. Une fo
 
 1. **Les apparences ne sont pas des phénomènes au sens de l’Abhidharma.** Rien de ce qui apparaît ne détient sa marque propre. Un « phénomène », en ce sens, est une apparence prise pour une entité : le son de l’oiseau entendu comme une chose-son, là de son propre côté. L’entité est ajoutée ; on ne la rencontre pas.
 2. **Toute apparence est un phénomène au sens de la Voie du Milieu, et elle est vide.** Ici, le mot n’ajoute rien à l’apparaître. Il dit seulement que ce qui apparaît, comme tout ce qui est connaissable, a surgi en dépendance et est donc vide. C’est le sens de la réponse de mon livre : les phénomènes sont « des apparences vives, complètement introuvables ».
-3. **Une apparence n’est pas l’apparence d’un phénomène derrière elle.** Il n’y a aucune chose derrière et aucune couche brute en dessous. L’apparaître et le fait qu’il soit vide ne sont pas deux couches non plus. Comme je le formule dans *La Vue du Canon* : « Les [deux vérités](https://atr-passerby.com/step-4-the-two-truths/) sont deux aspects d’une seule apparence, pas deux niveaux. » « Il n’y a aucun niveau plus profond sous les apparences (ni coulisses, ni substrat, ni fondement) et aucun niveau plus élevé au-dessus d’elles. »
+3. **Une apparence n’est pas l’apparence d’un phénomène derrière elle.** Il n’y a aucune chose derrière et aucune couche brute en dessous. L’apparaître et le fait qu’il soit vide ne sont pas deux couches non plus. Comme je le formule dans *La Vue du Canon* : « Les deux vérités sont deux aspects d’une seule apparence, pas deux niveaux. » « Il n’y a aucun niveau plus profond sous les apparences (ni coulisses, ni substrat, ni fondement) et aucun niveau plus élevé au-dessus d’elles. »
 
 **Le contresens que cela prévient :** « Alors l’apparence est la seule chose qui est là. » Non. Faire de l’apparence le plancher, c’est retomber dans le deuxième mythe. Ce n’est pas non plus une chose à deux côtés, vive sur une face et vide sur l’autre : vif et non trouvé, c’est simplement la manière dont tout ce qui arrive apparaît, sans rien derrière.
 
@@ -3264,7 +3266,7 @@ La question est de savoir ce que les cinq logiques font réellement à la logiqu
 
 ### Ce que dit la science
 
-La recherche empirique ne peut pas prouver la Voie du Milieu, et la Voie du Milieu n’attend rien d’un laboratoire. Pourtant, trois courants de recherche moderne font écho à ce que visent ces cinq logiques, et il vaut la peine de noter à la fois là où ils concordent et là où ils s’arrêtent.
+La recherche empirique ne peut pas prouver la Voie du Milieu, et la Voie du Milieu n’attend rien d’un laboratoire. Pourtant, quatre courants de recherche moderne font écho à ce que visent ces cinq logiques, et il vaut la peine de noter à la fois là où ils concordent et là où ils s’arrêtent.
 
 **L’essentialisme psychologique : pourquoi l’habitude est inscrite en nous.** La psychologue du développement Susan Gelman (2004, *Trends in Cognitive Sciences*, ainsi que sa synthèse ultérieure *Childhood Essentialism*) passe en revue des décennies d’expériences montrant que les jeunes enfants raisonnent déjà comme si les catégories et les choses portaient en elles un noyau caché, non évident et immuable. Peignez un raton laveur pour qu’il ressemble à une mouffette, et la plupart des enfants d’âge scolaire continuent d’affirmer que c’est un raton laveur en raison de ce qui réside, invisible, à l’intérieur. À la suite de Douglas Medin et Andrew Ortony, Gelman appelle cela un **emplacement réservé à l’essence** : les gens ne peuvent ni montrer ni nommer l’essence, mais leurs inférences se comportent comme si un noyau invisible maintenait les caractéristiques ensemble – à la manière dont on infère une planète invisible à partir de l’attraction gravitationnelle exercée sur les étoiles voisines. Il s’agit ici de psychologie cognitive décrivant un biais humain inné, et non d’une preuve métaphysique. Pourtant, cela correspond nettement à ce que les traditions bouddhistes appellent la **saisie innée** (*sahaja*, tib. *lhan skyes*) : le sentiment non appris d’un « cela » se tenant derrière les apparences, avant même que nous ayons jamais lu un livre de philosophie.
 
@@ -6097,13 +6099,15 @@ Chaque tradition affirme la clarté lumineuse – et chaque tradition comporte �
 
 **Les *sutta*.** Le passage racine de l’*Aṅguttara Nikāya* est bref et pratique :
 
-> Cet esprit, mendiants, est rayonnant. Mais il est corrompu par des corruptions de passage. AN 1.49 · d’après la traduction anglaise de Bhikkhu Sujato (AN 1.51 dans la numérotation de Ṭhānissaro Bhikkhu)
+> Cet esprit, mendiants, est rayonnant. Mais il est corrompu par des corruptions de passage.  
+> AN 1.49 · d’après la traduction anglaise de Bhikkhu Sujato (AN 1.51 dans la numérotation de Ṭhānissaro Bhikkhu)
 
 Les lignes suivantes disent qu’une personne ordinaire ne le comprend pas et ne développe donc pas l’esprit ; un noble disciple, si (AN 1.51–52). Tel que je le lis : *« les souillures sont “venues du dehors” : elles n’appartiennent pas à la nature de l’esprit, parce que l’esprit n’a aucune nature propre à laquelle elles puissent appartenir. Sa clarté n’a jamais été sombre. La phrase n’a besoin de rien d’autre. Elle n’a pas besoin d’une lampe toujours allumée derrière les six »* (*Luminosité*). Et le MN 38 règle le reste : la conscience ne surgit jamais sans cause.
 
 On lit souvent à côté un second passage, tiré du *Kevaddha Sutta* (DN 11) et du MN 49 :
 
-> Conscience où aucune forme n’apparaît, / infinie, rayonnante de toutes parts. / Ici l’eau et la terre, / le feu et l’air n’ont pas d’appui. DN 11 · d’après la traduction anglaise de Bhikkhu Sujato
+> Conscience où aucune forme n’apparaît, / infinie, rayonnante de toutes parts. / Ici l’eau et la terre, / le feu et l’air n’ont pas d’appui.  
+> DN 11 · d’après la traduction anglaise de Bhikkhu Sujato
 
 Les lecteurs modernes se divisent nettement sur ce point. Ṭhānissaro Bhikkhu le rend par « conscience sans surface » et le lit comme une conscience en dehors des agrégats, *« libre de toute dépendance à l’égard des conditions, quelle qu’elle soit »* (note sur le MN 49). En comparant le pāli aux parallèles chinois et sanskrits, Bhikkhu Anālayo relie l’esprit rayonnant à la concentration et remet en question l’expression même de « rayonnante de toutes parts » ; il suggère qu’elle a pu signifier à l’origine « abandonnée de toutes parts » (⚠ je rapporte l’article d’Anālayo d’après des résumés ; voir Sources).
 
@@ -6153,17 +6157,20 @@ Parmi tous les maîtres classiques, **Dōgen** est celui qui est le plus près d
 
 **La vue que Dōgen refuse.** Dans *Sokushin Zebutsu* (« Votre esprit même est Bouddha »), Dōgen expose un enseignement qui circulait comme du Zen à son époque :
 
-> Bien que les choses physiques aillent et viennent, et que les conditions surgissent et disparaissent, cette Intelligence spirituelle existe à jamais, immuable… l’Intelligence spirituelle seule demeure dans sa nature originelle, toujours claire et éclatante. Même si l’aspect corporel finit par se décomposer, l’Intelligence spirituelle en sort intacte, tout comme, lorsqu’une maison est entièrement détruite par un incendie, le maître de maison sort et s’échappe. Dōgen, *Sokushin Zebutsu* · d’après la traduction anglaise d’Hubert Nearman
+> Bien que les choses physiques aillent et viennent, et que les conditions surgissent et disparaissent, cette Intelligence spirituelle existe à jamais, immuable… l’Intelligence spirituelle seule demeure dans sa nature originelle, toujours claire et éclatante. Même si l’aspect corporel finit par se décomposer, l’Intelligence spirituelle en sort intacte, tout comme, lorsqu’une maison est entièrement détruite par un incendie, le maître de maison sort et s’échappe.  
+> Dōgen, *Sokushin Zebutsu* · d’après la traduction anglaise d’Hubert Nearman
 
 Il appelle cela la vue des shrenikas non-bouddhistes, cite le maître national Echū contre elle et avertit : *« Lorsque vous décelez la vue discriminante des shrenikas non-bouddhistes, ne la suivez pas. »* C’est mot pour mot l’image substantialiste à deux niveaux : une clarté qui se tient à part sous les conditions passagères et s’échappe intacte. Dōgen ne nie pas la clarté ; il nie que la clarté se tienne à part et dure.
 
 **Ce que dit Dōgen à la place.** Cet essai même se tourne directement vers le devant de la scène :
 
-> Maintenant vous le savez clairement : ce qu’on appelle « esprit » est la grande terre avec ses montagnes et ses rivières ; c’est le soleil, la lune et les étoiles… L’esprit qui est soleil, lune et étoiles est simplement soleil, lune et étoiles : il n’y a ni brouillard ni brume pour obscurcir sa clarté. Dōgen, *Sokushin Zebutsu* · d’après la traduction anglaise d’Hubert Nearman
+> Maintenant vous le savez clairement : ce qu’on appelle « esprit » est la grande terre avec ses montagnes et ses rivières ; c’est le soleil, la lune et les étoiles… L’esprit qui est soleil, lune et étoiles est simplement soleil, lune et étoiles : il n’y a ni brouillard ni brume pour obscurcir sa clarté.  
+> Dōgen, *Sokushin Zebutsu* · d’après la traduction anglaise d’Hubert Nearman
 
 Et dans *Kōmyō* (« Rayonnement »), reprenant une parole Chan selon laquelle l’univers entier est notre propre rayonnement, il écrit :
 
-> En bref, la Lumière si claire est la luminosité de toutes les centaines de choses qui germent comme des brins d’herbe, sans que rien soit ajouté ni retranché à leurs racines, tiges, branches, feuilles, fruits, à leur lueur ou à leur couleur. Dōgen, *Kōmyō* · d’après la traduction anglaise d’Hubert Nearman
+> En bref, la Lumière si claire est la luminosité de toutes les centaines de choses qui germent comme des brins d’herbe, sans que rien soit ajouté ni retranché à leurs racines, tiges, branches, feuilles, fruits, à leur lueur ou à leur couleur.  
+> Dōgen, *Kōmyō* · d’après la traduction anglaise d’Hubert Nearman
 
 Et : *« Les herbes et les arbres, les murs et les clôtures, ainsi que la peau, la chair, les os et la moelle sont l’écarlate et le blanc de l’Éclat. »*
 
@@ -6639,7 +6646,7 @@ Mettre les deux côte à côte fait ressortir sans équivoque à la fois la prof
 
 1. **La porte d’entrée : zéro décalage et malléabilité sensorielle face à la dialectique madhyamaka classique.** Mipham aborde la coalescence avant tout par les quatre arguments classiques du Madhyamaka (Éclats de diamant, effets existants ou inexistants, ni un ni multiple, Grande Interdépendance) et par les métaphores classiques du rêve, de l’écho et de la lune dans l’eau. Ma propre contemplation entre tout droit par la **phénoménologie sensorielle directe** : remarquer à quel point le son, le paysage, la glace, le feu et la pensée sont radicalement hétérogènes, et remarquer **zéro décalage, zéro effort, absence de jointure** à même l’expérience vécue. Placer le *sans décalage* au centre offre au pratiquant un test immédiat, ressenti, de l’absence totale d’essence – sans avoir d’abord à passer des années en débats scolastiques.
 2. **Vide de nature propre face à la liberté à l’égard de toutes les élaborations.** Le dernier mot de Mipham est la coalescence non-conceptuelle, libre des quatre extrêmes. Ma contemplation s’en tient ici à la vacuité de nature propre : parce que rien n’a d’essence, l’apparaître est possible, et cette saveur unique traverse aussi bien les concepts que les sensations. Dans le cadre de Mipham, l’ultime conceptuel est une étape à laisser derrière soi ; dans le mien, une pensée est aussi malléable et aussi vide qu’un son, et rien en elle n’a besoin d’être laissé derrière soi. Ce sont deux visions pénétrantes, chacune avec son propre accent. Je soutiens qu’elles se rejoignent, mais c’est ma propre vue, pas quelque chose que je puisse lui attribuer.
-3. **Conscience auto-connaissante (*rang rig*).** Même au point culminant des *Quatre grands arguments logiques*, Mipham écrit que l’indivisible apparence-vacuité *« peut être méditée à la manière d’une pure conscience auto-connaissante »*. Ici, comme je l’ai déjà écrit, je me sépare doucement de lui : je ne pose pas de conscience auto-connaissante, pas même par convention. Pourquoi ? Parce que sans conscience auto-connaissante, la lampe qui ne s’éclaire pas elle-même tranche nettement la source – nous disant qu’il n’y a pas de lumière en dehors de la lumière du soleil, de la couleur, de l’oiseau qui pépie, du parfum, de la glace, du feu. Pourtant, comme je l’ai noté dans *Efficacité causale sans pouvoir causal*, l’écart est plus petit qu’il n’y paraît : le *rang rig* de Mipham n’est pas un second acte de connaître retourné sur le premier, ni un soi substantiel du Yogācāra. Malgré tout, je maintiens la négation nette afin qu’aucun « sujet connaissant » subtil ne puisse revenir subrepticement.
+3. **Conscience auto-connaissante (*rang rig*).** Même au point culminant des *Quatre grands arguments logiques*, Mipham écrit que l’indivisible apparence-vacuité *« peut être méditée à la manière d’une pure conscience auto-connaissante »*. Le tibétain ici est *so so rang rig pa* : connu personnellement, de première main. Cela n’est pas la conscience réflexive que je ne pose pas, et sur ce point je suis avec lui. Là où je me sépare doucement de lui, c’est sur la conscience réflexive (*svasaṃvedana*) qu’il conserve comme convention, à la suite de Śāntarakṣita : je ne la pose pas, pas même comme convention. Pourquoi ? Parce que sans conscience auto-connaissante, la lampe qui ne s’éclaire pas elle-même tranche nettement la source – nous disant qu’il n’y a pas de lumière en dehors de la lumière du soleil, de la couleur, de l’oiseau qui pépie, du parfum, de la glace, du feu. Pourtant, comme je l’ai noté dans *Efficacité causale sans pouvoir causal*, l’écart est plus petit qu’il n’y paraît : le *rang rig* de Mipham n’est pas un second acte de connaître retourné sur le premier, ni un soi substantiel du Yogācāra. Malgré tout, je maintiens la négation nette afin qu’aucun « sujet connaissant » subtil ne puisse revenir subrepticement.
 4. **Cadre du Mantra secret et de la nature de bouddha face à une approche directe, ordinaire et dépouillée.** Dans *Instruction profonde*, Mipham oriente ceux qui souhaitent réaliser rapidement la sagesse non-duelle vers *« les instructions essentielles du Mantra secret »*. Et dans sa synthèse nyingma plus large – comme le *Phare de la certitude* (*Nges shes sgron me*) et ses traités sur la nature de bouddha (*sugatagarbha*) (⚠ je rapporte ces ouvrages plus larges à partir de travaux secondaires et d’extraits ; voir Sources) – il tisse étroitement le langage de la nature de bouddha et de la sagesse primordiale du troisième tour de roue avec la vacuité du deuxième tour de roue. Je respecte profondément cette synthèse, et pourtant, dans mes propres écrits, je reste délibérément dépouillé et simple : aucun appareil ésotérique, aucun vocabulaire de fondement associé à la nature de bouddha qu’un lecteur pourrait facilement prendre à tort pour une argile cosmique ou un Absolu *shentong* – allant jusqu’à laisser tomber le mot même de *« lumineux »* lorsque l’ouverture sans bornes l’éclipse.
 
 ### En bref
@@ -6655,7 +6662,7 @@ Mettre les deux côte à côte fait ressortir sans équivoque à la fois la prof
 | **Relation entre vacuité et apparence** | Pas deux rivales ; la vacuité se goûte comme la malléabilité sans obstacle et la liberté sans décalage d’apparences vives | Une seule réalité, deux aspects conceptuels (*ngo bo gcig la ldog pa tha dad*) ; rejette le fait de « lier » mentalement une absence séparée à un vase |
 | **Laisser tomber même la focalisation subtile** | Goûter la plasticité sans obstacle éclipse même la focalisation sur la *luminosité* ; en laissant tomber « lumineux », tout se dénoue dans une immense ouverture sans bornes | Dépasser un *« apparaissant et pourtant vide »* conceptuel pour entrer dans *« l’espace d’égalité qui imprègne tout »* (*toutes les perceptions ininterrompues*) et *« aucun voir du tout »* (*La Nature de l’esprit*) |
 | **Accent de la vision pénétrante** | Vacuité de nature propre (*niḥsvabhāva*) : parce qu’il n’y a pas d’essence, l’apparaître est possible ; la même saveur dans la pensée et dans la sensation | Liberté à l’égard de toutes les élaborations (*niṣprapañca*) : la coalescence non-conceptuelle au-delà des quatre extrêmes |
-| **Là où je me sépare de lui** | Aucune conscience auto-connaissante (*rang rig*), pas même conventionnellement ; trancher nettement la source ; approche directe et simple, sans Mantra secret ni termes de fondement liés à la nature de bouddha | Conserve la *pure conscience auto-connaissante* (*rang rig*) dans la sagesse non-conceptuelle ; renvoie la réalisation rapide au Mantra secret et intègre la nature de bouddha (*sugatagarbha*) dans sa synthèse |
+| **Là où je me sépare de lui** | Aucune conscience réflexive auto-connaissante (*svasaṃvedana*, *rang rig*), pas même conventionnellement ; trancher nettement la source ; approche directe et simple, sans Mantra secret ni termes de fondement liés à la nature de bouddha | Conserve la conscience réflexive (*rang rig*) comme convention, à la suite de Śāntarakṣita (sa « pure conscience auto-connaissante », *so so rang rig pa*, est un connaître de première main, et sur ce point je suis avec lui) ; renvoie la réalisation rapide au Mantra secret et intègre la nature de bouddha (*sugatagarbha*) dans sa synthèse |
 
 ### Essayez
 
@@ -6709,7 +6716,7 @@ Ce qui est rapporté des positions des traditions et des maîtres repose sur les
 - **Liberté à l’égard de toutes les élaborations (*niṣprapañca*, *spros bral*) :** L’ultime non-conceptuel, au-delà des quatre extrêmes ; l’accent mis par Mipham. Une vision pénétrante et une praxis différentes de la vacuité de nature propre, bien que je soutienne que les deux se rejoignent.
 - **Sans décalage :** La signature expérientielle directe de l’absence totale d’essence : zéro friction, zéro inertie, zéro écart entre l’apparaître et le connaître ou entre un instant et le suivant.
 - **Dynamisme radical et plasticité :** La malléabilité sans obstacle et la capacité de réponse de l’apparition dépendante lorsque pas même un grain d’essence fixe ne se met en travers. Non pas une plasticité comme une motte d’argile dessous, puisqu’il n’y a pas d’argile. Ils sont impliqués par la vacuité d’essence, et n’en sont pas un autre nom.
-- **Conscience auto-connaissante (*svasaṃvedana*, *rang rig*) :** La thèse selon laquelle le connaître se connaît lui-même sans second sujet connaissant. Mipham conserve cette conscience auto-connaissante conventionnellement et dans la sagesse non-conceptuelle ; je ne la pose même pas conventionnellement, ne gardant que la négation qui tranche la source.
+- **Conscience auto-connaissante (*svasaṃvedana*, *rang rig*) :** La thèse selon laquelle le connaître se connaît lui-même sans second sujet connaissant. Mipham la conserve conventionnellement, à la suite de Śāntarakṣita ; je ne la pose même pas conventionnellement, ne gardant que la négation qui tranche la source. Ce n’est pas la même chose que *so so rang rig pa* (« connu personnellement, de première main »), l’expression derrière la « pure conscience auto-connaissante » de Mipham ; sur ce point, je suis avec lui.
 - **Spécificité contre limite :** Une *limite* issue d’une nature plafonnerait la vacuité et réintroduirait en contrebande la nature propre. La *spécificité* issue des conditions (*exactement ceci, à partir de ces seules conditions*) est la manière dont la dépendance exprime l’absence totale de nature propre – non un plafond au-dessus d’elle.
 - **Union de l’apparence et de la vacuité (*snang stong zung ’jug*) :** La formule centrale de Mipham pour la Grande Voie du Milieu : ce qui apparaît est vide et ce qui est vide apparaît, indiscernables comme une seule réalité sans jointure – non deux traits opposés liés mentalement ensemble.
 
@@ -10086,7 +10093,7 @@ C’est précis, et cela s’accorde mieux avec les résultats modernes que la v
 
 #### Idée fausse 6 : d’où vient « penser blesse la Rate »
 
-Le rapport de l’IA situait l’adage 思伤脾, « penser blesse la Rate », dans le *Lingshu*, chapitre 8 (本神). Cet adage de quatre caractères provient du *Suwen*, chapitre 5 (阴阳应象大论). Le *Lingshu* 8 dit quelque chose de proche mais de différent : 脾愁忧而不解则伤意, « lorsque l’inquiétude dans la Rate n’est pas résolue, elle blesse le *yi* (l’intention) ».
+Le rapport de l’IA situait l’adage 思伤脾, « penser blesse la Rate », dans le *Lingshu*, chapitre 8 (本神). Cet adage de trois caractères provient du *Suwen*, chapitre 5 (阴阳应象大论). Le *Lingshu* 8 dit quelque chose de proche mais de différent : 脾愁忧而不解则伤意, « lorsque l’inquiétude dans la Rate n’est pas résolue, elle blesse le *yi* (l’intention) ».
 
 Le rapport affirmait aussi que le *Neijing* enseigne qu’une Rate faible ne parvient pas à produire le Sang du Cœur, si bien que le *shen* ne peut s’apaiser la nuit. Cette idée appartient à la médecine chinoise ultérieure, non au *Lingshu* 8. Elle peut être utile, mais elle doit porter sa propre date.
 
@@ -10883,7 +10890,7 @@ Cette première phase peut arriver avec un « boum » indubitable – vif, f
 
 #### Phase 2 : la Grande Désynchronisation (quand la saveur devance la vue)
 
-Juste après cette ouverture exaltante vient une période de friction que beaucoup de pratiquants interprètent mal. Dans le Tome II, je l’ai appelée **la Grande [Désynchronisation](https://atr-passerby.com/step-1-two-logics/)** : l’expérience directe est devenue non-substantialiste, mais le cadre conceptuel hérité reste obstinément substantialiste.
+Juste après cette ouverture exaltante vient une période de friction que beaucoup de pratiquants interprètent mal. Dans le Tome II, je l’ai appelée **la Grande Désynchronisation** : l’expérience directe est devenue non-substantialiste, mais le cadre conceptuel hérité reste obstinément substantialiste.
 
 Le soi est tombé ; il est donc tentant de supposer que le travail est fini. Pourtant, l’habitude substantialiste n’a fait que migrer. L’espace se tient toujours là, sans bruit, comme un contenant indépendant ; le temps défile toujours comme un tapis roulant ; les conditions ont toujours l’air de facteurs qui existent par eux-mêmes, se rencontrent et interagissent ; le langage parle toujours d’abord en noms, puis en verbes. C’est exactement cette friction qui marque la transition entre la Phase Cinq et la Phase Six sur ma carte.
 
@@ -10897,7 +10904,7 @@ Cette phase n’est ni une erreur ni un recul. La friction cognitive est la pres
 
 #### Phase 3 : synchronisation par la désignation dépendante (le déclic du char)
 
-Le tournant qui permet de sortir de la désynchronisation vient rarement d’une absorption méditative plus profonde. Pour moi, il est venu quand le dialogue de Nāgasena sur le char – et l’analyse en sept points de Candrakīrti – a cessé d’être une habile analogie ancienne pour faire déclic comme description exacte de cet instant même.
+Le tournant qui permet de sortir de la [désynchronisation](https://atr-passerby.com/step-1-two-logics/) vient rarement d’une absorption méditative plus profonde. Pour moi, il est venu quand le dialogue de Nāgasena sur le char – et l’analyse en sept points de Candrakīrti – a cessé d’être une habile analogie ancienne pour faire déclic comme description exacte de cet instant même.
 
 Le char ne fait pas paraître l’exercice total plus intense ; il démonte l’unique présupposé persistant qui empêchait tous les fragments de s’emboîter : la croyance que les conditions existent d’abord indépendamment, pour s’assembler ensuite en un événement. Une fois que vous voyez que les roues et le char, les conditions et l’effet, la barque et le ramer, le bois de chauffage et le brûler sont **désignés ensemble**, sans qu’aucun précède les autres et sans qu’on puisse en trouver un seul de son propre côté, tout le tableau se met en place d’un coup :
 
@@ -10981,6 +10988,7 @@ Parce que les écrits de Dōgen touchent à la fois à la saveur vécue et à un
 - Essai complémentaire : *Valide, fonctionnel et vide : le gâteau de riz peint* : le soi nommé, le char qui fait traverser et le marcheur qui marche.
 - Essai complémentaire : *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* : le vieux cuisinier, la lune dans une goutte de rosée, l’être tout entier, les fleurs qui tombent et le côté laissé sombre.
 - Essai complémentaire : *Genjōkōan : lecture intégrale pas à pas* : le fascicule d’ouverture de Dōgen lu d’un bout à l’autre, de ses trois premières phrases à l’éventail de maître Baoche.
+- Essai complémentaire : *Maka Hannya Haramitsu : lecture intégrale pas à pas* : le fascicule de Dōgen sur le *Sūtra du Cœur* lu d’un bout à l’autre, du voir de tout le corps et de « la forme est forme » jusqu’au carillon éolien de maître Rujing.
 
 
 ---
@@ -11401,7 +11409,7 @@ C’est la quatrième raison. Les mots tout faits pour dire la saveur sont les m
 
 #### 5. « Au-delà des mots » n’est pas la réponse
 
-La solution de facilité consiste à dire que la saveur est au-delà des concepts et à en rester là. Je ne prends pas ce chemin. « Je ne confondrais pas l’incapacité à formuler une expérience avec le fait qu’elle transcende toute explication. » Quand l’explication s’arrête à « au-delà des mots », ce qui s’arrête d’ordinaire avec elle, c’est l’examen. Dans *La Grande [Désynchronisation](https://atr-passerby.com/step-1-two-logics/)*, j’ai appelé cela « une forme de contournement spirituel déguisé en sagesse ». L’ancienne vue continue alors sans bruit sous le silence.
+La solution de facilité consiste à dire que la saveur est au-delà des concepts et à en rester là. Je ne prends pas ce chemin. « Je ne confondrais pas l’incapacité à formuler une expérience avec le fait qu’elle transcende toute explication. » Quand l’explication s’arrête à « au-delà des mots », ce qui s’arrête d’ordinaire avec elle, c’est l’examen. Dans *La Grande Désynchronisation*, j’ai appelé cela « une forme de contournement spirituel déguisé en sagesse ». L’ancienne vue continue alors sans bruit sous le silence.
 
 Le silence n’est donc pas de l’humilité ici. C’est souvent l’endroit où survit un fondement caché : une conscience qui est tout, une présence derrière tout cela, un champ dans lequel les choses flottent.
 
@@ -11620,6 +11628,7 @@ Quelques façons de regarder par vous-même. Aucune n’a besoin de Dōgen.
 - *Valide, fonctionnel et vide : le gâteau de riz peint* : le soi nommé, le char qui transporte et le marcheur qui marche : valides, fonctionnels et vides, tout à la fois.
 - *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* : le vieux cuisinier, la lune dans une goutte de rosée, l’être tout entier, les fleurs qui tombent et le côté laissé dans l’ombre : cinq images de Dōgen, lues à travers l’exercice total.
 - *Genjōkōan : lecture intégrale pas à pas* : le fascicule d’ouverture de Dōgen lu d’un bout à l’autre, de ses trois premières phrases à l’éventail de maître Baoche.
+- *Maka Hannya Haramitsu : lecture intégrale pas à pas* : le fascicule de Dōgen sur le *Sūtra du Cœur* lu d’un bout à l’autre, du voir de tout le corps et de « la forme est forme » jusqu’au carillon éolien de maître Rujing.
 
 ### Sources
 
@@ -11956,6 +11965,7 @@ C’est cela, le gâteau de riz peint. Pas l’image d’un gâteau, en attendan
 - [*Plus rien à nier*](https://atr-passerby.com/nothing-left-to-negate/)
 - *Si ce n’est maintenant, quand ? Cinq images nouvelles de l’exercice total de Dōgen* : le vieux cuisinier, la lune dans une goutte de rosée, l’être tout entier, les fleurs qui tombent et le côté laissé dans l’ombre – cinq images de Dōgen, lues à travers l’exercice total.
 - *Genjōkōan : lecture intégrale pas à pas* : le fascicule d’ouverture de Dōgen lu d’un bout à l’autre, de ses trois premières phrases à l’éventail de maître Baoche.
+- *Maka Hannya Haramitsu : lecture intégrale pas à pas* : le fascicule de Dōgen sur le *Sūtra du Cœur* lu d’un bout à l’autre, du voir de tout le corps et de « la forme est forme » jusqu’au carillon éolien de maître Rujing.
 
 ### Sources
 
@@ -11975,7 +11985,7 @@ C’est cela, le gâteau de riz peint. Pas l’image d’un gâteau, en attendan
 - Mark Siderits et Shōryū Katsura, *Nāgārjuna’s Middle Way* (Wisdom, 2013), p. 277–278.
 - Tsongkhapa, *The Great Treatise on the Stages of the Path to Enlightenment*, vol. 3, trad. angl. Lamrim Chenmo Translation Committee (Snow Lion, 2002) : p. 130, 143–144, 178, 283–287. Le *Madhyamakāvatāra* 6.158, les *Paroles claires* et le *Commentaire des Quatre Cents Stances* de Candrakīrti sont cités tels que Tsongkhapa les y donne.
 - Richard Hayes, « Madhyamaka », *Stanford Encyclopedia of Philosophy* : https://plato.stanford.edu/entries/madhyamaka/
-- Sonam Thakchoe, « The Theory of [Two Truths](https://atr-passerby.com/step-4-the-two-truths/) in India », *Stanford Encyclopedia of Philosophy* : https://plato.stanford.edu/entries/twotruths-india/
+- Sonam Thakchoe, « The Theory of Two Truths in India », *Stanford Encyclopedia of Philosophy* : https://plato.stanford.edu/entries/twotruths-india/
 - Noa Ronkin, « Abhidharma », *Stanford Encyclopedia of Philosophy* : https://plato.stanford.edu/entries/abhidharma/
 
 **La science**
@@ -12290,6 +12300,7 @@ Voici quatre courtes contemplations que vous pouvez essayer dans des moments ord
 - *Yogācāra et nature de bouddha* : reconnue plutôt que mise au jour, et ma position sur la nature de bouddha et les débats tibétains.
 - *Qu’est-ce exactement que la « désignation » ?* : ce que signifie « désigné ensemble » et les cinq façons dont on l’entend de travers.
 - *Genjōkōan : lecture intégrale pas à pas* : le fascicule d’ouverture de Dōgen lu d’un bout à l’autre, de ses trois premières phrases à l’éventail de maître Baoche.
+- *Maka Hannya Haramitsu : lecture intégrale pas à pas* : le fascicule de Dōgen sur le *Sūtra du Cœur* lu d’un bout à l’autre, du voir de tout le corps et de « la forme est forme » jusqu’au carillon éolien de maître Rujing.
 - *Une saveur égale* : comment les premières saveurs, vives, mûrissent en une saveur ordinaire et équilibrée, sans fracas.
 - [*La Vue du Canon*](https://atr-passerby.com/the-canon-view/) : la vue complète sans substrat, en points simples.
 
@@ -12634,9 +12645,273 @@ Prenez du recul et lisez le *Genjōkōan* de la première à la dernière ligne 
 
 #### Lectures associées sur atr-passerby.com
 
-- **Essais de la section Dōgen :** *Eihei Dōgen et l’exercice total : introduction* · *L’Exercice total chez Dōgen : la saveur d’un pas* · *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* · *Valide, fonctionnel et vide : le gâteau de riz peint*.
+- **Essais de la section Dōgen :** *Eihei Dōgen et l’exercice total : introduction* · *L’Exercice total chez Dōgen : la saveur d’un pas* · *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* · *Valide, fonctionnel et vide : le gâteau de riz peint* · *Maka Hannya Haramitsu : lecture intégrale pas à pas*.
 - ***L’Apparition dépendante* (section 2) :** *Complet, et dépendant* · *La rive et la barque* · *Bois de chauffage et cendre* · *Le poisson et l’oiseau* · *Exercice total : Huayan*.
 - **Livres et Explorations :** *La Transition d’anatta à la vacuité* ([*La saveur de l’exercice total*](https://atr-passerby.com/anatta-to-emptiness-the-taste-of-total-exertion/)) · *Clarté lumineuse : ce qui manque à la MMK* · *Un monde sans substrat* ([*Chapitre 12 : dissolution des mondes interne et externe*](https://atr-passerby.com/substrateless-world-12-dissolution-of-internal-vs-external/)).
+
+
+---
+
+*Explorations · Thème 6 · Dōgen*
+
+## Maka Hannya Haramitsu : lecture intégrale pas à pas
+
+Lire d’un bout à l’autre le fascicule d’Eihei Dōgen sur le *Sūtra du Cœur* – du voir de tout le corps et de « la forme est forme, la vacuité est elle-même vacuité » jusqu’à la désignation provisoire, l’espace vide et le carillon éolien de maître Rujing.
+
+*Toutes les vues et toute la compréhension exposées ici me sont propres, issues de ma pratique et de ma contemplation. Je ne représente aucune tradition, aucune école ni aucun maître. Là où je rapporte ce que soutient une tradition, je m’efforce d’en rendre compte fidèlement ; là où je m’en écarte, je le dis.*
+
+Présenté à son assemblée durant la retraite d’été de 1233 au Kannon Dōriin (devenu plus tard le Kōshō-ji), juste au sud de Kyoto, *Maka Hannya Haramitsu* est le plus ancien fascicule daté des éditions traditionnelles du *Shōbōgenzō*, et figure en numéro 2, juste à côté de *Genjōkōan*. Il est même plus court que *Genjōkōan* – seulement trois ou quatre pages en anglais – et, chose inhabituelle chez Dōgen, il ne cite absolument aucun récit de kōan du Chan chinois. Hormis un poème de quatre vers de son maître Tiantong Rujing sur un carillon éolien, le fascicule entier travaille directement à partir du *Sūtra du Cœur* et de trois passages du *Mahāprajñāpāramitā Sūtra* de Xuanzang, en six cents fascicules.
+
+#### Ce que signifie le titre
+
+*Maka Hannya Haramitsu* (摩訶般若波羅蜜) est la translittération japonaise du sanskrit *Mahā-prajñā-pāramitā* : **Grande Perfection de la sagesse** – littéralement les premiers mots du titre complet du *Sūtra du Cœur*.
+
+La plupart des gens abordent le mot *prajñā* comme une faculté mentale éthérée : une vision pénétrante aiguë et abstraite, nichée dans la tête d’un méditant, qui, à bonne distance, perce le monde à jour. Dōgen refuse cette image dès la toute première phrase. Tout au long du fascicule, il sort la *prajñāpāramitā* du crâne et de la philosophie abstraite pour la montrer comme un **fonctionnement du corps tout entier** – marcher, se tenir debout, s’asseoir, s’allonger, s’incliner, étudier et rencontrer tout vent qui souffle du nord, du sud, de l’est ou de l’ouest.
+
+**Le point d’ancrage de ma lecture.** Comme dans ma lecture pas à pas de *Genjōkōan* et dans mes autres essais consacrés à Dōgen sur atr-passerby.com, je lis *Maka Hannya Haramitsu* à travers un sens tout simple de l’exercice total (*gūjin* / *zenki*) et de la désignation dépendante : **chaque événement se dépense entièrement. Rien n’est retenu derrière lui. Rien d’extérieur n’est nécessaire pour le compléter. Rien n’en est reporté au suivant. Et aucun cosmos n’est enfermé en lui.** Ce qui apparaît est complet *en tant que* ses conditions, fonctionnant validement tout en étant vide d’existence propre (*svabhāva*), reconnu plutôt que mis au jour.
+
+#### Plan de *Maka Hannya Haramitsu* (sept sections dans l’ordre)
+
+| Sect. | Passages couverts | Point essentiel (tel que je le lis) |
+| --- | --- | --- |
+| 1 | Voir de tout le corps ; *« La forme est forme ; la vacuité est elle-même vacuité »* ; pièces de *prajñā* ; pourquoi *« pas d’œil »* et *« l’œil est prajñā »* n’entrent pas en conflit | La *prajñā* n’est pas un intellect détaché ; la non-dualité garde les distinctions nettes et opère à travers les postures et les sens du quotidien. |
+| 2 | La pensée silencieuse du bhikṣu : *« bien qu’il n’y ait aucun dharma qui surgisse ou cesse, cela peut néanmoins être postulé »* (*sesetsu katoku*) | Vide ne signifie jamais invalide : les préceptes, la concentration, la sagesse et l’aide aux êtres tiennent validement en tant que désignation dépendante (*prajñapti*). |
+| 3 | Indra et Subhūti : étudier et protéger la *prajñā* comme l’espace vide | Aucune poignée pour saisir, aucun coffre-fort où enfermer la vision pénétrante ; recevoir, étudier et vivre la *prajñā* sont sa seule protection. |
+| 4 | Le poème du carillon éolien de Tiantong Rujing (*« Di dingdong liao di dingdong »*) | Réponse du corps tout entier aux conditions qui se présentent, quelles qu’elles soient, sans locuteur caché qui décide derrière le tintement. |
+| 5 | Śākyamuni à Śāriputra : la *prajñāpāramitā* est le Bouddha ; l’assister et le servir | Rencontrer un bouddha signifie questionner, examiner et servir ce qui apparaît ici même – et non chercher une substance sacrée à part des dharmas. |
+| 6 | À côté de *Genjōkōan* : les trois mêmes étapes, et le même vent | Les deux fascicules de 1233 accomplissent deux fois le même geste : *il y a*, *il n’y a pas*, et de nouveau *il y a* en tant que désignation ; un éventail et un carillon éolien. |
+| 7 | Tout l’arc d’un coup d’œil, et quatre garde-fous | Synthèse et quatre vérifications pour éviter de brouiller la forme, d’écarter la convention, de réifier l’espace ou d’inventer une substance de sagesse cachée. |
+
+### 1. Le voir de tout le corps, *« la forme est forme »* et les pièces de *prajñā*
+
+#### Le passage
+
+Sauf mention contraire, toutes les citations en retrait sont établies d’après la traduction anglaise du Soto Zen Text Project (*Treasury of the True Dharma Eye: Dōgen’s Shōbōgenzō*, volume I, Sōtōshū Shūmuchō, 2023). Dōgen commence par citer la première ligne du *Sūtra du Cœur* – et y glisse une expression décisive au beau milieu :
+
+> « Lorsque le bodhisattva Avalokiteśvara pratiquait la profonde prajñā-pāramitā », c’était son corps tout entier qui « percevait que les cinq agrégats sont tous vides ». Les cinq agrégats sont la forme, la sensation, la perception, les formations et la conscience ; ils sont la prajñā en cinq pièces. « Percevoir » est prajñā. Lorsque l’exposé de ce point essentiel apparaît, il est dit : « la forme est elle-même vacuité ; la vacuité est elle-même forme ». La forme est forme ; la vacuité est elle-même vacuité. Ce sont les cent herbes ; ce sont les myriades de formes.
+>
+> Douze pièces de prajñā-pāramitā – ce sont les douze entrées. De plus, il y a la prajñā en dix-huit pièces : l’œil, l’oreille, le nez, la langue, le corps et l’esprit ; la forme, le son, l’odeur, la saveur, le toucher et le dharma ; les consciences du voir, de l’entendre, du sentir, du goûter, du toucher et du connaître. De plus, il y a la prajñā en quatre pièces : la souffrance, son surgissement, sa cessation et la voie. De plus, il y a la prajñā en six pièces : le don, la moralité, la patience, la vigueur, la méditation et la prajñā. De plus, la prajñā en une pièce a été réalisée dans le présent : c’est anuttara-samyak-saṃbodhi. De plus, il y a trois pièces de prajñā-pāramitā : le passé, le présent et le futur. De plus, il y a six pièces de prajñā : la terre, l’eau, le feu, le vent, l’espace et la conscience. De plus, la prajñā en quatre pièces est la marche, la station debout, l’assise et la position allongée accomplies dans la vie quotidienne.
+
+#### Un mot qui change le *Sūtra du Cœur* : *konjin* (« corps tout entier »)
+
+Dans le *Sūtra du Cœur* lui-même, la phrase d’ouverture dit simplement que, lorsqu’Avalokiteśvara pratiquait la profonde *prajñāpāramitā*, il a perçu que les cinq agrégats sont tous vides. Lue passivement, cette phrase évoque facilement une image dualiste familière : un observateur limpide assis derrière les yeux, qui passe en revue les cinq agrégats comme des objets sur une table et archive le verdict *« vide »*.
+
+Dōgen bloque cette scission d’un seul coup en insérant **corps tout entier** (*konjin*, 渾身). Voir que les cinq agrégats sont vides n’est pas le fait d’un intellect détaché qui inspecte un corps et un esprit séparés ; c’est le corps-et-esprit tout entier qui fonctionne proprement. Il ajoute ensuite : **les cinq agrégats eux-mêmes sont la *prajñā* en cinq pièces**, et **« percevoir » est *prajñā***. Il n’y a aucun spectateur séparé qui se tienne en dehors de la forme, de la sensation, de la perception, des formations et de la conscience pour certifier leur vacuité.
+
+#### *« La forme est forme ; la vacuité est elle-même vacuité »*
+
+Juste après avoir cité *« la forme est elle-même vacuité ; la vacuité est elle-même forme »*, Dōgen écrit deux phrases qui, telles que je les lis, prémunissent le *Sūtra du Cœur* tout entier contre sa déformation moderne la plus courante :
+
+> La forme est forme ; la vacuité est elle-même vacuité. Ce sont les cent herbes ; ce sont les myriades de formes.
+
+Pourquoi ajouter *« la forme est forme ; la vacuité est elle-même vacuité »* (*shiki ze shiki nari, kū soku kū nari*, 色是色なり、空即空なり) ? Parce que les gens entendent *« la forme est vacuité, la vacuité est forme »* et font tout fondre, l’air de rien, dans une soupe brumeuse – comme si une tasse de thé, une douleur aiguë, un son et un brin d’herbe se dissolvaient tous dans un seul vide métaphysique flou.
+
+Dōgen refuse ce flou. Dire que la forme est vide d’existence propre ne la transforme jamais en fantôme et ne fait jamais se fondre le son dans la couleur. La forme se tient avec vivacité et de façon distincte comme **forme** – chaque occasion demeurant nettement dans sa propre position de dharma, tout comme le bois de chauffage demeure bois de chauffage et la cendre demeure cendre dans *Genjōkōan*. Et la **vacuité** se tient nettement comme vacuité – simplement l’absence d’existence propre (*svabhāva*), jamais une substance rivale ni une brume lumineuse qui se cache derrière les choses. Ensemble, sans seconde couche derrière elles, ce sont simplement *« les cent herbes ; les myriades de formes »* (*hyakusō, banzō*) – des choses ordinaires qui apparaissent clairement juste devant vous.
+
+#### Compter la *prajñā* comme des feuilles de papier
+
+Ensuite, regardez ce que Dōgen fait de la célèbre cascade de négations du *Sūtra du Cœur* (*pas d’œil, pas d’oreille… pas de souffrance, pas de voie…*). Il transforme chaque liste bouddhique classique en **pièces de *prajñā*** – en employant le compteur japonais familier *mai* (枚), le compteur ordinaire des objets plats comme les feuilles de papier, les assiettes ou les tuiles :
+
+- cinq agrégats (*gomai*), douze bases sensorielles (*jūni mai*), dix-huit constituants de la cognition (*jūhachi mai*) ;
+- les quatre nobles vérités (*shimai*) et les **six pāramitās** – don, moralité, patience, vigueur, méditation et sagesse (*rokumai*) ;
+- une seule pièce réalisée à l’instant même (*anuttara-samyak-saṃbodhi*), trois temps (passé, présent, futur), six éléments (terre, eau, feu, vent, espace, conscience) ;
+- et enfin **quatre pièces accomplies dans la vie quotidienne** : marcher, se tenir debout, s’asseoir et s’allonger (*gyōjūzaga*, 行住坐臥).
+
+Remarquez le garde-fou dont nous avons besoin ici même. Appeler la terre, l’eau, les yeux, les oreilles et la marche des *« pièces de prajñā »* n’est **pas** du panthéisme, et cela ne signifie **pas** qu’une essence de sagesse invisible soit étalée dans le sol et les pas comme de la confiture dans une pâtisserie. Tel que je le lis, Dōgen coupe court à l’habitude de chercher la *prajñā* ailleurs – dans un état méditatif particulier, dans un Témoin silencieux d’arrière-plan ou dans un domaine transcendant au-delà des sens. Si l’on ne trouve pas la sagesse directement dans le voir, l’entendre, la conduite éthique, le passé et le présent, et la marche à travers la pièce, on ne la trouvera nulle part.
+
+#### Le sūtra dit *« pas d’œil »* ; Dōgen dit que l’œil est *prajñā*
+
+Un lecteur attentif s’arrêtera ici. Le *Sūtra du Cœur* parcourt ces mêmes listes et dit **non** à chacun de leurs éléments : pas de forme, pas d’œil, pas d’oreille, pas de souffrance, pas de voie, pas de sagesse, pas d’obtention. Dōgen parcourt les mêmes listes et dit que chacun **est** *prajñā*. À cet endroit, il ne cite jamais les lignes du « non ». Corrige-t-il le sūtra ?
+
+Tel que je le lis, non. Les deux visent **deux erreurs différentes**, et ils disent une seule chose.
+
+- **Le « non » du sūtra retire l’existence propre.** Cherchez un œil qui soit un œil de son propre côté, à part de la lumière, de la forme, de l’attention et du nom « œil », et vous n’en trouverez aucun. C’est tout ce que dit « pas d’œil ». Cela ne dit pas que le voir s’arrête.
+- **Le « est *prajñā* » de Dōgen bloque l’erreur suivante.** Après avoir entendu « pas d’œil », le mental cherche la sagesse ailleurs : au-dessus des sens, derrière eux, ou dans un état où ils sont éteints. Dōgen ferme cette porte. L’œil introuvable de son propre côté est ce voir même, et il n’y a aucun autre endroit où la *prajñā* soit gardée.
+
+Pourquoi est-ce une seule chose et non deux ? Parce que ce qui n’a pas d’existence propre est exactement ce qui peut fonctionner. Comme je l’ai formulé dans [*Un monde sans substrat*, chapitre 14](https://atr-passerby.com/substrateless-world-14-the-role-of-function-in-conventional/) : « Ce qui tient sa nature de son propre côté ne peut ni répondre, ni se combiner, ni changer, et ne peut donc rien faire. » Un œil doté de sa propre nature fixe ne pourrait absolument pas rencontrer la lumière ni la forme. Ainsi, « pas d’œil » n’est pas une perte que Dōgen viendrait ensuite compenser. L’œil qui voit **est** l’œil de « pas d’œil ».
+
+Dōgen le dit lui-même, à deux endroits plus loin. Dans la section 2, il énumère toute la voie qui « peut être postulée » puis ajoute : *« C’est ce qu’on appelle “il n’y a pas”. »* Ce qui est désigné et ce que nomme « il n’y a pas » sont les mêmes dharmas. Et dans la section 5, il dit que la *prajñāpāramitā*, ce sont les dharmas, puis cite la propre ligne du sūtra à leur sujet : *« marqués par la vacuité ; ils ne surgissent ni ne cessent »*.
+
+Un détail de plus. La liste du sūtra se termine par *« pas de sagesse, pas d’obtention »*. Dōgen compte la *prajñā* elle-même comme l’une des six pièces, et l’éveil comme *« la prajñā en une pièce »*. La sagesse n’est donc pas gardée à l’écart comme la seule chose qui se tiendrait hors du décompte. Elle est comptée avec le reste, aussi vide et aussi praticable que la marche.
+
+Deux garde-fous. Il ne s’agit **pas** pour Dōgen de transformer de nouveau la vacuité du sūtra en choses. Et il ne s’agit **pas** d’affirmer que l’œil est secrètement fait de sagesse. C’est un seul fait dit de deux côtés : introuvable de son propre côté et, pour cette raison même, il voit.
+
+### 2. La pensée silencieuse du bhikṣu : *« cela peut néanmoins être postulé »* (*sesetsu katoku*)
+
+#### Le passage
+
+Dōgen se tourne maintenant vers la première de trois citations tirées du *Mahāprajñāpāramitā Sūtra* de Xuanzang, immédiatement suivie de son propre commentaire, bref et dense :
+
+> Il y avait dans l’assemblée du Tathāgata Śākyamuni un bhikṣu qui pensa en lui-même : « Je devrais honorer la très profonde prajñā-pāramitā et lui rendre hommage. Bien qu’en elle il n’y ait pas de dharmas qui surgissent ou cessent, on peut néanmoins postuler qu’il y a l’agrégat de la moralité, l’agrégat de la concentration, l’agrégat de la sagesse, l’agrégat de la libération et l’agrégat de la connaissance de la libération. De plus, on peut postuler qu’il y a le fruit de celui qui est entré dans le courant, le fruit de celui qui ne revient qu’une fois, le fruit de celui qui ne revient plus et le fruit de l’arhat. De plus, on peut postuler qu’il y a la bodhi de l’éveillé solitaire ; et de plus, on peut postuler qu’il y a la bodhi insurpassable et parfaite. De plus, on peut postuler qu’il y a les trésors du bouddha, du dharma et du saṃgha. De plus, on peut postuler qu’il y a la mise en mouvement de la roue du merveilleux dharma et la délivrance des êtres sensibles. »
+>
+> Le Bouddha, connaissant ses pensées, s’adressa au bhikṣu en ces termes : « C’est bien ainsi, c’est bien ainsi. La très profonde prajñā-pāramitā est subtile et merveilleuse, difficile à sonder. »
+
+Dōgen commente :
+
+> Là où le bhikṣu pense ici en lui-même à honorer les dharmas et à leur rendre hommage, la prajñā de « bien qu’il n’y ait ni surgissement ni cessation » – c’est cela « honorer et rendre hommage ». Au moment même où il honore et rend hommage, la prajñā de « cela peut être postulé » se réalise – c’est-à-dire la « moralité », la « concentration » et la « sagesse », jusqu’à « la délivrance des êtres sensibles ». C’est ce qu’on appelle « il n’y a pas ». De cette manière, la « postulation » « il n’y a pas » « peut être ». C’est cela « la prajñā-pāramitā », « très profonde », « subtile et merveilleuse, difficile à sonder ».
+
+#### La désignation dépendante (*prajñapti* / *sesetsu*) au cœur du Zen
+
+Pour quiconque lit Dōgen aux côtés de Nāgārjuna, c’est le passage qui compte le plus dans le fascicule.
+
+Regardez de près le composé chinois traduit ici par *« peut être postulé »* : **施設可得 (*sesetsu katoku*)**. Dans les traductions bouddhiques chinoises, *sesetsu* (施設) est le rendu habituel de Xuanzang pour le sanskrit ***prajñapti*** – **désignation conventionnelle, acte de poser en dépendance**.
+
+Écoutez ce que voit le moine du sūtra – et ce que Śākyamuni confirme aussitôt par *« C’est bien ainsi, c’est bien ainsi »* :
+
+1. **Ni surgissement ni cessation dotés d’une existence propre :** Dans la profonde *prajñāpāramitā*, on ne trouve aucun dharma qui surgisse de son propre côté ni qui cesse de son propre côté.
+2. **Pourtant, la voie tout entière tient validement comme désignation :** Parce que rien n’a de noyau fixe et figé, la moralité, la concentration, la sagesse, la libération, les stades de l’éveil, les Trois Trésors, l’enseignement du Dharma et l’aide aux êtres sensibles sont tous **validement désignés et opérants** (*sesetsu katoku*).
+
+Tel que je le lis, ce passage dit la même chose que le pivot de Nāgārjuna dans *Mūlamadhyamakakārikā* 24.14 et 24.18 (développé dans [*La Voie du Milieu de Nāgārjuna, chapitre 24*](https://atr-passerby.com/nagarjuna-24-examination-of-the-four-noble-truths/), *Qu’est-ce exactement que la « désignation » ?*, *Ce que signifie « conventionnel »* et *Valide, fonctionnel et vide : le gâteau de riz peint*) : **pour qui la vacuité est possible, tout est possible.** La vacuité n’annule ni l’éthique, ni la méditation, ni l’éveil, ni la compassion – la vacuité est la raison même pour laquelle aucun d’eux n’est figé et clos, et pour laquelle tous peuvent fonctionner.
+
+Observez maintenant le tour malicieux, si caractéristique de Dōgen, dans son commentaire. Dans le sūtra, le moine s’incline devant la *prajñāpāramitā* en pensant *« il n’y a pas de dharmas qui surgissent ou cessent, et pourtant… »*. Dōgen réagence la grammaire de sorte qu’**honorer les dharmas eux-mêmes** *est* la *prajñā* du non-surgissement et de la non-cessation, et, au cœur même de ce geste concret de s’incliner, *sesetsu katoku* – la désignation conventionnelle valide – se manifeste avec netteté. Même *« il n’y a pas »* (*mu*, 無) est lui-même une désignation opérante, jamais un mur nihiliste et inerte.
+
+### 3. Indra et Subhūti : étudier et protéger la *prajñā* comme l’espace vide
+
+#### Le passage
+
+Restant dans le *Mahāprajñāpāramitā Sūtra*, Dōgen cite deux échanges consécutifs entre Indra (Śakra, seigneur des devas, également appelé Kauśika) et l’Ancien Subhūti – d’abord sur comment *étudier* la *prajñā*, puis sur comment la *protéger* :
+
+> Śakra, seigneur des devas, demanda à l’Ancien Subhūti : « Très Vertueux, si un bodhisattva-mahāsattva souhaite étudier la très profonde prajñā-pāramitā, comment doit-il l’étudier ? »
+>
+> Subhūti répondit : « Kauśika, si un bodhisattva-mahāsattva souhaite étudier la très profonde prajñā-pāramitā, il doit l’étudier comme si elle était l’espace vide. »
+
+Dōgen commente en une ligne :
+
+> Ainsi, étudier la prajñā, c’est l’espace vide ; l’espace vide, c’est étudier la prajñā.
+
+Vient ensuite le second échange :
+
+> Śakra, seigneur des devas, s’adressa de nouveau au Bouddha en disant : « Honoré du Monde, si des hommes et des femmes de bien reçoivent et gardent, lisent et récitent la très profonde prajñā-pāramitā exposée ici, y réfléchissent correctement et la prêchent pour le bien d’autrui, de quelle manière dois-je la protéger ? Je supplie l’Honoré du Monde d’étendre sa compassion et de m’instruire. »
+>
+> À ce moment-là, l’Ancien Subhūti dit à Śakra, seigneur des devas : « Kauśika, voyez-vous un quelconque dharma qui doive être protégé ? »
+>
+> Śakra, seigneur des devas, répondit : « Non, Très Vertueux, je ne vois aucun dharma qui doive être protégé. »
+>
+> Subhūti dit : « Kauśika, si des hommes et des femmes de bien parlent ainsi, la très profonde prajñā-pāramitā sera elle-même leur protection. Si des hommes et des femmes de bien parlent ainsi, la très profonde prajñā-pāramitā ne sera jamais éloignée. Sachez ceci : quels que soient les humains ou les non-humains qui pourraient chercher l’occasion de lui nuire, ils en seront finalement incapables. Kauśika, si vous souhaitez la protéger, vous devez le faire conformément à ce qui a été dit : pour les bodhisattvas, [souhaiter protéger] la très profonde prajñā-pāramitā ne diffère pas de souhaiter protéger l’espace vide. »
+
+Dōgen ajoute deux courtes phrases :
+
+> Nous devons savoir que « recevoir et garder, lire et réciter, réfléchir correctement » sont eux-mêmes la protection de la prajñā. « Souhaiter protéger », c’est « recevoir et garder, lire et réciter », et ainsi de suite.
+
+#### Étudier sans poignée à saisir – et garder sans clôture
+
+Les deux échanges visent le même réflexe subtil : traiter la sagesse comme un objet précieux et fragile qu’il faut saisir, enfermer dans un coffre-fort et défendre de l’extérieur.
+
+- **Étudier comme l’espace vide.** Essayez d’attraper une poignée d’espace vide et de la mettre dans votre poche. Vous ne le pouvez pas – et pourtant, l’espace est totalement ouvert à chaque mouvement. Étudier la *prajñā* comme l’espace ne signifie **pas** décrocher, fixer le plafond le regard vide ni imaginer la conscience comme un immense contenant invisible qui renferme le monde. Cela signifie étudier sans transformer la vision pénétrante en insigne fixe, en dogme rigide ou en état auquel vous vous accrochez. Dès l’instant où vous épinglez la vacuité comme *« cette chose que je comprends maintenant »*, vous n’étudiez plus comme l’espace.
+- **Protéger en pratiquant, non en bâtissant des murs.** Indra pose une question naturelle et pleine de bonne volonté : *« Comment garder ce précieux Dharma ? »* Subhūti lui répond par une question à son tour : *« Voyez-vous un quelconque dharma qui doive être protégé ? »* Vous ne pouvez pas entourer l’espace vide de fil barbelé, et personne ne peut poignarder l’espace vide avec un couteau. Lorsque des gens se disputent âprement pour défendre « leur » version de la non-dualité, ou s’accrochent avec anxiété à un état méditatif paisible pour l’empêcher de leur échapper, ils ont déjà transformé la *prajñā* en un vase fragile.
+
+Voyez comment Dōgen ancre aussitôt la réponse radicale de Subhūti dans la conduite ordinaire : **recevoir, garder, lire, réciter et réfléchir clairement (*nyori shiyui*, 如理思惟) *sont* la protection de la *prajñā*.** Tout comme maître Baoche prenant son éventail à la fin du *Genjōkōan*, la non-saisie ne signifie jamais abandonner l’étude ni la pratique. Une réflexion claire et une vie constante sont la manière dont le Dharma demeure vivant et intact.
+
+### 4. Le carillon éolien de Tiantong Rujing : *« Di dingdong liao di dingdong »*
+
+#### Le passage
+
+Ici, Dōgen introduit l’unique citation Chan de tout le fascicule – une stance de quatre vers sur un carillon éolien de temple (*Fengling song*, 風鈴頌), composée par son maître chinois récemment décédé, Tiantong Rujing (1163–1228) :
+
+> Mon ancien maître, le Vieux Bouddha, a dit :
+>
+> *Son corps tout entier, comme une bouche, suspendu dans l’espace vide,*  
+> *Sans demander si les vents viennent du nord, du sud, de l’est ou de l’ouest,*  
+> *Également, pour eux, il parle de prajñā :*  
+> *Di dingdong liao di dingdong.*
+
+Dōgen répond en étendant le mot de Rujing, **« tout entier »** (*kon*, 渾), à chaque terme du poème :
+
+> C’est le « parler de prajñā » des bouddhas et des ancêtres, successeur après successeur. C’est la prajñā du « corps tout entier » ; c’est la prajñā de l’« autre » tout entier ; c’est la prajñā du soi tout entier ; c’est la prajñā du « nord, sud, est ou ouest » tout entier.
+
+#### L’exercice total comme carillon éolien
+
+Ce petit poème est l’une des images les plus claires de l’exercice total dans tout le Zen.
+
+Suspendez une cloche de bronze sous l’avant-toit d’un temple. Elle n’a aucun régisseur en coulisses, assis à l’intérieur du battant, qui consulte d’abord la météo : *« Une brise chaude venue du sud – je vais sonner magnifiquement ! Un coup de vent mordant venu du nord – je refuse de parler ! »* Quel que soit le vent qui arrive, il rencontre directement la cloche suspendue, et le corps tout entier de la cloche résonne *di dingdong*. Aucun locuteur ne se tient derrière la bouche, et rien n’est gardé en réserve.
+
+Cela fait écho à la première phrase du fascicule – *le « corps tout entier » (*konjin*) percevant que les cinq agrégats sont tous vides* – et se relie directement aux passages sur la marche, la respiration et le stylo qui écrit tout seul que j’ai explorés dans *L’Exercice total chez Dōgen : la saveur d’un pas*. Lorsque l’observateur en trop s’écarte du chemin, le son, le vent, le bronze suspendu et la réponse surgissent ensemble comme un seul événement dépendant complet.
+
+#### Deux garde-fous à côté du carillon éolien
+
+1. **Pas d’indifférence passive.** *« Sans demander si les vents viennent du nord, du sud, de l’est ou de l’ouest »* ne signifie **pas** que vous perdiez le discernement éthique ni que vous cessiez de vous soucier de savoir si une situation aide les gens ou leur nuit. Cela signifie que vous rencontrez tout ce qui arrive – bienvenu ou malvenu – sans la souffrance supplémentaire qui consiste à vous tenir en dehors des conditions et à exiger que la vie obéisse à un soi doté d’une existence propre avant de vous y engager.
+2. **Pas de panpsychisme cosmique.** Lorsque Dōgen écrit *« la prajñā du corps tout entier… de l’autre tout entier… du soi tout entier… du nord, sud, est ou ouest tout entier »*, il ne prétend pas que les carillons de bronze aient des âmes cachées ni qu’un gigantesque Esprit cosmique parle à travers chaque brise. Il dissout la frontière présumée entre un « soi sage à l’intérieur » et des « objets muets à l’extérieur » : le soi, l’autre, le vent et la direction ont tous surgi ensemble en dépendance, sans plancher en dessous et sans cosmos fourré à l’intérieur de la cloche.
+
+### 5. Śākyamuni à Śāriputra : la *prajñā*, le Bouddha et le service de ce qui apparaît
+
+#### Le passage
+
+Dōgen conclut par un troisième passage du *Mahāprajñāpāramitā Sūtra*, dans lequel Śākyamuni s’adresse directement à Śāriputra :
+
+> Le Bouddha Śākyamuni dit : « Śariputra, ces êtres sensibles devraient faire des offrandes à cette prajñā-pāramitā, l’honorer et lui rendre hommage comme si un bouddha y demeurait. Lorsqu’ils réfléchissent à la prajñā-pāramitā, ils devraient le faire comme s’ils faisaient des offrandes à un bouddha, un bhagavat, l’honoraient et lui rendaient hommage. Quelle en est la raison ? La prajñā-pāramitā n’est pas différente d’un bouddha, un bhagavat ; un bouddha, un bhagavat, n’est pas différent de la prajñā-pāramitā. La prajñā-pāramitā est identique à un bouddha, un bhagavat ; un bouddha, un bhagavat, est identique à la prajñā-pāramitā. Pourquoi en est-il ainsi ? Parce que, Śariputra, tous les tathāgatas, les dignes d’offrandes, les parfaitement éveillés apparaissent en raison de la prajñā-pāramitā. Parce que, Śariputra, tous les bodhisattvas-mahāsattvas, les pratyeka-buddhas, les arhats, ceux qui ne reviennent plus, ceux qui ne reviennent qu’une fois et ceux qui sont entrés dans le courant apparaissent en raison de la prajñā-pāramitā. Parce que, Śariputra, la voie des dix actes vertueux, les quatre contemplations tranquilles, les quatre concentrations sans forme et les cinq pouvoirs spirituels, dans tous les mondes, apparaissent en raison de la prajñā-pāramitā. »
+
+Et Dōgen mène tout le fascicule à son terme en quelques courtes lignes :
+
+> Ainsi, un bouddha, un bhagavat, est la prajñā-pāramitā. La prajñā-pāramitā est les dharmas. « Ces dharmas sont marqués par la vacuité ; ils ne surgissent ni ne cessent ; ils ne sont ni souillés ni purs ; ils n’augmentent ni ne diminuent. » Lorsque cette prajñā-pāramitā apparaît, un bouddha, un bhagavat, apparaît. Nous devrions le questionner ; nous devrions étudier avec lui. « Faire des offrandes, rendre hommage et honorer », c’est assister et servir le bouddha, le bhagavat. Assister et servir est un bouddha, un bhagavat.
+
+#### Refermer le cercle : de l’autel à la conduite quotidienne
+
+Regardez la chaîne à quatre maillons que Dōgen emboîte d’un coup dans le paragraphe final :
+
+1. **Un bouddha, un bhagavat, *est* la *prajñāpāramitā*.** (Non pas une divinité lointaine assise dans un paradis, ni un propriétaire séparé possédant la sagesse comme un attribut personnel.)
+2. **La *prajñāpāramitā* *est* les dharmas eux-mêmes** – ce qui nous ramène tout droit aux cinq agrégats, aux sens, aux éléments et aux quatre postures quotidiennes de la section 1.
+3. **Et ces dharmas mêmes, c’est la phrase du *Sūtra du Cœur* :** *« marqués par la vacuité ; ils ne surgissent ni ne cessent ; ils ne sont ni souillés ni purs ; ils n’augmentent ni ne diminuent. »* Remarquez avec quelle netteté Dōgen refuse de laisser la *prajñā* flotter au-dessus de la vie ordinaire comme une substance pure : les dharmas juste devant vous n’ont pas de nature propre, ne gagnent rien, ne perdent rien et n’ont besoin d’aucun plancher caché.
+4. **Questionner, étudier, assister et servir.** *« Nous devrions le questionner ; nous devrions étudier avec lui »* (*monshu subeshi, sanshu subeshi*). Et puis la dernière ligne – *« “Faire des offrandes, rendre hommage et honorer”, c’est assister et servir le bouddha, le bhagavat. Assister et servir est un bouddha, un bhagavat. »*
+
+Arrêtez-vous sur cette dernière phrase (奉覲承事の佛薄伽梵なり). Comme le note le Soto Zen Text Project, on peut la lire à la fois comme *« assister et servir est un bouddha »* et comme *« c’est être un bouddha qui assiste et sert »*. Dans les deux cas, la coupure entre une idole sacrée sur un autel et un petit adorateur agenouillé en contrebas tombe. Un engagement respectueux et clair envers ce qui se trouve juste devant vous – le questionner de près, l’étudier honnêtement, prendre soin des gens et des tâches ordinaires sans se retenir par égocentrisme – n’est pas un échauffement en vue de rencontrer un bouddha plus tard. C’est l’apparaître de la *prajñāpāramitā* à l’instant même.
+
+### 6. À côté de *Genjōkōan* : les mêmes trois étapes, et le même vent
+
+Cette section est une passerelle que j’établis moi-même. Dōgen ne renvoie pas d’un fascicule à l’autre. Mais il a écrit les deux en 1233, celui-ci pendant la retraite d’été et *Genjōkōan* à l’automne, et le *Shōbōgenzō* en 75 fascicules les place en première et en deuxième position. Lus côte à côte, ils font un même geste deux fois.
+
+#### Les mêmes trois étapes
+
+*Genjōkōan* s’ouvre ainsi (d’après la traduction anglaise révisée de Robert Aitken et Kazuaki Tanahashi, *Enlightenment Unfolds*, 2000) :
+
+> Comme toutes choses sont dharma de bouddha, il y a égarement, réalisation, pratique, naissance et mort, bouddhas et êtres sensibles. Comme les myriades de choses sont sans soi qui demeure, il n’y a ni égarement, ni réalisation, ni bouddha, ni être sensible, ni naissance ni mort. La voie du bouddha, par essence, consiste à bondir hors de l’abondance et du manque ; ainsi il y a naissance et mort, égarement et réalisation, êtres sensibles et bouddhas.
+
+Placez maintenant à côté la pensée du bhikṣu de la section 2 :
+
+|  | *Genjōkōan*, ouverture | *Maka Hannya Haramitsu*, le bhikṣu |
+| --- | --- | --- |
+| **Il y a** | *« il y a égarement, réalisation, pratique… »* | *« on peut postuler qu’il y a »* la moralité, la concentration, la sagesse, les fruits, les Trois Trésors |
+| **Il n’y a pas** | *« il n’y a ni égarement, ni réalisation, ni bouddha… »* | *« il n’y a pas de dharmas qui surgissent ou cessent »* ; Dōgen : *« C’est ce qu’on appelle “il n’y a pas”. »* |
+| **Il y a, de nouveau** | *« bondir hors de l’abondance et du manque ; ainsi il y a… »* | Dōgen : *« De cette manière, la “postulation” “il n’y a pas” “peut être”. »* |
+
+Dans *Genjōkōan*, les trois étapes sont trois phrases, l’une après l’autre, et il est facile de les entendre comme trois stades dans le temps. Ici, Dōgen les replie en un seul acte : le bhikṣu s’incline, et dans ce seul salut, « il n’y a pas » et « cela peut être postulé » sont tous deux là. C’est pourquoi je lis les deux fascicules ensemble. Celui-ci montre que la troisième étape de *Genjōkōan* n’est pas un retour aux choses après un voyage dans la vacuité. C’est la désignation : ce qui est introuvable de son propre côté, et qui fonctionne.
+
+#### Le même vent
+
+Le vent souffle à travers les deux fascicules.
+
+*Genjōkōan* s’achève sur maître Baoche en train de s’éventer. Un moine lui demande pourquoi il utilise un éventail si la nature du vent parvient partout, et Baoche continue simplement de s’éventer. *Maka Hannya Haramitsu* pivote autour du carillon éolien de Rujing, qui parle de *prajñā* à tout vent qui vient. Dans le premier, le vent est dans le geste de s’éventer. Dans le second, la *prajñā* est dans le tintement. Ni l’un ni l’autre n’a de vent, ni de sagesse, mis en réserve derrière l’acte.
+
+Et tous deux se concluent sur la conduite. *Genjōkōan* : si vous dites que vous n’avez pas besoin de vous éventer, *« vous ne comprendrez ni la permanence ni la nature du vent »*. Ce fascicule : *« recevoir et garder, lire et réciter »* sont eux-mêmes la protection, et *« assister et servir est un bouddha »*. Le garde-fou est le même dans les deux : la vacuité n’est jamais une raison de délaisser la pratique.
+
+### 7. Tout le parcours d’un coup d’œil, et quatre garde-fous
+
+Prenez du recul et lisez *Maka Hannya Haramitsu* de la première ligne à la dernière comme un seul mouvement ininterrompu :
+
+1. **Le *Sūtra du Cœur* incarné (section 1).** Voir la vacuité est un fonctionnement de tout le corps, non pas un observateur qui scrute des objets de l’extérieur. *« La forme est forme ; la vacuité est elle-même vacuité »* garde les distinctions vives tout en faisant descendre la *prajñā* dans les sens, les Six Pāramitās, les éléments, ainsi que la marche, la station debout, l’assise et la position allongée.
+2. **Désignation valide et espace insaisissable (sections 2–3).** Même si aucun dharma ne surgit ni ne cesse de son propre côté, l’éthique, la méditation, l’éveil et la compassion tiennent validement en tant que désignation dépendante (*sesetsu katoku*). Vous étudiez la *prajñā* comme l’espace, sans poignée pour la saisir, et vous la protégez simplement en la recevant, en y réfléchissant et en la vivant.
+3. **Réponse de tout le corps et service (sections 4–5).** Comme le carillon éolien de Rujing qui tinte pareillement à chaque vent sans régisseur en coulisses, la *prajñāpāramitā* apparaît à même les dharmas vides devant vous – rencontrée en questionnant, en examinant, en assistant et en servant là même où vous vous tenez.
+4. **Un même geste, deux fois (section 6).** Placé en regard, le salut du bhikṣu contient en un seul acte les trois phrases d’ouverture de *Genjōkōan*, et le carillon éolien répond à l’éventail.
+
+#### Quatre garde-fous à conserver à côté de *Maka Hannya Haramitsu*
+
+1. **La forme reste la forme ; la vacuité reste la vacuité.** La non-dualité ne fait jamais fondre les distinctions concrètes dans un brouillard gris ; la vacuité est simplement l’absence de nature propre (*svabhāva*), jamais une substance rivale.
+2. **Vide ne signifie jamais invalide.** *« Bien qu’il n’y ait pas de dharmas qui surgissent ou cessent, cela peut néanmoins être postulé »* (*sesetsu katoku*) : les préceptes, l’étude, la méditation et la compassion fonctionnent de manière valide *parce qu’*ils sont vides, jamais en dépit de cela.
+3. **Aucun coffre-fort pour garder la vacuité, et aucun espace-contenant en dessous.** Étudier et protéger la *prajñā* comme l’espace signifie pratiquer avec netteté, sans transformer la vision pénétrante en trophée fragile ni en témoin d’arrière-plan.
+4. **Aucune substance secrète de sagesse cachée dans l’herbe, le vent ou les cloches.** Appeler *prajñā* les postures quotidiennes, les éléments et les carillons éoliens signifie que la sagesse n’est jamais séparée des conditions dépendantes ordinaires – jamais qu’un Esprit cosmique caché siège derrière elles.
+
+### Sources et textes associés
+
+#### Traductions consultées
+
+- **Soto Zen Text Project**, *Mahā-prajñā-pāramitā (Maka hannya haramitsu)*, dans *Treasury of the True Dharma Eye: Dōgen’s Shōbōgenzō*, vol. I, n° 2 (Sōtōshū Shūmuchō, 2023). Toutes les citations en bloc de *Maka Hannya Haramitsu* dans cette lecture pas à pas suivent cette édition [retraduites ici de l’anglais – N.d.T.].
+- **Robert Aitken et Kazuaki Tanahashi**, *Actualizing the Fundamental Point (Genjōkōan)*, dans *Enlightenment Unfolds: The Essential Teachings of Zen Master Dōgen* (Shambhala, 2000), pour les lignes de *Genjōkōan* à la section 6.
+- **Kōshō Uchiyama** (trad. angl. Tom Wright et Shohaku Okumura), *Deepest Practice, Deepest Wisdom: Three Fascicles from Shōbōgenzō with Commentary* (Wisdom Publications, 2018).
+- **Gudo Wafu Nishijima et Chodo Cross**, *Master Dōgen’s Shōbōgenzō*, livre 1 (Numata Center for Buddhist Translation and Research, 1994).
+
+#### Textes associés sur atr-passerby.com
+
+- **Essais de la section Dōgen :** *Eihei Dōgen et l’exercice total : introduction* · *L’Exercice total chez Dōgen : la saveur d’un pas* · *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* · *Valide, fonctionnel et vide : le gâteau de riz peint* · *Genjōkōan : lecture intégrale pas à pas*.
+- **Textes associés sur le Madhyamaka et la désignation dépendante :** [*Un monde sans substrat*, chapitre 14 : *Le rôle de la fonction dans la réalité conventionnelle*](https://atr-passerby.com/substrateless-world-14-the-role-of-function-in-conventional/) · [*La Voie du Milieu de Nāgārjuna, chapitre 24 : Examen des quatre nobles vérités*](https://atr-passerby.com/nagarjuna-24-examination-of-the-four-noble-truths/) · *Qu’est-ce exactement que la « désignation » ?* · *Ce que signifie « conventionnel »* · *Les cinq logiques fondamentales de la MMK*.
 
 
 ---
@@ -12993,7 +13268,7 @@ Dans la partie 9, *Dōgen : le poisson et l’oiseau*, j’aborde son image du 
 
 ### Mots à connaître
 
-- **Position de dharma** (*hōji*) : chaque instant complet à sa propre place, avec un avant et un après, et pourtant coupé des deux. Désigné, non trouvé.
+- **Position de dharma** (*hōi*) : chaque instant complet à sa propre place, avec un avant et un après, et pourtant coupé des deux. Désigné, non trouvé.
 - **Être-temps** (*uji*) : l’être est le temps, et le temps est l’être. Aucun temps en dehors des choses, et aucune chose en dehors de son temps.
 - **Passage** (*kyōryaku*) : le passage du temps, sans rien d’extérieur qui le traverse. Le printemps passe en tant que printemps.
 - **Rien de porté :** la saveur du bois de chauffage et de la cendre. Chaque instant frais et entièrement lui-même.
@@ -13305,8 +13580,9 @@ Ce chapitre présente la vue d’ensemble. Chaque article fait un gros plan sur 
 - Le soi nommé, le char qui fait traverser, le marcheur qui marche → *Valide, fonctionnel et vide : le gâteau de riz peint* (Tome VI)
 - Cinq images de Dōgen, lues à travers l’exercice total → *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* (Tome VI)
 - Le fascicule d’ouverture de Dōgen, lu d’un bout à l’autre → *Genjōkōan : lecture intégrale pas à pas* (Tome VI)
+- Le fascicule de Dōgen sur le *Sūtra du Cœur*, lu d’un bout à l’autre → *Maka Hannya Haramitsu : lecture intégrale pas à pas* (Tome VI)
 
-Dernière mise à jour : 30 déc. 2026
+Dernière mise à jour : 1er janv. 2027
 
 Regardez le vieux dessin du canard-lapin. C’est un canard, puis un lapin. Rien sur la page ne change. Aucun effort ne chasse le canard, et pourtant le basculement ne se produit pas si vous cessez de regarder. Ce chapitre traite de ce type de changement.
 
@@ -13803,7 +14079,13 @@ Chemin faisant, j’ai poursuivi mes pratiques somatiques et méditatives, en me
 
 **Ni esprit ni matière, ni luminosité ni matérialité.** Pendant longtemps, la vue penche. Vers l’esprit : tout est conscience, les apparences sont le déploiement de l’esprit. Ou vers la matière : le corps est ce qui est solide, le cerveau vient en premier, l’expérience en est le produit. Beaucoup de pratiquants penchent du premier côté et appellent cela la réalisation ; la plupart des gens penchent du second côté sans le savoir. Puis, à ma surprise, j’ai constaté que je n’étais plus d’accord avec aucun des deux côtés. La clarté ne fait jamais défaut et sa vivacité est authentique ; je ne retire rien de ce que j’ai écrit sur la clarté lumineuse. Mais elle n’est pas plus proche de la vérité que la dureté. Toutes deux sont des formations, distinguées dans le même apparaître, et toutes deux ont une saveur légère et sans poids. Rien n’est ultime. La table soutient encore la tasse, la douleur fait encore mal, la clarté est encore claire : chacune fonctionne valablement parce que ses conditions se réunissent, non parce que quelque chose se tiendrait derrière elle pour maintenir les qualités ensemble. Mais on ne trouve aucune d’elles de son propre côté, et aucune n’est celle qui se tient sous le reste.
 
+**Ni le conceptuel ni le non-conceptuel.** Il y a un troisième penchant, et c’est celui que j’ai gardé le plus longtemps. Il consiste à considérer ce qui est sans mots comme plus proche de la vérité que la pensée : la perception brute comme la chose même, et les concepts comme une couche posée par-dessus. Mon expérience et mes visions pénétrantes antérieures penchaient dans ce sens. Alors la pratique devient soustraction, et je veux que la convention soit retirée. Mais une perception sans aucun mot n’est pas un donné. Elle dépend de ses conditions, tout comme une pensée. Toutes deux sont vides dans leur nature, et toutes deux ont une saveur légère et sans poids.
+
+Les deux ne sont donc pas une base et une surcouche. Elles sont plus fines que cela, et sans jointure. Le voir porte déjà en lui la singularisation, et le penser est lui-même un apparaître vif. Je ne peux pas les séparer d’une coupure nette. C’est pourquoi la saveur peut être égale de l’une à l’autre : la pensée et l’arbre.
+
 **Aucun porteur, aucun des huit extrêmes.** Nāgārjuna loue l’apparition dépendante comme libre des huit extrêmes : ni cessation ni surgissement, ni anéantissement ni permanence, ni venue ni départ, ni différence ni identité. Chacun a besoin d’un porteur : quelque chose qui surgisse et cesse, qui dure ou soit anéanti, qui vienne et parte, qui soit un avec quelque chose d’autre ou en soit différent. Quand aucun porteur n’est posé, les huit n’ont rien où prendre appui. Ils ne sont pas réfutés un par un sur le moment. Ils ne s’enclenchent pas.
+
+Et ce sont là les [deux vérités](https://atr-passerby.com/step-4-the-two-truths/), sans rien d’ajouté. On ne trouve aucun porteur : ultimement vide. Ce qui apparaît fonctionne toujours, et continue d’être nommé : conventionnellement désigné. Il n’y a pas à mettre l’accent sur l’une plutôt que sur l’autre.
 
 Ce qui reste n’est pas un vide inerte, ni un nouveau fondement. C’est l’apparaître lui-même, exactement comme ses conditions se réunissent, sans rien d’ajouté en dessous. C’est cela, la saveur.
 
@@ -13813,7 +14095,7 @@ C’est très difficile à exprimer. Les mots dont je dispose sont « lumineux
 
 **Lumineux.** Tout ce qui apparaît est vif et clair : le son en tant que son, la douleur en tant que douleur, la pensée en tant que pensée. Mais la clarté n’a pas de source. Ce n’est ni une lumière qui brille depuis l’arrière, ni un sujet connaissant qui recueille les choses, et elle n’est pas plus lumineuse dans la tête que dans les pieds.
 
-**Transparent et léger.** Rien n’a de densité. La table est dure, et la dureté est claire, mais il n’y a aucune épaisseur derrière elle à laquelle la dureté puisse appartenir. Les pensées apparaissent et sont transparentes, sans personne derrière elles. C’est la transparence naturelle que j’ai connue pour la première fois lors du dépouillement du corps et de l’esprit, et qui s’étend maintenant aux choses solides comme aux subtiles. C’est pourquoi tout est léger et sans poids : il n’y a rien dedans dont le poids puisse être le poids.
+**Transparent et léger.** Rien n’a de densité. La table est dure, et la dureté est claire, mais il n’y a aucune épaisseur derrière elle à laquelle la dureté puisse appartenir. Les pensées apparaissent et sont transparentes, sans personne derrière elles. C’est la transparence naturelle que j’ai connue pour la première fois lors du dépouillement du corps et de l’esprit, et qui s’étend maintenant aux choses solides comme aux subtiles. C’est pourquoi tout est léger et sans poids : il n’y a rien dedans dont le poids puisse être le poids. Et pourtant, ironiquement, il y a une saveur d’une profondeur insondable, pleine et incommensurable. Ce n’est pas quelque chose derrière ce qui apparaît. Ce qui a un porteur a un fond. Ce qui n’en a pas n’a ni fond à atteindre ni bord où s’arrêter.
 
 **Ouvert.** Il n’y a aucun centre qui rassemble les apparences, donc aucun bord à défendre. Rien n’est exclu au-dehors et rien n’est retenu au-dedans. L’ouverture est l’absence de garde défensive, non un vaste espace dans lequel les choses se tiendraient.
 
@@ -14517,7 +14799,7 @@ Ce que je rapporte ci-dessus d’autres traditions et de chercheurs est donné e
 - **Conscience auto-connaissante (*svasaṃvedana*, *rang rig*) :** l’affirmation selon laquelle le connaître est connu sans un second sujet connaissant. Je ne la pose pas, pas même à titre de convention ; je ne garde que la négation.
 - **Esprit très subtil de claire lumière :** dans le tantra gelug, le niveau le plus subtil de l’esprit, dont le continuum n’a ni commencement ni fin ; momentané, et vide.
 - **Quatre vides :** dans les tantras, les apparences blanche, rouge et noire ainsi que la claire lumière, qui se lèvent à mesure que les éléments et les esprits grossiers se dissolvent à la mort, dans le sommeil ou dans la pratique profonde.
-- **Position de dharma (*hōji*) :** chez Dōgen, chaque instant complet à sa propre place, avec un avant et un après, et pourtant coupé des deux. Désigné, non trouvé.
+- **Position de dharma (*hōi*) :** chez Dōgen, chaque instant complet à sa propre place, avec un avant et un après, et pourtant coupé des deux. Désigné, non trouvé.
 - **Vue de Senika :** la vue que Dōgen rejette dans le *Bendōwa* : le corps périt, mais une nature de l’esprit est permanente.
 - **Exercice total :** chaque condition se dépensant sans reste en tant qu’événement tout entier ; le chevron de Fazang.
 - **Présence consciente numineuse (*lingzhi*) :** le terme de Zongmi pour un connaître qui ne s’assombrit jamais.

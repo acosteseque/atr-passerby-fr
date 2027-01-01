@@ -1,9 +1,9 @@
 ---
 slug: "anatta-to-emptiness-the-taste-of-total-exertion"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "The Taste of Total Exertion"
 title_fr: "La saveur de l’exercice total"
@@ -14,8 +14,8 @@ tomes: ["II"]
 license: "CC BY-NC-ND 4.0"
 words_en: 2343
 words_fr: 2747
-source_sha256: "8df1fe79313bf989a57b9a5675b8f1404afdefe64226f5c77a6e00b4dee46ff5"
-fr_sha256: "55a63ae82d4933895992a1052fca40c0e477b42b13d2094987c82c7f1cd3d82c"
+source_sha256: "92676e6fb83aa1dd612dc066defc0621c5b3f0efd96bc603fe11514c8658325e"
+fr_sha256: "2723c05795b377bf740f8201dbe227425ee958aa6df40d5e9c101bba78455b8e"
 images: []
 ---
 
@@ -65,7 +65,7 @@ Aucune illustration n’exprime cela avec plus de précision que la célèbre de
 
 Cela ne doit jamais être interprété comme du holisme, ni confondu avec une substance universelle s’exprimant à travers de multiples formes. Rien n’a fusionné, et rien n’est devenu « un ». Bien plutôt, les « participants » sont introuvables avant l’activité elle-même. Le ramer est le rameur, le courant est le mouvement, et le bateau est le voyage. L’événement s’épuise tout entier à être exactement cet événement, raison pour laquelle Dōgen parle d’exercice total : la réalité s’épuise entièrement dans sa propre manifestation, sans que rien ne demeure derrière pour la diriger.
 
-Cette complétude de l’événement peut se lire en parallèle avec l’enseignement de Dōgen selon lequel le bois de chauffage demeure dans sa propre position de dharma, même si l’on dit qu’il devient cendre. Dans le *Genjōkōan*, cette affirmation contre-intuitive éclaire la doctrine des positions de dharma (*hōji*), offrant un cadre rigoureux à la phénoménologie de l’exercice total (*zenki*). Elle démontre que chaque apparence distincte est pleinement entière, structurellement coupée de la continuité linéaire, et ne manque de rien : aucun tout plus vaste ne se tient derrière elle pour la compléter.
+Cette complétude de l’événement peut se lire en parallèle avec l’enseignement de Dōgen selon lequel le bois de chauffage demeure dans sa propre position de dharma, même si l’on dit qu’il devient cendre. Dans le *Genjōkōan*, cette affirmation contre-intuitive éclaire la doctrine des positions de dharma (*hōi*), offrant un cadre rigoureux à la phénoménologie de l’exercice total (*zenki*). Elle démontre que chaque apparence distincte est pleinement entière, structurellement coupée de la continuité linéaire, et ne manque de rien : aucun tout plus vaste ne se tient derrière elle pour la compléter.
 
 Le mental ordinaire fonctionne dans l’illusion substantialiste que le bois de chauffage se transforme en cendre, réifiant le bois de chauffage comme la cause chronologique et la cendre comme l’effet ultérieur le long d’un axe temporel continu. Dans l’immédiateté de l’expérience directe, toutefois, cette continuité narrative se dissout. Le bois de chauffage demeure dans la position de dharma du bois de chauffage, pleinement réalisé ; la cendre demeure dans la position de dharma de la cendre. Chacun possède un avant et un après, et pourtant demeure coupé des deux – et les positions elles-mêmes sont désignées, non trouvées. Le bois de chauffage ne se change pas activement en cendre, pas plus que le printemps ne se change par nature propre en été ; chacun est pleinement manifesté dans sa propre position, sans aucune réalité subsistant par soi derrière lui.
 

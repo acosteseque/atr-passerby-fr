@@ -1,8 +1,8 @@
 ---
 slug: "anatta-to-emptiness-the-formation-of-a-flower-three-levels"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
 updated_at: "2026-12-31"
 status: "synced"
 title_en: "The Formation of a Flower: Three Levels Down"

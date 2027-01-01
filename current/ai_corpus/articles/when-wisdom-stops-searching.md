@@ -1,9 +1,9 @@
 ---
 slug: "when-wisdom-stops-searching"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "When Wisdom Stops Searching"
 title_fr: "Quand la sagesse cesse de chercher"
@@ -14,7 +14,7 @@ tomes: ["VI"]
 license: "CC BY-NC-ND 4.0"
 words_en: 6381
 words_fr: 7482
-source_sha256: "652707ad25c71f8d417ba389f2653abe38a2e16d19897ba1bc88b73adc40b358"
+source_sha256: "5caca4050962fdebb2cd1cd5b327627dedbe85989ea5c4703e591489a237f06d"
 fr_sha256: "bedc7f91dc49618ccc4193ee28b7cf7c10b1bb0bc4f6a0280231dedf626d5aeb"
 images: []
 ---

@@ -4,28 +4,28 @@
   "author": "John Tan (Thusness / PasserBy)",
   "translator": "Anthony Costeseque",
   "lang": "fr",
-  "version": "4.1",
-  "source_date": "2026-12-31",
+  "version": "4.2",
+  "source_date": "2027-01-01",
   "source_url": "https://atr-passerby.com/",
-  "redistribution_note": "French translation by Anthony Costeseque, shared non-commercially with John Tan's permission. Original works are CC BY-NC-ND 4.0 (CC BY-NC-SA 4.0 for Volume III MMK / GRETIL).",
+  "redistribution_note": "French translation (AI-assisted) by Anthony Costeseque, shared non-commercially with John Tan's permission. Original works are CC BY-NC-ND 4.0 (CC BY-NC-SA 4.0 for Volume III MMK / GRETIL).",
   "recommended_rag_entry": "current/ai_corpus/articles/",
   "recommended_rag_jsonl": "current/ai_corpus/corpus_fr.jsonl",
   "recommended_system_prompt": "current/editorial_kit/ai_system_prompt_fr.md",
   "counts": {
     "books": 9,
-    "unique_articles": 206,
-    "chapter_slots": 229,
-    "rag_chunks": 2654,
-    "glossary_entries": 347,
+    "unique_articles": 207,
+    "chapter_slots": 230,
+    "rag_chunks": 2669,
+    "glossary_entries": 350,
     "visual_assets": 149,
-    "words_en_unique": 664729,
-    "words_fr_unique": 775259
+    "words_en_unique": 670727,
+    "words_fr_unique": 782719
   },
   "last_delta": {
-    "added": 2,
-    "updated": 175,
+    "added": 1,
+    "updated": 31,
     "removed": 0,
-    "unchanged": 29
+    "unchanged": 175
   },
   "books": [
     {
@@ -249,7 +249,7 @@
       "tome": "VI",
       "title_en": "Explorations (by Topic)",
       "title_fr": "Explorations (classées par thème)",
-      "chapter_count": 58,
+      "chapter_count": 59,
       "license": "CC BY-NC-ND 4.0",
       "epub": "current/epub/06_Explorations_Classees_par_Theme_FR.epub",
       "pdf": "current/pdf/06_Explorations_Classees_par_Theme_FR.pdf",
@@ -301,6 +301,7 @@
         "valid-functional-and-empty-the-painted-rice-cake",
         "if-not-now-when",
         "genjokoan-a-complete-walkthrough",
+        "maka-hannya-haramitsu-a-complete-walkthrough",
         "dependent-arising-s2-p6-complete-and-dependent",
         "dependent-arising-s2-p7-dogen-the-shore-and-the-boat",
         "dependent-arising-s2-p8-dogen-firewood-and-ash",
@@ -379,9 +380,9 @@
     {
       "slug": "an-even-taste",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "An Even Taste",
       "title_fr": "Une saveur égale",
@@ -392,15 +393,15 @@
         "VI"
       ],
       "license": "CC BY-NC-ND 4.0",
-      "words_en": 3776,
-      "words_fr": 4358,
-      "source_sha256": "ee38f5243c6969239ce63db622f2e5829e01a43f340a97dd0ac3b448083e617f",
-      "fr_sha256": "6edb7b86a2cfbb7ed866cd6e3dd961cb1eb74aee98acf022ab6a6abbcbf99cda",
+      "words_en": 3996,
+      "words_fr": 4622,
+      "source_sha256": "86868c53c26d56ae0ff52aed65e03ab2596bd6e7c1fd30242e24d363894e3b4a",
+      "fr_sha256": "8fcd1d802edd31a00ae9ac83b9080360a1d2b5d39fd106ecc0800e925ba8a9a7",
       "images": [],
       "appearances": [
         {
           "tome": "VI",
-          "chapter_index": 55
+          "chapter_index": 56
         }
       ],
       "file": "current/ai_corpus/articles/an-even-taste.md"
@@ -408,8 +409,8 @@
     {
       "slug": "anatta-to-emptiness-a-beginner-s-companion-to-the-main-text",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "A Beginner's Companion to the Main Text",
@@ -437,8 +438,8 @@
     {
       "slug": "anatta-to-emptiness-a-note-on-method",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "A Note on Method",
@@ -466,8 +467,8 @@
     {
       "slug": "anatta-to-emptiness-appendix-from-rheomode-to-relation",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Appendix: From Rheomode to Relation",
@@ -495,8 +496,8 @@
     {
       "slug": "anatta-to-emptiness-at-the-edges-of-science-mechanism",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "At the Edges of Science: Mechanism, Evidence and Consciousness",
@@ -524,8 +525,8 @@
     {
       "slug": "anatta-to-emptiness-beyond-the-extremes-why-life-and-death",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Beyond the Extremes: Why Life and Death Were Never the Right Words",
@@ -553,8 +554,8 @@
     {
       "slug": "anatta-to-emptiness-epilogue-the-synchronization",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Epilogue: The Synchronization of Experience and Understanding",
@@ -582,8 +583,8 @@
     {
       "slug": "anatta-to-emptiness-independent-paths-what-science-gave-up",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Independent Paths: What Science Gave Up",
@@ -611,8 +612,8 @@
     {
       "slug": "anatta-to-emptiness-introduction-the-architecture",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Introduction: The Architecture of a Direct Realization",
@@ -640,8 +641,8 @@
     {
       "slug": "anatta-to-emptiness-preface",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Preface",
@@ -669,8 +670,8 @@
     {
       "slug": "anatta-to-emptiness-resonances-and-open-questions",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Resonances and Open Questions",
@@ -698,8 +699,8 @@
     {
       "slug": "anatta-to-emptiness-space-is-also-a-formation",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Space Is Also a Formation",
@@ -727,8 +728,8 @@
     {
       "slug": "anatta-to-emptiness-the-chariot-comes-alive-dependent",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Chariot Comes Alive—Dependent Designation and the Birth of Conventional Reality",
@@ -756,8 +757,8 @@
     {
       "slug": "anatta-to-emptiness-the-collapse-of-the-observer",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Collapse of the Observer",
@@ -785,8 +786,8 @@
     {
       "slug": "anatta-to-emptiness-the-disease-of-relentless-negation",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Disease of Relentless Negation & The Principle of Formation",
@@ -814,8 +815,8 @@
     {
       "slug": "anatta-to-emptiness-the-formation-of-a-flower-three-levels",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Formation of a Flower: Three Levels Down",
@@ -843,8 +844,8 @@
     {
       "slug": "anatta-to-emptiness-the-formation-of-a-mountain",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Formation of a Mountain",
@@ -872,8 +873,8 @@
     {
       "slug": "anatta-to-emptiness-the-great-desynchronization",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Great Desynchronization",
@@ -901,8 +902,8 @@
     {
       "slug": "anatta-to-emptiness-the-last-refuge-of-ontology-dependent",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Last Refuge of Ontology: Dependent Arising Dismantles Itself",
@@ -930,8 +931,8 @@
     {
       "slug": "anatta-to-emptiness-the-logic-of-the-single-stroke-the-eye",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Logic of the Single Stroke & The Eye as a Living Chariot",
@@ -959,8 +960,8 @@
     {
       "slug": "anatta-to-emptiness-the-painted-rice-cake-designation-is",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Painted Rice Cake: Designation Is Also a Formation",
@@ -988,8 +989,8 @@
     {
       "slug": "anatta-to-emptiness-the-starting-point-the-journey-through",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Starting Point: The Journey Through Presence",
@@ -1017,8 +1018,8 @@
     {
       "slug": "anatta-to-emptiness-the-taste-not-the-argument",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Taste, Not the Argument",
@@ -1046,9 +1047,9 @@
     {
       "slug": "anatta-to-emptiness-the-taste-of-total-exertion",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "The Taste of Total Exertion",
       "title_fr": "La saveur de l’exercice total",
@@ -1061,8 +1062,8 @@
       "license": "CC BY-NC-ND 4.0",
       "words_en": 2343,
       "words_fr": 2747,
-      "source_sha256": "8df1fe79313bf989a57b9a5675b8f1404afdefe64226f5c77a6e00b4dee46ff5",
-      "fr_sha256": "55a63ae82d4933895992a1052fca40c0e477b42b13d2094987c82c7f1cd3d82c",
+      "source_sha256": "92676e6fb83aa1dd612dc066defc0621c5b3f0efd96bc603fe11514c8658325e",
+      "fr_sha256": "2723c05795b377bf740f8201dbe227425ee958aa6df40d5e9c101bba78455b8e",
       "images": [],
       "appearances": [
         {
@@ -1075,8 +1076,8 @@
     {
       "slug": "anatta-to-emptiness-ye-shes-when-analysis-becomes",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Ye Shes: When Analysis Becomes Transparent & Freedom from Elaboration",
@@ -1104,8 +1105,8 @@
     {
       "slug": "annihilation-is-an-inherent-view",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Annihilation Is an Inherent View",
@@ -1133,9 +1134,9 @@
     {
       "slug": "appearances-exhaustion-and-suchness",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Appearances, Exhaustion, and Suchness",
       "title_fr": "Apparences, épuisement et ainsité",
@@ -1148,8 +1149,8 @@
       "license": "CC BY-NC-ND 4.0",
       "words_en": 9462,
       "words_fr": 11335,
-      "source_sha256": "dd983cfcfd8175aaa996410522377e298c8531eef27b10bfb55a2a08021680be",
-      "fr_sha256": "3b6f56faf4954c1c52715bc0ba1bc18e257f3925468e5f92d3a466b2d9045a1f",
+      "source_sha256": "d44f90fbec0a5e720afcd0c2ea76d3963e9680ffd1f79d7dc9eb12f7366e0a42",
+      "fr_sha256": "2c17ca309ef73d2370c0a5a6658c3d8081c0efbbb3edecf074ef18ee8b9f5d20",
       "images": [],
       "appearances": [
         {
@@ -1162,9 +1163,9 @@
     {
       "slug": "awareness-24-7-comment",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Awareness 24/7 (Comment)",
       "title_fr": "La présence consciente 24 h/24, 7 j/7 (commentaire)",
@@ -1177,13 +1178,13 @@
       "license": "CC BY-NC-ND 4.0",
       "words_en": 6162,
       "words_fr": 7282,
-      "source_sha256": "46ca47febd077a31ed336fd8ea347191cbe8960979a509ff9454e8b338152ca4",
-      "fr_sha256": "94f322202f0d1f2c91a4e5bb94f451bd701f9be2a9db5badade394ec32c9179c",
+      "source_sha256": "9864ba5821b72e00b63dbb4d980ce07425813e9aceb374e4aea8f9da56bca9fd",
+      "fr_sha256": "2dad023723b5630c96ef259f1c03ad55ba2e685ec5cc9c459bb88fb9d397ab73",
       "images": [],
       "appearances": [
         {
           "tome": "VI",
-          "chapter_index": 58
+          "chapter_index": 59
         }
       ],
       "file": "current/ai_corpus/articles/awareness-24-7-comment.md"
@@ -1191,8 +1192,8 @@
     {
       "slug": "beyond-cause-and-effect",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Beyond Cause and Effect",
@@ -1229,8 +1230,8 @@
     {
       "slug": "causal-efficacy-without-causal-power",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Causal Efficacy Without Causal Power",
@@ -1258,8 +1259,8 @@
     {
       "slug": "cause-and-effect",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Cause and Effect",
@@ -1289,8 +1290,8 @@
     {
       "slug": "death-and-the-bardo",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Death and the Bardo",
@@ -1320,8 +1321,8 @@
     {
       "slug": "decoding-anatta-and-mmk-chapter-3",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Decoding Anatta and MMK Chapter 3",
@@ -1364,8 +1365,8 @@
     {
       "slug": "defined-in-the-meeting",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Defined in the Meeting",
@@ -1393,9 +1394,9 @@
     {
       "slug": "dependent-arising",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Dependent Arising",
       "title_fr": "L’Apparition dépendante",
@@ -1408,10 +1409,10 @@
         "VII"
       ],
       "license": "CC BY-NC-ND 4.0",
-      "words_en": 2293,
-      "words_fr": 2688,
-      "source_sha256": "387d92305f6d0333660fb5d97c249ac87d9d51601339c1bda7ee68f7a009b840",
-      "fr_sha256": "2ced88ea377955dab3f8c0a615a4d694998263899ac52e0654e6c8e834ccb8da",
+      "words_en": 2318,
+      "words_fr": 2735,
+      "source_sha256": "60b61b7f29b45f854863e703e73247288c7a2536889b9193dcca1b9bba4672ac",
+      "fr_sha256": "5215d5a453f7d946e80f7c567a32f27bdb2ddf3acb9ba181b3f97b9bbd3cd5e1",
       "images": [],
       "appearances": [
         {
@@ -1432,9 +1433,9 @@
     {
       "slug": "dependent-arising-glossary",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Dependent Arising: Words to Know",
       "title_fr": "L’Apparition dépendante : mots à connaître",
@@ -1447,8 +1448,8 @@
       "license": "CC BY-NC-ND 4.0",
       "words_en": 4094,
       "words_fr": 4930,
-      "source_sha256": "d0dd5845ecd9c899671b8fa37dbfacfca02ca76a3186ef8d5ed9d0c9aa6e773f",
-      "fr_sha256": "35f2b4369064d9aa85ae2a487883fe7ef4e033d9cdf7b6d782419f498c3ff1bd",
+      "source_sha256": "e652b958e1fc1eedf53f4e5a8931a5dd2f85acacf17815058485dd082f6ef8f7",
+      "fr_sha256": "0929c4a58f6842ba1334ab6273c4ad3c3adeae0d149fe4d531731c5fb7da4e63",
       "images": [],
       "appearances": [
         {
@@ -1461,8 +1462,8 @@
     {
       "slug": "dependent-arising-overview",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising: An Overview",
@@ -1490,8 +1491,8 @@
     {
       "slug": "dependent-arising-practice-guide",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Dependent Arising: A Practice Guide",
@@ -1519,8 +1520,8 @@
     {
       "slug": "dependent-arising-reading-guide",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising: A Reading Guide",
@@ -1548,8 +1549,8 @@
     {
       "slug": "dependent-arising-s1-p1-undeniably-there-or-formed",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Dependent Arising Section 1 Part 1: Undeniably There, or Formed?",
@@ -1577,8 +1578,8 @@
     {
       "slug": "dependent-arising-s1-p2-the-illusion-of-the-given",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 1 Part 2: The Illusion of the Given",
@@ -1606,8 +1607,8 @@
     {
       "slug": "dependent-arising-s1-p3-measured-or-formed",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Dependent Arising Section 1 Part 3: Measured, or Formed?",
@@ -1635,8 +1636,8 @@
     {
       "slug": "dependent-arising-s1-p4-empty-not-ghostly",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Dependent Arising Section 1 Part 4: Empty, Not Ghostly",
@@ -1664,8 +1665,8 @@
     {
       "slug": "dependent-arising-s2-p1-vivid-and-not-found",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 2 Part 1: Vivid, and Not Found",
@@ -1693,8 +1694,8 @@
     {
       "slug": "dependent-arising-s2-p10-total-exertion-huayan",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 2 Part 10: Total Exertion: Huayan",
@@ -1719,7 +1720,7 @@
         },
         {
           "tome": "VI",
-          "chapter_index": 51
+          "chapter_index": 52
         }
       ],
       "file": "current/ai_corpus/articles/dependent-arising-s2-p10-total-exertion-huayan.md"
@@ -1727,8 +1728,8 @@
     {
       "slug": "dependent-arising-s2-p11-where-the-big-ideas-come-from",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Dependent Arising Section 2 Part 11: Where the Big Ideas Come From",
@@ -1756,8 +1757,8 @@
     {
       "slug": "dependent-arising-s2-p2-looking-for-the-floor",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 2 Part 2: Looking for the Floor",
@@ -1785,8 +1786,8 @@
     {
       "slug": "dependent-arising-s2-p3-space",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 2 Part 3: Space",
@@ -1814,8 +1815,8 @@
     {
       "slug": "dependent-arising-s2-p4-solid-dreamlike-described",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 2 Part 4: Solid, Dreamlike, Described",
@@ -1843,8 +1844,8 @@
     {
       "slug": "dependent-arising-s2-p5-clarity-without-a-knower",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Dependent Arising Section 2 Part 5: Clarity Without a Knower",
@@ -1872,8 +1873,8 @@
     {
       "slug": "dependent-arising-s2-p6-complete-and-dependent",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 2 Part 6: Complete, and Dependent",
@@ -1898,7 +1899,7 @@
         },
         {
           "tome": "VI",
-          "chapter_index": 47
+          "chapter_index": 48
         }
       ],
       "file": "current/ai_corpus/articles/dependent-arising-s2-p6-complete-and-dependent.md"
@@ -1906,8 +1907,8 @@
     {
       "slug": "dependent-arising-s2-p7-dogen-the-shore-and-the-boat",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 2 Part 7: Dōgen: The Shore and the Boat",
@@ -1932,7 +1933,7 @@
         },
         {
           "tome": "VI",
-          "chapter_index": 48
+          "chapter_index": 49
         }
       ],
       "file": "current/ai_corpus/articles/dependent-arising-s2-p7-dogen-the-shore-and-the-boat.md"
@@ -1940,9 +1941,9 @@
     {
       "slug": "dependent-arising-s2-p8-dogen-firewood-and-ash",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Dependent Arising Section 2 Part 8: Dōgen: Firewood and Ash",
       "title_fr": "L’Apparition dépendante, section 2, partie 8 – Dōgen : bois de chauffage et cendre",
@@ -1956,8 +1957,8 @@
       "license": "CC BY-NC-ND 4.0",
       "words_en": 2423,
       "words_fr": 2909,
-      "source_sha256": "d5f6f89eb38b1e258cabaa9a63a1ec8716ae90edc84114bf942d71038a94762e",
-      "fr_sha256": "c80e4d9a6cfa30f129fb6cce8bdffbbaef3a898cdd71d2a755a51ebae90ced1f",
+      "source_sha256": "3a5a604b9cce93a479b9238f245cd2e6df4982ad943ecacb39a97ad4a7955cfb",
+      "fr_sha256": "fb1d7d5803c66bd92987d85c03705daf01246e3155b69392622835110c0cf335",
       "images": [],
       "appearances": [
         {
@@ -1966,7 +1967,7 @@
         },
         {
           "tome": "VI",
-          "chapter_index": 49
+          "chapter_index": 50
         }
       ],
       "file": "current/ai_corpus/articles/dependent-arising-s2-p8-dogen-firewood-and-ash.md"
@@ -1974,8 +1975,8 @@
     {
       "slug": "dependent-arising-s2-p9-dogen-the-fish-and-the-bird",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 2 Part 9: Dōgen: The Fish and the Bird",
@@ -2000,7 +2001,7 @@
         },
         {
           "tome": "VI",
-          "chapter_index": 50
+          "chapter_index": 51
         }
       ],
       "file": "current/ai_corpus/articles/dependent-arising-s2-p9-dogen-the-fish-and-the-bird.md"
@@ -2008,8 +2009,8 @@
     {
       "slug": "dependent-arising-s3-p1-there-has-to-be-something",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 3 Part 1: There Has to Be Something",
@@ -2037,8 +2038,8 @@
     {
       "slug": "dependent-arising-s3-p2-without-a-fixed-nature",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 3 Part 2: Without a Fixed Nature",
@@ -2066,8 +2067,8 @@
     {
       "slug": "dependent-arising-s3-p3-a-living-fact",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 3 Part 3: A Living Fact",
@@ -2095,8 +2096,8 @@
     {
       "slug": "dependent-arising-s4-p1-two-logics",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 4 Part 1: Two Logics",
@@ -2124,8 +2125,8 @@
     {
       "slug": "dependent-arising-s4-p2-questions-that-lose-their-object",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 4 Part 2: Questions That Lose Their Object",
@@ -2153,8 +2154,8 @@
     {
       "slug": "dependent-arising-s4-p3-continuity-without-a-carrier",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 4 Part 3: Continuity Without a Carrier",
@@ -2182,8 +2183,8 @@
     {
       "slug": "dependent-arising-s5-p1-when-this-is-that-is",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Dependent Arising Section 5 Part 1: When This Is, That Is",
@@ -2211,8 +2212,8 @@
     {
       "slug": "dependent-arising-s5-p2-who-ages-and-dies",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 5 Part 2: Who Ages and Dies?",
@@ -2240,8 +2241,8 @@
     {
       "slug": "dependent-arising-s5-p3-where-the-chain-is-cut",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 5 Part 3: Where the Chain Is Cut",
@@ -2269,9 +2270,9 @@
     {
       "slug": "dependent-arising-s6-p1-arising-that-does-not-arise",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Dependent Arising Section 6 Part 1: Arising That Does Not Arise",
       "title_fr": "L’Apparition dépendante, section 6, partie 1 : Le surgissement qui ne surgit pas",
@@ -2284,7 +2285,7 @@
       "license": "CC BY-NC-ND 4.0",
       "words_en": 2418,
       "words_fr": 2785,
-      "source_sha256": "1aeeedb8be7790c2f6add0e6be815dd6a443fc1bf9da0359a3fc3f022ee8e0b8",
+      "source_sha256": "adf9934486fa2ef9a9dab2dcee2e460cf51a34e4c1fe636c8fab1a3f12ebc1d6",
       "fr_sha256": "cdab59fb3392e1c19e283fd23a87e07ce6936e08bc35d9fa06c4455f2047543c",
       "images": [],
       "appearances": [
@@ -2298,8 +2299,8 @@
     {
       "slug": "dependent-arising-s6-p2-no-one-turns-the-wheel",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 6 Part 2: No One Turns the Wheel",
@@ -2327,8 +2328,8 @@
     {
       "slug": "dependent-arising-s6-p3-elaboration-stops-in-emptiness",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 6 Part 3: Elaboration Stops in Emptiness",
@@ -2356,8 +2357,8 @@
     {
       "slug": "dependent-arising-s7-p1-an-open-heart-that-learns",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 7 Part 1: An Open Heart That Learns",
@@ -2385,8 +2386,8 @@
     {
       "slug": "dependent-arising-s7-p2-objections-fairly-answered",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dependent Arising Section 7 Part 2: Objections, Fairly Answered",
@@ -2414,8 +2415,8 @@
     {
       "slug": "dependent-designation-and-the-taste-of-presence",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Dependent Designation and the Taste of Presence",
@@ -2443,8 +2444,8 @@
     {
       "slug": "does-it-arise-or-cease",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Does It Arise or Cease?",
@@ -2472,9 +2473,9 @@
     {
       "slug": "dogen-s-total-exertion-the-taste-of-one-step",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Dōgen's Total Exertion: The Taste of One Step",
       "title_fr": "L’Exercice total chez Dōgen : la saveur d’un pas",
@@ -2485,10 +2486,10 @@
         "VI"
       ],
       "license": "CC BY-NC-ND 4.0",
-      "words_en": 17442,
-      "words_fr": 20210,
-      "source_sha256": "df954fa0d3608a822535a0d4891c37f80b2566d67078c60bed195ed54774c382",
-      "fr_sha256": "f95960ec5ed6426c54189e6d9e0cc7851cde027a80d065a2de80f04506a9486c",
+      "words_en": 17468,
+      "words_fr": 20255,
+      "source_sha256": "4fcb83592e7d907c92a14c4593938651867e32336eb93474570d215f1cd64c2f",
+      "fr_sha256": "3a5a99504565e8e0a343b8e35a553a6a99bebfb3029be9b02bc766417add35dd",
       "images": [],
       "appearances": [
         {
@@ -2501,9 +2502,9 @@
     {
       "slug": "eihei-dogen-and-total-exertion-introduction",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Eihei Dōgen and Total Exertion: An Introduction",
       "title_fr": "Eihei Dōgen et l’exercice total : introduction",
@@ -2515,10 +2516,10 @@
         "VIII"
       ],
       "license": "CC BY-NC-ND 4.0",
-      "words_en": 5317,
-      "words_fr": 6444,
-      "source_sha256": "ab6f136f185ae1adf3d7b175f6e14348d8027e7157350c797a2ebb2b5617a6a6",
-      "fr_sha256": "2e43bb2ce6db1eb791859e9ad7587ca70ad41c012b0edce91be35d7ea9d25a62",
+      "words_en": 5345,
+      "words_fr": 6492,
+      "source_sha256": "2841ac02da90f69c8efeb5503df83d9eeb6349761fe2af4571c7caae1e06f121",
+      "fr_sha256": "f2e16b506f5b2036a6663f4a774278930d3fd864034902d7cd67a2a09fdcad58",
       "images": [
         "assets/dogen/dogen_svg_01.svg",
         "assets/dogen/dogen_svg_02.svg",
@@ -2539,8 +2540,8 @@
     {
       "slug": "energy-practices",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Inner Winds and Subtle Body Practices: Non-Substantialist POV",
@@ -2571,8 +2572,8 @@
     {
       "slug": "ethics-and-compassion",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Ethics and Compassion",
@@ -2592,7 +2593,7 @@
       "appearances": [
         {
           "tome": "VI",
-          "chapter_index": 56
+          "chapter_index": 57
         }
       ],
       "file": "current/ai_corpus/articles/ethics-and-compassion.md"
@@ -2600,8 +2601,8 @@
     {
       "slug": "five-elements",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "5 Elements: Chinese vs Tibet",
@@ -2629,9 +2630,9 @@
     {
       "slug": "genjokoan-a-complete-walkthrough",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Genjōkōan: A Complete Walkthrough",
       "title_fr": "Genjōkōan : lecture intégrale pas à pas",
@@ -2642,10 +2643,10 @@
         "VI"
       ],
       "license": "CC BY-NC-ND 4.0",
-      "words_en": 6810,
-      "words_fr": 8149,
-      "source_sha256": "f804b87a0210ecf0e52c415f6b67c4573c18fc7f413aad2c2adc453ad467a14a",
-      "fr_sha256": "0cdc91644151008512801a456fdcef733d2c375374bb4076cde9e4a27ed66638",
+      "words_en": 6817,
+      "words_fr": 8159,
+      "source_sha256": "ed851bd860ff5e6eeefba4406eacafac7923377799aa49b823167e3bfebd2869",
+      "fr_sha256": "0869defc2f5a50b0f6925ed51d4d23bc01400907be449f2b7dfa4bf04179467a",
       "images": [],
       "appearances": [
         {
@@ -2658,9 +2659,9 @@
     {
       "slug": "glossary",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Glossary: Every Term in One List",
       "title_fr": "Glossaire : tous les termes en une seule liste",
@@ -2671,10 +2672,10 @@
         "IX"
       ],
       "license": "CC BY-NC-ND 4.0",
-      "words_en": 11865,
-      "words_fr": 14685,
-      "source_sha256": "0c8a436be78b84f11b113676d80c9a98d2ed89c7d88485cd6d869d604c396278",
-      "fr_sha256": "eae2163f539eea5d5302868dd7f43317bd7a4f4ece55403e7e18691770a27374",
+      "words_en": 12070,
+      "words_fr": 14976,
+      "source_sha256": "548fa4d1e0cb60947f858270267d4d6ff5ae083304c2e45598b0e2af761e7a7f",
+      "fr_sha256": "8e7362a8156b7be03c6929de10729f13d396f93b4a6ab82b10098fef04584980",
       "images": [],
       "appearances": [
         {
@@ -2687,8 +2688,8 @@
     {
       "slug": "how-to-read-the-books",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "How to read the books",
@@ -2716,9 +2717,9 @@
     {
       "slug": "if-not-now-when",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "If Not Now, When?: Five Fresh Images of Dōgen's Total Exertion",
       "title_fr": "Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen",
@@ -2729,10 +2730,10 @@
         "VI"
       ],
       "license": "CC BY-NC-ND 4.0",
-      "words_en": 6081,
-      "words_fr": 7659,
-      "source_sha256": "8ee5b1ea2b88265955f629205b11ef90102229f0430c926b97279984ce6fc4d1",
-      "fr_sha256": "a4edce07a55f4a85786747b2cfa54904244267af4be9833f348c46d0134895d8",
+      "words_en": 6107,
+      "words_fr": 7704,
+      "source_sha256": "fd915f97f784c2d5f55429e7b8e26d8c0858d154b4efe097ba3db60c930bd185",
+      "fr_sha256": "034f2c18558e73178e0d92802c7e02c41f3b10502f5030c57e4438c000edef09",
       "images": [],
       "appearances": [
         {
@@ -2745,8 +2746,8 @@
     {
       "slug": "insights-and-tastes-for-practice",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Insights and Tastes for Practice",
@@ -2766,7 +2767,7 @@
       "appearances": [
         {
           "tome": "VI",
-          "chapter_index": 53
+          "chapter_index": 54
         }
       ],
       "file": "current/ai_corpus/articles/insights-and-tastes-for-practice.md"
@@ -2774,8 +2775,8 @@
     {
       "slug": "insubstantial-appearances",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Insubstantial Appearances",
@@ -2803,8 +2804,8 @@
     {
       "slug": "is-energy-or-possibility-the-substrate",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Is Energy or Possibility the Substrate?",
@@ -2832,8 +2833,8 @@
     {
       "slug": "john-tan-thusness",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "About This Site and John Tan (Thusness)",
@@ -2861,9 +2862,9 @@
     {
       "slug": "luminosity",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Luminosity",
       "title_fr": "Luminosité",
@@ -2876,7 +2877,7 @@
       "license": "CC BY-NC-ND 4.0",
       "words_en": 5817,
       "words_fr": 6733,
-      "source_sha256": "db8d2087c292573bd5fb7ab583349261e70ebb79f99f9b007224669b5e652e7b",
+      "source_sha256": "33fa596e5ce5b4741ee409cf1be9b1765c0faef37e13df783242c04e5f716e17",
       "fr_sha256": "2813ccb03a705b4f342a1ac0b369360c3e84aab3e48c489400bfff3900af52d5",
       "images": [
         "assets/v04/svg_007.svg"
@@ -2892,9 +2893,9 @@
     {
       "slug": "luminous-clarity-what-mmk-lacks",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Luminous Clarity: What MMK Lacks",
       "title_fr": "Clarté lumineuse : ce qui manque à la MMK",
@@ -2907,9 +2908,9 @@
       ],
       "license": "CC BY-NC-ND 4.0",
       "words_en": 10563,
-      "words_fr": 12841,
+      "words_fr": 12846,
       "source_sha256": "ffc8115711d1c9e27828f9331a44d9e44deeecb8d198c130c095866e09313926",
-      "fr_sha256": "cce5ae288fbefa6f66628d4e8874b47c512569080a5e3265863549bb1f2ce3e9",
+      "fr_sha256": "9ca618a9179d5bcd1a7c5a27e7d4b1c9a662fcced07ec07892f4c50c6965f8ff",
       "images": [],
       "appearances": [
         {
@@ -2924,10 +2925,39 @@
       "file": "current/ai_corpus/articles/luminous-clarity-what-mmk-lacks.md"
     },
     {
+      "slug": "maka-hannya-haramitsu-a-complete-walkthrough",
+      "lang": "fr",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
+      "status": "synced",
+      "title_en": "Maka Hannya Haramitsu: A Complete Walkthrough",
+      "title_fr": "Maka Hannya Haramitsu : lecture intégrale pas à pas",
+      "url_en": "https://atr-passerby.com/maka-hannya-haramitsu-a-complete-walkthrough/",
+      "url_fr_suggested": "https://atr-passerby.com/fr/maka-hannya-haramitsu-a-complete-walkthrough/",
+      "primary_tome": "VI",
+      "tomes": [
+        "VI"
+      ],
+      "license": "CC BY-NC-ND 4.0",
+      "words_en": 5293,
+      "words_fr": 6484,
+      "source_sha256": "ec079728d64ba14d44663119367b01e44bda3c5c6581896a186e843e0bbc7d0a",
+      "fr_sha256": "0f982a7c07b4b297a867167ac49e0006f3c1f12a07225f41dc56647f72a4eee1",
+      "images": [],
+      "appearances": [
+        {
+          "tome": "VI",
+          "chapter_index": 47
+        }
+      ],
+      "file": "current/ai_corpus/articles/maka-hannya-haramitsu-a-complete-walkthrough.md"
+    },
+    {
       "slug": "many-worlds-many-realms",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Many Worlds, Many Realms",
@@ -2957,8 +2987,8 @@
     {
       "slug": "med-par-gsal-snang-how-the-masters-read-it",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Med Par Gsal Snang: How the Masters Read It",
@@ -2986,8 +3016,8 @@
     {
       "slug": "med-par-gsal-snang-vividly-appearing-and-unfindable",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Med Par Gsal Snang: Vividly Appearing and Unfindable",
@@ -3015,8 +3045,8 @@
     {
       "slug": "mind-is-singled-out-too",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Mind and Consciousness: Both Are Also Singled Out",
@@ -3050,9 +3080,9 @@
     {
       "slug": "nagarjuna-1-examination-of-conditions",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Examination of Conditions",
       "title_fr": "Examen des conditions",
@@ -3066,7 +3096,7 @@
       "words_en": 3897,
       "words_fr": 4180,
       "source_sha256": "cd6b7e4c9b6ea64c0840981002a8a432f8495da8c3542c40eb37287e6195d493",
-      "fr_sha256": "e546678e14a055f4dd96a02fe508698a0fec42a75e3297b93e7d047c2db86c41",
+      "fr_sha256": "fb8de803b357abdafa0f7a641ab03af63766eb4f4d56de9e57de8387800ce543",
       "images": [
         "assets/v03/svg_001.svg",
         "assets/v03/svg_002.svg",
@@ -3085,8 +3115,8 @@
     {
       "slug": "nagarjuna-10-examination-of-fire-and-fuel",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of Fire and Fuel",
@@ -3119,8 +3149,8 @@
     {
       "slug": "nagarjuna-11-examination-of-the-initial-and-final-limits",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of the Initial and Final Limits",
@@ -3152,8 +3182,8 @@
     {
       "slug": "nagarjuna-12-examination-of-suffering",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of Suffering",
@@ -3185,8 +3215,8 @@
     {
       "slug": "nagarjuna-13-examination-of-compounded-phenomena",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of Compounded Phenomena",
@@ -3218,8 +3248,8 @@
     {
       "slug": "nagarjuna-14-examination-of-connection",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of Connection",
@@ -3251,8 +3281,8 @@
     {
       "slug": "nagarjuna-15-examination-of-essence",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of Essence",
@@ -3285,8 +3315,8 @@
     {
       "slug": "nagarjuna-16-examination-of-bondage-and-liberation",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of Bondage and Liberation",
@@ -3319,8 +3349,8 @@
     {
       "slug": "nagarjuna-17-examination-of-actions-and-their-fruits",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of Actions and Their Fruits",
@@ -3354,8 +3384,8 @@
     {
       "slug": "nagarjuna-18-examination-of-the-self-and-entities",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of the Self and Entities",
@@ -3388,8 +3418,8 @@
     {
       "slug": "nagarjuna-19-examination-of-time",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of Time",
@@ -3421,8 +3451,8 @@
     {
       "slug": "nagarjuna-2-examination-of-motion",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of Motion",
@@ -3454,9 +3484,9 @@
     {
       "slug": "nagarjuna-20-examination-of-combination",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Examination of Combination",
       "title_fr": "Examen de la combinaison",
@@ -3469,8 +3499,8 @@
       "license": "CC BY-NC-SA 4.0",
       "words_en": 3355,
       "words_fr": 3482,
-      "source_sha256": "2a4b6baee788f3b022b5ede260b72e57105af267614a32779bc8db835d3eb06d",
-      "fr_sha256": "40a549e7d6f7c2d77aedb8cc1177549ee33b0c6a6f6c9a8756e2ba699bb92085",
+      "source_sha256": "17e963d0fca03dc91dfc0392ad235d86df19d306ca0557841583bf25dfd3eb6a",
+      "fr_sha256": "dbc71e360b0cb1f00e6354eff882e13193917f5c025aba69b9f252ffc40c9dcf",
       "images": [
         "assets/v03/svg_069.svg",
         "assets/v03/svg_070.svg",
@@ -3488,8 +3518,8 @@
     {
       "slug": "nagarjuna-21-examination-of-becoming-and-destruction",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of Becoming and Destruction",
@@ -3522,8 +3552,8 @@
     {
       "slug": "nagarjuna-22-examination-of-the-tathagata",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of the Tathāgata",
@@ -3556,8 +3586,8 @@
     {
       "slug": "nagarjuna-23-examination-of-errors",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of Errors",
@@ -3590,8 +3620,8 @@
     {
       "slug": "nagarjuna-24-examination-of-the-four-noble-truths",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of the Four Noble Truths",
@@ -3626,8 +3656,8 @@
     {
       "slug": "nagarjuna-25-examination-of-nirvana",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of Nirvāṇa",
@@ -3659,8 +3689,8 @@
     {
       "slug": "nagarjuna-26-examination-of-the-twelve-links",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of the Twelve Links",
@@ -3692,8 +3722,8 @@
     {
       "slug": "nagarjuna-27-examination-of-views",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of Views",
@@ -3726,8 +3756,8 @@
     {
       "slug": "nagarjuna-3-examination-of-the-senses",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of the Senses",
@@ -3759,8 +3789,8 @@
     {
       "slug": "nagarjuna-4-examination-of-the-aggregates",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of the Aggregates",
@@ -3792,8 +3822,8 @@
     {
       "slug": "nagarjuna-5-examination-of-the-elements",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of the Elements",
@@ -3825,8 +3855,8 @@
     {
       "slug": "nagarjuna-6-examination-of-desire-and-the-desirous",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of Desire and the Desirous",
@@ -3858,8 +3888,8 @@
     {
       "slug": "nagarjuna-7-examination-of-the-conditioned",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of the Conditioned",
@@ -3893,8 +3923,8 @@
     {
       "slug": "nagarjuna-8-examination-of-the-agent-and-action",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of the Agent and Action",
@@ -3926,8 +3956,8 @@
     {
       "slug": "nagarjuna-9-examination-of-the-prior-entity",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Examination of the Prior Entity",
@@ -3960,8 +3990,8 @@
     {
       "slug": "neither-carried-nor-cut",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Neither Carried Nor Cut",
@@ -3994,9 +4024,9 @@
     {
       "slug": "no-essence-no-lag",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "No Essence, No Lag: Unobstructed Plasticity and Mipham’s Union of Appearance and Emptiness",
       "title_fr": "Sans essence, sans décalage : plasticité sans obstacle et union de l’apparence et de la vacuité chez Mipham",
@@ -4007,10 +4037,10 @@
         "VI"
       ],
       "license": "CC BY-NC-ND 4.0",
-      "words_en": 7437,
-      "words_fr": 9195,
-      "source_sha256": "f48acb38a2da34d4a107424e9a275cac60a5a67865a546c71bed0d867c8b07e7",
-      "fr_sha256": "f8e32dd952e65e603c95f4ea7412ef6b6201764c60d284a85bc7edd7fe1b93b1",
+      "words_en": 7519,
+      "words_fr": 9302,
+      "source_sha256": "2754a0a212d1549362c7e5b1a6a633cf085837acdd2c585585085d21daae38d6",
+      "fr_sha256": "77ebdee26bf5a123f757f68055a7e2368018478a42a26c08be7332ae29a74963",
       "images": [],
       "appearances": [
         {
@@ -4023,8 +4053,8 @@
     {
       "slug": "not-built-not-born-dependent-arising-as-non-arising",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Not Built, Not Born: Dependent Arising as Non-Arising",
@@ -4062,8 +4092,8 @@
     {
       "slug": "nothing-left-to-negate",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Nothing Left to Negate",
@@ -4091,8 +4121,8 @@
     {
       "slug": "nothing-waits-outside-the-chain",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Nothing Waits Outside the Chain",
@@ -4112,7 +4142,7 @@
       "appearances": [
         {
           "tome": "VI",
-          "chapter_index": 57
+          "chapter_index": 58
         }
       ],
       "file": "current/ai_corpus/articles/nothing-waits-outside-the-chain.md"
@@ -4120,8 +4150,8 @@
     {
       "slug": "observer-1-the-witness-behind-experience",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "The Witness Behind Experience",
@@ -4149,8 +4179,8 @@
     {
       "slug": "observer-10-the-candle-and-the-weight-of-watching",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "The Candle and the Weight of Watching",
@@ -4178,8 +4208,8 @@
     {
       "slug": "observer-14-analysis-and-the-dividing-mind",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Analysis and the Dividing Mind",
@@ -4207,8 +4237,8 @@
     {
       "slug": "observer-15-reification-and-svabhava-as-a-way-of-seeing",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Reification and Svabhāva as a Way of Seeing",
@@ -4236,8 +4266,8 @@
     {
       "slug": "observer-16-non-dividing-seeing",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Non-Dividing Seeing",
@@ -4265,8 +4295,8 @@
     {
       "slug": "observer-17-the-three-assumptions-and-the-fourth",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Three Assumptions and the Fourth",
@@ -4294,8 +4324,8 @@
     {
       "slug": "observer-18-spontaneous-presence",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Spontaneous Presence",
@@ -4323,8 +4353,8 @@
     {
       "slug": "observer-19-two-traditions-one-risk",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Two Traditions, One Risk",
@@ -4352,9 +4382,9 @@
     {
       "slug": "observer-2-vividness-without-a-viewer",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Vividness Without a Viewer",
       "title_fr": "Vivacité sans spectateur",
@@ -4367,8 +4397,8 @@
       "license": "CC BY-NC-ND 4.0",
       "words_en": 1168,
       "words_fr": 1229,
-      "source_sha256": "7a3311e87dcba8094e57b12165bac432759589ba7d495888ae90ce83066e631b",
-      "fr_sha256": "7c8ee958719a338fa9a2087b0aaa3250ac59ae37d3c1140ef44783bfd08669a0",
+      "source_sha256": "57d65f4cde4a941f9512a9c7a930b8d335041e046978c15a0ccabcead4375eef",
+      "fr_sha256": "864ea4a10dc35609737ee85f768e814aba0ac53794ecc2ffc81b6680edfb41e5",
       "images": [],
       "appearances": [
         {
@@ -4381,8 +4411,8 @@
     {
       "slug": "observer-20-the-gap-and-its-absence",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "The Gap and Its Absence",
@@ -4410,8 +4440,8 @@
     {
       "slug": "observer-21-the-taste-of-pacified-reification",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Taste of Pacified Reification",
@@ -4439,8 +4469,8 @@
     {
       "slug": "observer-22-painted-food-painted-hunger",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Painted Food, Painted Hunger",
@@ -4468,8 +4498,8 @@
     {
       "slug": "observer-23-recognition-not-effort",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Recognition, Not Effort",
@@ -4497,8 +4527,8 @@
     {
       "slug": "observer-3-ignorance-and-its-habit",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Ignorance and Its Habit",
@@ -4526,8 +4556,8 @@
     {
       "slug": "observer-appendix-a-the-verse-text-an-index",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Appendix A: The Verse Text, an Index",
@@ -4555,8 +4585,8 @@
     {
       "slug": "observer-appendix-b-glossary",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Appendix B: Glossary",
@@ -4584,8 +4614,8 @@
     {
       "slug": "observer-appendix-c-the-beginner-s-companion-in-eleven",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Appendix C: The Beginner's Companion, in Eleven Rounds",
@@ -4613,8 +4643,8 @@
     {
       "slug": "observer-appendix-d-references",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Appendix D: References",
@@ -4642,8 +4672,8 @@
     {
       "slug": "observer-how-to-read-this-book",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "How to Read This Book",
@@ -4671,8 +4701,8 @@
     {
       "slug": "observer-note-on-method",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Note on Method",
@@ -4700,8 +4730,8 @@
     {
       "slug": "observer-preface",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Preface",
@@ -4729,9 +4759,9 @@
     {
       "slug": "one-flame-lights-another",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "One Flame Lights Another",
       "title_fr": "Une flamme en allume une autre",
@@ -4742,10 +4772,10 @@
         "I"
       ],
       "license": "CC BY-NC-ND 4.0",
-      "words_en": 16146,
-      "words_fr": 18206,
-      "source_sha256": "f21334134eb1fe728b4c77b9f7e32449d4aa0cdb0a9eb5299617545346e900cd",
-      "fr_sha256": "bf301f643f0eabe290a61e3d23113bda0dc68196c2053d3a408f570f8a49652c",
+      "words_en": 16145,
+      "words_fr": 18172,
+      "source_sha256": "04d9453ecb91b36b512ec1cf81700ef0074a451a0efb0608d9df80ab7ce7abba",
+      "fr_sha256": "bbe850de61f1d2b1d52481b33ad73453df96c251fcbc57c655cad5a5519dfb18",
       "images": [],
       "appearances": [
         {
@@ -4758,8 +4788,8 @@
     {
       "slug": "post-anatta-pathway",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Post-Anatta Pathway",
@@ -4792,9 +4822,9 @@
     {
       "slug": "practice-and-realisation",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Practice and Realisation",
       "title_fr": "Pratique et réalisation",
@@ -4805,15 +4835,15 @@
         "VI"
       ],
       "license": "CC BY-NC-ND 4.0",
-      "words_en": 1502,
-      "words_fr": 1793,
-      "source_sha256": "d9757e6dc0a4fa21109f5552233dc82d8c28929aa0e6ed453d2f5520df922bb4",
-      "fr_sha256": "c7973c6092b31e3b76079d913a79badcbe159c960e73029b4ecb50500c5ce062",
+      "words_en": 1517,
+      "words_fr": 1820,
+      "source_sha256": "7f2179908f56ef42f6bf676f4c744e9f0ffed6b30e6c34abfce24f0c44a55aae",
+      "fr_sha256": "76b646dea1de63e719df79b2ca810da8fd2eb5eb66b202a69758654bbd2527de",
       "images": [],
       "appearances": [
         {
           "tome": "VI",
-          "chapter_index": 52
+          "chapter_index": 53
         }
       ],
       "file": "current/ai_corpus/articles/practice-and-realisation.md"
@@ -4821,8 +4851,8 @@
     {
       "slug": "rainbow-body",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Rainbow Body",
@@ -4850,8 +4880,8 @@
     {
       "slug": "rebirth-and-karma",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Rebirth and Karma",
@@ -4879,8 +4909,8 @@
     {
       "slug": "science-and-the-dharma",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Science and the Dharma",
@@ -4908,8 +4938,8 @@
     {
       "slug": "seeing-comes-first",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Seeing Comes First",
@@ -4942,8 +4972,8 @@
     {
       "slug": "step-1-two-logics",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Two Logics",
@@ -4974,8 +5004,8 @@
     {
       "slug": "step-2-what-is-negated",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "What Is Negated",
@@ -5005,8 +5035,8 @@
     {
       "slug": "step-3-designated-not-found",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Designated, Not Found",
@@ -5036,8 +5066,8 @@
     {
       "slug": "step-4-the-two-truths",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Two Truths",
@@ -5067,8 +5097,8 @@
     {
       "slug": "step-5-the-four-corners",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Four Corners",
@@ -5098,8 +5128,8 @@
     {
       "slug": "step-6-the-two-traps",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Two Traps",
@@ -5129,8 +5159,8 @@
     {
       "slug": "step-7-function-without-substance",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Function Without Substance",
@@ -5160,8 +5190,8 @@
     {
       "slug": "step-8-the-four-questions",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Four Questions",
@@ -5191,8 +5221,8 @@
     {
       "slug": "substrateless-world-1-the-substantialist-misconception",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Substantialist Misconception",
@@ -5220,8 +5250,8 @@
     {
       "slug": "substrateless-world-10-perceptual-co-arising",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Perceptual Co-Arising",
@@ -5249,8 +5279,8 @@
     {
       "slug": "substrateless-world-11-alignment-with-4e-cognition",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Alignment with 4E Cognition",
@@ -5278,8 +5308,8 @@
     {
       "slug": "substrateless-world-12-dissolution-of-internal-vs-external",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dissolution of Internal vs. External Worlds",
@@ -5307,8 +5337,8 @@
     {
       "slug": "substrateless-world-13-conceptual-designation-vs-mere-naming",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Conceptual Designation vs. Mere Naming",
@@ -5338,9 +5368,9 @@
     {
       "slug": "substrateless-world-14-the-role-of-function-in-conventional",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "The Role of Function in Conventional Reality",
       "title_fr": "Le rôle de la fonction dans la réalité conventionnelle",
@@ -5351,10 +5381,10 @@
         "I"
       ],
       "license": "CC BY-NC-ND 4.0",
-      "words_en": 1353,
-      "words_fr": 1587,
-      "source_sha256": "c0d258dd02ecf373933833d340a2039b5e78e34bfe4cd25ef6d437232b840303",
-      "fr_sha256": "91eef1e8e77a60484451d659d8d5938933e408f0fcc656c0a0e9519f4e5aee5b",
+      "words_en": 1359,
+      "words_fr": 1598,
+      "source_sha256": "51c6d6a1cace6e2f9d1439ed70ac16653697e7def3960c0e6665043118f41b3e",
+      "fr_sha256": "87ca8c86d878768f3113c134657fa12b07d1dfa797ba2ba720587dd2415fead4",
       "images": [],
       "appearances": [
         {
@@ -5367,8 +5397,8 @@
     {
       "slug": "substrateless-world-15-science-in-a-substrateless-world",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Science in a Substrateless World",
@@ -5396,8 +5426,8 @@
     {
       "slug": "substrateless-world-2-the-logical-impossibility-of-intrinsic",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Logical Impossibility of Intrinsic Nature",
@@ -5425,8 +5455,8 @@
     {
       "slug": "substrateless-world-3-unfindability-and-freedom",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Unfindability and Freedom from the Eight Extremes",
@@ -5456,8 +5486,8 @@
     {
       "slug": "substrateless-world-4-mutual-dependency",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Mutual Dependency and the Non-Hierarchy of Relation",
@@ -5489,8 +5519,8 @@
     {
       "slug": "substrateless-world-5-the-non-dimensional-two-truths",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Non-Dimensional Two Truths",
@@ -5522,8 +5552,8 @@
     {
       "slug": "substrateless-world-6-the-impossibility-of-absolute",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Impossibility of Absolute Nothingness",
@@ -5551,8 +5581,8 @@
     {
       "slug": "substrateless-world-7-dissolving-the-hard-problem",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Dissolving the Hard Problem of Consciousness",
@@ -5580,8 +5610,8 @@
     {
       "slug": "substrateless-world-8-states-of-awareness-deep-sleep",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "States of Awareness, Deep Sleep, and Death",
@@ -5609,8 +5639,8 @@
     {
       "slug": "substrateless-world-9-the-reconceptualization-of-continuity",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Reconceptualization of Continuity",
@@ -5638,8 +5668,8 @@
     {
       "slug": "substrateless-world-conclusion-the-freedom",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Conclusion: The Freedom of a Substrateless World",
@@ -5667,8 +5697,8 @@
     {
       "slug": "substrateless-world-glossary-of-key-terms",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Glossary of Key Terms",
@@ -5696,8 +5726,8 @@
     {
       "slug": "substrateless-world-interlude-same-words-different-worlds",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Interlude: Same Words, Different Worlds",
@@ -5725,8 +5755,8 @@
     {
       "slug": "substrateless-world-introduction-the-unravelling",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Introduction: The Unravelling of the Substantialist Premise",
@@ -5756,8 +5786,8 @@
     {
       "slug": "substrateless-world-references",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "References",
@@ -5785,8 +5815,8 @@
     {
       "slug": "the-body-s-own-knowing",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "The Body's Own Knowing",
@@ -5814,8 +5844,8 @@
     {
       "slug": "the-canon-view",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Canon View",
@@ -5843,9 +5873,9 @@
     {
       "slug": "the-five-core-logics-of-the-mmk",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "The Five Core Logics of the MMK",
       "title_fr": "Les cinq logiques fondamentales de la MMK",
@@ -5860,8 +5890,8 @@
       "license": "CC BY-NC-ND 4.0",
       "words_en": 16028,
       "words_fr": 19221,
-      "source_sha256": "208d0088ee7938027128bb2acada2d900a28b51bddc39941d06cb7b1009a3d55",
-      "fr_sha256": "a7ae6b6bf7ca0a772adf1c10af7d3309c5dcf7771a81fc1ce5bccd672eca2927",
+      "source_sha256": "e27734f7d0941277610c50f08fbadf9b9076467eee79a5e3bc682618b763febd",
+      "fr_sha256": "68df6ce37b185b84d773decb8b7ea0f6fd787855d75331e073d153161d1d77a0",
       "images": [],
       "appearances": [
         {
@@ -5882,8 +5912,8 @@
     {
       "slug": "the-knot-and-the-solvent",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Knot and the Solvent",
@@ -5903,7 +5933,7 @@
       "appearances": [
         {
           "tome": "VI",
-          "chapter_index": 54
+          "chapter_index": 55
         }
       ],
       "file": "current/ai_corpus/articles/the-knot-and-the-solvent.md"
@@ -5911,8 +5941,8 @@
     {
       "slug": "the-limits-of-the-tools",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Limits of the Tools",
@@ -5940,8 +5970,8 @@
     {
       "slug": "the-six-powers",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The Six Powers",
@@ -5969,8 +5999,8 @@
     {
       "slug": "the-three-natures-and-where-i-part",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Yogācāra: The Three Natures, and Where I Part",
@@ -5998,8 +6028,8 @@
     {
       "slug": "the-world-itself",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "The World Itself",
@@ -6029,8 +6059,8 @@
     {
       "slug": "time",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Time",
@@ -6060,9 +6090,9 @@
     {
       "slug": "time-physics-and-the-dharma-part-1-the-river-and-the-crack",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Time, Physics and the Dharma, Part 1: The River and the Crack",
       "title_fr": "Le temps, la physique et le Dharma, partie 1 : Le fleuve et la fissure",
@@ -6076,7 +6106,7 @@
       "license": "CC BY-NC-ND 4.0",
       "words_en": 6336,
       "words_fr": 7498,
-      "source_sha256": "22ccdad22498545f2de352259d8697d86114ca77067eae5ca33a53610b611627",
+      "source_sha256": "041a3d152a2f7b54f8ac671da451220a15e1efe634a0d0d7e743198bb67fb78c",
       "fr_sha256": "665f4abb8769b69da23c75e651ed77653a6c2ec5f409c4e1dad13a9c5fdf6906",
       "images": [],
       "appearances": [
@@ -6094,8 +6124,8 @@
     {
       "slug": "time-physics-and-the-dharma-part-2-the-brain-builds-the-now",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Time, Physics and the Dharma, Part 2: The Brain Builds the Now",
@@ -6123,8 +6153,8 @@
     {
       "slug": "time-physics-and-the-dharma-part-3-time-cannot-be-found",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Time, Physics and the Dharma, Part 3: Time Cannot Be Found, Nāgārjuna’s Enquiry",
@@ -6152,8 +6182,8 @@
     {
       "slug": "time-physics-and-the-dharma-part-4-apart-from-these-there-is",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Time, Physics and the Dharma, Part 4: Apart from These, There Is No That",
@@ -6181,8 +6211,8 @@
     {
       "slug": "time-physics-and-the-dharma-part-5-one-complete-stroke-time",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Time, Physics and the Dharma, Part 5: One Complete Stroke, Time in Real Time",
@@ -6210,8 +6240,8 @@
     {
       "slug": "twenty-four-conditions-no-power",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Twenty-Four Conditions, No Power",
@@ -6239,9 +6269,9 @@
     {
       "slug": "two-backbones-one-spine",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Two Backbones, One Spine",
       "title_fr": "Deux ossatures, une seule épine dorsale",
@@ -6252,10 +6282,10 @@
         "IV"
       ],
       "license": "CC BY-NC-ND 4.0",
-      "words_en": 2056,
-      "words_fr": 2642,
-      "source_sha256": "16dce9de64ca9ab3d232f8cf4ab340585fe8c6c619165bec4cf0441030a88c43",
-      "fr_sha256": "bdd5d6e24394670ef4c971bfa2987c5bc27b2059d689aa19def2590c55f5f88b",
+      "words_en": 2070,
+      "words_fr": 2662,
+      "source_sha256": "486e552f3da4490f3d69d2ef6b2840307026a54d2ad61acceedb47613d8b6a70",
+      "fr_sha256": "49bf79c7f8182fa9e05d12bc780f2cb268f6fb9d55032ee972560c705a88729e",
       "images": [
         "assets/v05/svg_010.svg"
       ],
@@ -6270,8 +6300,8 @@
     {
       "slug": "two-modes-one-seeing",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Two Modes, One Seeing",
@@ -6299,9 +6329,9 @@
     {
       "slug": "valid-functional-and-empty-the-painted-rice-cake",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Valid, Functional and Empty: The Painted Rice Cake",
       "title_fr": "Valide, fonctionnel et vide : le gâteau de riz peint",
@@ -6312,10 +6342,10 @@
         "VI"
       ],
       "license": "CC BY-NC-ND 4.0",
-      "words_en": 6326,
-      "words_fr": 7462,
-      "source_sha256": "e050b0a6db9d87ad50f0e89f17ff8d7a72bb44cae52022af16ab346068f1bdbb",
-      "fr_sha256": "45ecc5302367a7a8e6e1e9e66988dfd8f8b92b994faa76d10afde46d780ded30",
+      "words_en": 6352,
+      "words_fr": 7507,
+      "source_sha256": "241c1f1f4806768d4cf9373859251bc272420a6a881afea39bba9e17ae25494c",
+      "fr_sha256": "3d16e854d873307141bdc0d7dabcdd4a2bad62d88eef1e7606de97de51ba9906",
       "images": [],
       "appearances": [
         {
@@ -6328,8 +6358,8 @@
     {
       "slug": "what-conventional-means",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "What “Conventional” Means",
@@ -6362,9 +6392,9 @@
     {
       "slug": "what-elaborations-are",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "What Elaborations (Prapañca) Are",
       "title_fr": "Ce que sont les élaborations (prapañca)",
@@ -6377,7 +6407,7 @@
       "license": "CC BY-NC-ND 4.0",
       "words_en": 11370,
       "words_fr": 13718,
-      "source_sha256": "80a20aab7af8fd03b41654b86895006bb0dff47faef0fb108087f4d3343a2e6f",
+      "source_sha256": "182a9a0ff0c744d084d3b636415daea9301d951045779984b328ef27f669c2bf",
       "fr_sha256": "90cb718d42d698f4975e58889707ec32762ae389f65f225e6bd532e4e3be24db",
       "images": [],
       "appearances": [
@@ -6391,8 +6421,8 @@
     {
       "slug": "what-exactly-are-conditions",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "What Exactly Are Conditions?",
@@ -6425,9 +6455,9 @@
     {
       "slug": "what-exactly-is-designation",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "What Exactly Is “Designation”?",
       "title_fr": "Qu’est-ce exactement que la « désignation » ?",
@@ -6439,10 +6469,10 @@
         "VII"
       ],
       "license": "CC BY-NC-ND 4.0",
-      "words_en": 8761,
-      "words_fr": 10842,
-      "source_sha256": "a5f69c820f1fccc4c3d56d8604b6d3b955632e844e80bfe6f0739600d224d2d2",
-      "fr_sha256": "f3dca77889b106b181e54dcf3122d63c986d6d64839702adb090c7c676fd0cc8",
+      "words_en": 8787,
+      "words_fr": 10887,
+      "source_sha256": "1eea1f2bb9d68d73cb0b2d0366d8e00f9677e37d141d6c46d9a054c8af5c95ca",
+      "fr_sha256": "b03e2a4403a71552400f567263403f04d8c9612a7b5b48e1caab005334284d3a",
       "images": [],
       "appearances": [
         {
@@ -6459,8 +6489,8 @@
     {
       "slug": "what-the-logic-is-looking-at",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "What the Logic Is Looking At",
@@ -6493,9 +6523,9 @@
     {
       "slug": "when-thinking-drains-the-qi",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "When Thinking Drains the Qi",
       "title_fr": "Quand la pensée épuise le qi",
@@ -6508,8 +6538,8 @@
       "license": "CC BY-NC-ND 4.0",
       "words_en": 2263,
       "words_fr": 2625,
-      "source_sha256": "1103d2257b9113f1ed98a82ce988e95484c50762b3f234c81e4bac2c481192f4",
-      "fr_sha256": "de64d58ac6a5376899802398fd3860b2d17fa877585beacce05d76d560b0b956",
+      "source_sha256": "602bf7b29767538f4f4e6b3ff84560a77dd9973bac6fdce2794c5af2c85a9cb1",
+      "fr_sha256": "7e6429450f2ef4f82a2b3647e643aac542e0db3339e5605a9c5bf41dd27ef9a8",
       "images": [],
       "appearances": [
         {
@@ -6522,9 +6552,9 @@
     {
       "slug": "when-wisdom-stops-searching",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "When Wisdom Stops Searching",
       "title_fr": "Quand la sagesse cesse de chercher",
@@ -6537,7 +6567,7 @@
       "license": "CC BY-NC-ND 4.0",
       "words_en": 6381,
       "words_fr": 7482,
-      "source_sha256": "652707ad25c71f8d417ba389f2653abe38a2e16d19897ba1bc88b73adc40b358",
+      "source_sha256": "5caca4050962fdebb2cd1cd5b327627dedbe85989ea5c4703e591489a237f06d",
       "fr_sha256": "bedc7f91dc49618ccc4193ee28b7cf7c10b1bb0bc4f6a0280231dedf626d5aeb",
       "images": [],
       "appearances": [
@@ -6551,8 +6581,8 @@
     {
       "slug": "who-knows",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Who Knows?",
@@ -6582,8 +6612,8 @@
     {
       "slug": "why-nagarjuna-freezes-the-modern-mind",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-31",
       "status": "synced",
       "title_en": "Why Nāgārjuna Freezes the Modern Mind",
@@ -6613,8 +6643,8 @@
     {
       "slug": "yogacara",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
       "updated_at": "2026-12-30",
       "status": "synced",
       "title_en": "Yogācāra and Buddha Nature",
@@ -6642,9 +6672,9 @@
     {
       "slug": "yogacara-and-buddha-nature",
       "lang": "fr",
-      "version": "4.1",
-      "source_date": "2026-12-31",
-      "updated_at": "2026-12-31",
+      "version": "4.2",
+      "source_date": "2027-01-01",
+      "updated_at": "2027-01-01",
       "status": "synced",
       "title_en": "Yogācāra and Buddha Nature: Is Mind-Only a Substance View?",
       "title_fr": "Yogācāra et nature de bouddha : le « Rien-qu’Esprit » est-il une vue substantialiste ?",
@@ -6657,7 +6687,7 @@
       "license": "CC BY-NC-ND 4.0",
       "words_en": 8421,
       "words_fr": 10243,
-      "source_sha256": "ba8e6234a456e486f203386e36ffa85db4b6d0e6566e5291f931fd9675db91d8",
+      "source_sha256": "7ae2631e0b78bc0c8726a38663c28f6009e6ea9af5a45396cb91f2c5bcb7eede",
       "fr_sha256": "10147cd4df8313b7de764377ba984afca6c1186c1dddd61046ce4ba7155591bc",
       "images": [],
       "appearances": [

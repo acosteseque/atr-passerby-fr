@@ -12,9 +12,9 @@ Ce cinquième tome réunit trente-quatre textes dans leur ordre intégral de lec
 
 ## Note sur la présente édition
 
-Cette édition française (**version 4.1**, 31 décembre 2026) réunit en neuf tomes les écrits que John Tan publie en anglais sur le site *atr-passerby.com*. Elle suit le texte du site tel qu’il se présentait le **31 décembre 2026** (la collection intégrant 148 schémas vectoriels et 1 illustration d’origine traduits en français ; le présent tome est exclusivement textuel). Les noms de plume de l’auteur, *Thusness* et *PasserBy*, ne sont pas traduits. Chaque tome peut se lire seul et dans n’importe quel ordre : cette note figure donc en tête de chacun. Lorsqu’un chapitre renvoie à un autre tome, le numéro du tome suit le titre cité.
+Cette édition française (**version 4.2**, 1er janvier 2027) réunit en neuf tomes les écrits que John Tan publie en anglais sur le site *atr-passerby.com*. Elle suit le texte du site tel qu’il se présentait le **1er janvier 2027** (la collection intégrant 148 schémas vectoriels et 1 illustration d’origine traduits en français ; le présent tome est exclusivement textuel). Les noms de plume de l’auteur, *Thusness* et *PasserBy*, ne sont pas traduits. Chaque tome peut se lire seul et dans n’importe quel ordre : cette note figure donc en tête de chacun. Lorsqu’un chapitre renvoie à un autre tome, le numéro du tome suit le titre cité.
 
-**Traduction française et autorisation.** Traduction française par **Anthony Costeseque**, réalisée et diffusée à titre strictement non commercial avec l’aimable autorisation de John Tan, en conservant l’attribution d’origine et les licences ci-dessous.
+**Traduction française et autorisation.** Traduction française (assistée par IA) par **Anthony Costeseque**, réalisée et diffusée à titre strictement non commercial avec l’aimable autorisation de John Tan, en conservant l’attribution d’origine et les licences ci-dessous.
 
 **Les neuf tomes.** I. *La Nécessité logique d’un monde sans substrat* · II. *La Transition d’anatta à la vacuité* · III. *La Voie du Milieu de Nāgārjuna* *(CC BY-NC-SA 4.0)* · IV. *La Logique après anatta* *(incluant L’Observateur et la Saveur de la présence en partie III)* · V. *L’Apparition dépendante* · VI. *Explorations (classées par thème)* · VII. *Lectures essentielles* · VIII. *Articles complets – Les quatre essais phares* · IX. *Guide du site, La Vue du Canon et Grand Glossaire*.
 
@@ -113,10 +113,11 @@ Lancer une pomme, voir une montagne : ces exemples quotidiens sont approfondis 
 3. *Valide, fonctionnel et vide : le gâteau de riz peint* (Tome VI) – Le soi nommé, le char qui fait traverser, le marcheur qui marche : valides, fonctionnels et vides, tout à la fois.
 4. *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* (Tome VI) – Le vieux cuisinier, la lune dans une goutte de rosée, l’être tout entier, les fleurs qui tombent et le côté laissé dans l’ombre : cinq images de Dōgen, lues à travers l’exercice total.
 5. *Genjōkōan : lecture intégrale pas à pas* (Tome VI) – Le fascicule d’ouverture de Dōgen lu d’un bout à l’autre, de ses trois premières phrases à l’éventail de maître Baoche.
-6. *La lampe qui ne s’éclaire pas elle-même* (Tome VI, *Luminosité*) – La clarté ne manque jamais, et n’est jamais une lumière qui brille sur elle-même. ([Regarder](https://youtu.be/CLaVziIJkOI))
-7. *Apparences insubstantielles* – Vives, opérantes et vides. ([Regarder](https://youtu.be/ogR7urDZCQE))
-8. *Les limites des outils* – Présenter ce qui apparaît avec vivacité. ([Regarder](https://youtu.be/QqAbkXRRqqY))
-9. *Les six pouvoirs* – Les six connaissances supérieures, lues sans poser de fondement caché. ([Regarder](https://youtu.be/Q1gwOAySqFs))
+6. *Maka Hannya Haramitsu : lecture intégrale pas à pas* (Tome VI) – Le fascicule de Dōgen sur le *Sūtra du Cœur* lu d’un bout à l’autre, du voir de tout le corps et de « la forme est forme » jusqu’au carillon éolien de maître Rujing.
+7. *La lampe qui ne s’éclaire pas elle-même* (Tome VI, *Luminosité*) – La clarté ne manque jamais, et n’est jamais une lumière qui brille sur elle-même. ([Regarder](https://youtu.be/CLaVziIJkOI))
+8. *Apparences insubstantielles* – Vives, opérantes et vides. ([Regarder](https://youtu.be/ogR7urDZCQE))
+9. *Les limites des outils* – Présenter ce qui apparaît avec vivacité. ([Regarder](https://youtu.be/QqAbkXRRqqY))
+10. *Les six pouvoirs* – Les six connaissances supérieures, lues sans poser de fondement caché. ([Regarder](https://youtu.be/Q1gwOAySqFs))
 
 ### Section 3 : Esprit et matière
 
@@ -1828,7 +1829,7 @@ Dans la partie 9, *Dōgen : le poisson et l’oiseau*, j’aborde son image du 
 
 ### Mots à connaître
 
-- **Position de dharma** (*hōji*) : chaque instant complet à sa propre place, avec un avant et un après, et pourtant coupé des deux. Désigné, non trouvé.
+- **Position de dharma** (*hōi*) : chaque instant complet à sa propre place, avec un avant et un après, et pourtant coupé des deux. Désigné, non trouvé.
 - **Être-temps** (*uji*) : l’être est le temps, et le temps est l’être. Aucun temps en dehors des choses, et aucune chose en dehors de son temps.
 - **Passage** (*kyōryaku*) : le passage du temps, sans rien d’extérieur qui le traverse. Le printemps passe en tant que printemps.
 - **Rien de porté :** la saveur du bois de chauffage et de la cendre. Chaque instant frais et entièrement lui-même.
@@ -4354,7 +4355,7 @@ Chaque partie de la série se termine par quelques mots à connaître. Ils sont 
 - **Phénomène** (*dharma*) : dans la Voie du Milieu, tout ce qui peut être connu, et qui est vide. Dans l’Abhidharma, un élément portant sa propre marque, ultimement là ; ce second sens est ce que la recherche ne trouve pas. *(S2 P1)*
 - **Point de référence opératoire** : une étiquette commode, comme « ce bol », pour aligner différentes vues. Elle les coordonne ; elle ne se tient pas au-dessous d’elles. *(S1 P2)*
 - **Porteur** : quelque chose de supposé persister inchangé à travers le changement : une âme, un soi central, une énergie stockée. Cherché, non trouvé. *(S4 P3)*
-- **Position de dharma** (*hōji*) : chaque instant complet à sa propre place, avec un avant et un après, et pourtant coupé des deux. Désigné, non trouvé. *(S2 P8)*
+- **Position de dharma** (*hōi*) : chaque instant complet à sa propre place, avec un avant et un après, et pourtant coupé des deux. Désigné, non trouvé. *(S2 P8)*
 - **Potentialité** : « pourrait », dit dans un cadre de conditions ; non pas une réserve derrière les apparences. *(S4 P3)*
 - **Prasaṅga** (conséquence) : examiner une vue à partir de ses propres prémisses et montrer ce qui en découle, sans ériger de vue rivale. *(S3 P1)* – examiner une vue à partir de ses propres prémisses et montrer qu’elle se sape elle-même, sans ériger de vue rivale. *(S4 P1)*
 - **Présupposé** : ce qu’une question tient pour acquis. Lorsqu’il échoue, ni oui ni non ne peut être vrai. *(S4 P1)*

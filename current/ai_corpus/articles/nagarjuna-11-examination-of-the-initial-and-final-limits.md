@@ -1,8 +1,8 @@
 ---
 slug: "nagarjuna-11-examination-of-the-initial-and-final-limits"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
 updated_at: "2026-12-31"
 status: "synced"
 title_en: "Examination of the Initial and Final Limits"

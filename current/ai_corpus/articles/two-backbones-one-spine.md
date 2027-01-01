@@ -1,9 +1,9 @@
 ---
 slug: "two-backbones-one-spine"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Two Backbones, One Spine"
 title_fr: "Deux ossatures, une seule épine dorsale"
@@ -12,10 +12,10 @@ url_fr_suggested: "https://atr-passerby.com/fr/two-backbones-one-spine/"
 primary_tome: "IV"
 tomes: ["IV"]
 license: "CC BY-NC-ND 4.0"
-words_en: 2056
-words_fr: 2642
-source_sha256: "16dce9de64ca9ab3d232f8cf4ab340585fe8c6c619165bec4cf0441030a88c43"
-fr_sha256: "bdd5d6e24394670ef4c971bfa2987c5bc27b2059d689aa19def2590c55f5f88b"
+words_en: 2070
+words_fr: 2662
+source_sha256: "486e552f3da4490f3d69d2ef6b2840307026a54d2ad61acceedb47613d8b6a70"
+fr_sha256: "49bf79c7f8182fa9e05d12bc780f2cb268f6fb9d55032ee972560c705a88729e"
 images: ["assets/v05/svg_010.svg"]
 ---
 
@@ -87,7 +87,7 @@ Figure 11. *La voie post-anatta* à gauche et *L’Apparition dépendante* à d
 - **5 · Ce qui apparaît :** *Ce que regarde la logique* · *Vif, et non trouvé* · *Esprit et conscience : tous deux sont aussi singularisés* · *Apparences insubstantielles* · *Vivacité sans spectateur* · *Réification et svabhāva comme manière de voir*
 
 **L’Apparition dépendante :**
-- **2 · Qu’est-ce qu’un phénomène ?** *(sert aussi S6)* : *Vif, et non trouvé* (Section 2, partie 1) · *À la recherche du sol* (Section 2, partie 2) · *L’espace* (Section 2, partie 3) · *Solide, semblable à un rêve, décrit* (Section 2, partie 4) · *Clarté sans sujet connaissant* (Section 2, partie 5) · *Complet, et dépendant* (Section 2, partie 6) · *Dōgen : la rive et la barque* (Section 2, partie 7) · *Dōgen : bois de chauffage et cendre* (Section 2, partie 8) · *Dōgen : le poisson et l’oiseau* (Section 2, partie 9) · *Exercice total : Huayan* (Section 2, partie 10) · *D’où viennent les grandes idées* (Section 2, partie 11) · *Eihei Dōgen et l’exercice total : introduction* · *L’Exercice total chez Dōgen : la saveur d’un pas* · *Valide, fonctionnel et vide : le gâteau de riz peint* · *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* · *Genjōkōan : lecture intégrale pas à pas* · *La lampe qui ne s’éclaire pas elle-même* · *Apparences insubstantielles* · *Les limites des outils* · *Les six pouvoirs*
+- **2 · Qu’est-ce qu’un phénomène ?** *(sert aussi S6)* : *Vif, et non trouvé* (Section 2, partie 1) · *À la recherche du sol* (Section 2, partie 2) · *L’espace* (Section 2, partie 3) · *Solide, semblable à un rêve, décrit* (Section 2, partie 4) · *Clarté sans sujet connaissant* (Section 2, partie 5) · *Complet, et dépendant* (Section 2, partie 6) · *Dōgen : la rive et la barque* (Section 2, partie 7) · *Dōgen : bois de chauffage et cendre* (Section 2, partie 8) · *Dōgen : le poisson et l’oiseau* (Section 2, partie 9) · *Exercice total : Huayan* (Section 2, partie 10) · *D’où viennent les grandes idées* (Section 2, partie 11) · *Eihei Dōgen et l’exercice total : introduction* · *L’Exercice total chez Dōgen : la saveur d’un pas* · *Valide, fonctionnel et vide : le gâteau de riz peint* · *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen* · *Genjōkōan : lecture intégrale pas à pas* · *Maka Hannya Haramitsu : lecture intégrale pas à pas* · *La lampe qui ne s’éclaire pas elle-même* · *Apparences insubstantielles* · *Les limites des outils* · *Les six pouvoirs*
 - **3 · Esprit et matière :** *Il doit bien y avoir quelque chose* (Section 3, partie 1) · *Sans nature fixe* (Section 3, partie 2) · *Un fait vivant* (Section 3, partie 3) · *Esprit et conscience : tous deux sont aussi singularisés*
 
 #### S6 · Présence spontanée
@@ -166,6 +166,7 @@ Renaissance, mort, royaumes, pouvoirs, science, énergie, éthique et pratique. 
 - *Valide, fonctionnel et vide : le gâteau de riz peint*
 - *Si ce n’est maintenant, quand ? Cinq images neuves de l’exercice total chez Dōgen*
 - *Genjōkōan : lecture intégrale pas à pas*
+- *Maka Hannya Haramitsu : lecture intégrale pas à pas*
 - *Pratique et réalisation* : *Visions pénétrantes et saveurs pour la pratique*, *La voie post-anatta* et *Au-delà de la cause et de l’effet*.
 - *Éthique et compassion* : l’Étape 4, *Les deux vérités*, et l’Étape 7, *Fonction sans substance*.
 - *Rien n’attend hors de la chaîne*

@@ -1,9 +1,9 @@
 ---
 slug: "nagarjuna-20-examination-of-combination"
 lang: "fr"
-version: "4.1"
-source_date: "2026-12-31"
-updated_at: "2026-12-31"
+version: "4.2"
+source_date: "2027-01-01"
+updated_at: "2027-01-01"
 status: "synced"
 title_en: "Examination of Combination"
 title_fr: "Examen de la combinaison"
@@ -14,8 +14,8 @@ tomes: ["III"]
 license: "CC BY-NC-SA 4.0"
 words_en: 3355
 words_fr: 3482
-source_sha256: "2a4b6baee788f3b022b5ede260b72e57105af267614a32779bc8db835d3eb06d"
-fr_sha256: "40a549e7d6f7c2d77aedb8cc1177549ee33b0c6a6f6c9a8756e2ba699bb92085"
+source_sha256: "17e963d0fca03dc91dfc0392ad235d86df19d306ca0557841583bf25dfd3eb6a"
+fr_sha256: "dbc71e360b0cb1f00e6354eff882e13193917f5c025aba69b9f252ffc40c9dcf"
 images: ["assets/v03/svg_069.svg", "assets/v03/svg_070.svg", "assets/v03/svg_071.svg", "assets/v03/svg_072.svg"]
 ---
 
@@ -50,7 +50,7 @@ Si l’effet est présent dans la réunion de la cause et des conditions, on dev
 Si l’effet n’est pas présent dans la réunion de la cause et des conditions, alors les causes et les conditions ne différeraient en rien de ce qui n’est ni cause ni condition.
 
 **20.5**  
-*hetuṃ phalasya dattvā ca yadi hetur nirudhyate | yad dattaṃ yan nirudhaṃ ca hetor ātmadvayaṃ bhavet ||*  
+*hetuṃ phalasya dattvā ca yadi hetur nirudhyate | yad dattaṃ yan niruddhaṃ ca hetor ātmadvayaṃ bhavet ||*  
 Si la cause donne son pouvoir causal à l’effet puis cesse, la cause aurait deux soi : l’un qui a été donné et l’autre qui a cessé.
 
 **20.6**  
